@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 455" role="img" aria-label="Mapa conceptual de integración de las cinco unidades de Cálculo Avanzado AM4">
+  <defs>
+    <marker id="arrBlue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1d4ed8"/>
+    </marker>
+    <marker id="arrRed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arrGreen" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#059669"/>
+    </marker>
+    <style>
+      .title { font-family: 'Segoe UI', Arial, sans-serif; font-size: 17px; font-weight: 700; fill: #0f172a; }
+      .sub { font-family: 'Segoe UI', Arial, sans-serif; font-size: 13px; fill: #475569; }
+      .cardTitle { font-family: 'Segoe UI', Arial, sans-serif; font-size: 14px; font-weight: 700; fill: #ffffff; }
+      .body { font-family: 'Segoe UI', Arial, sans-serif; font-size: 13px; fill: #1e293b; }
+      .bodyBold { font-family: 'Segoe UI', Arial, sans-serif; font-size: 13px; font-weight: 700; fill: #0f172a; }
+      .edgeLbl { font-family: 'Segoe UI', Arial, sans-serif; font-size: 13px; font-weight: 600; fill: #334155; }
+    </style>
+  </defs>
+
+  <!-- Fondo general -->
+  <rect x="2" y="2" width="956" height="451" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="480" y="31" text-anchor="middle" class="title">Mapa Conceptual de Integración — Cálculo Avanzado / AM4 (UCASAL · Informática)</text>
+  <text x="480" y="51" text-anchor="middle" class="sub">Prioridad real de examen final y conexiones entre unidades (sin tabla de Laplace; excluido Torricelli y calor)</text>
+
+  <!-- U1: Fila superior izquierda -->
+  <rect x="30" y="72" width="405" height="106" rx="10" fill="#ffffff" stroke="#1d4ed8" stroke-width="2"/>
+  <rect x="30" y="72" width="405" height="30" rx="9" fill="#1d4ed8"/>
+  <rect x="30" y="92" width="405" height="10" fill="#1d4ed8"/>
+  <text x="46" y="92" class="cardTitle">U1 — EDO de 1.° Orden  (Media-Alta · 80% finales)</text>
+  <text x="46" y="124" class="body">• E&amp;U (suficiente), separables, factor integrante</text>
+  <text x="46" y="144" class="body">• Ecuación de Bernoulli (n = 0, n = 1, n ≠ 0, 1)</text>
+  <text x="46" y="164" class="bodyBold">Modelos: Newton · Mezclas (V cte./var.) · Circuito RC</text>
+
+  <!-- U2: Fila superior derecha -->
+  <rect x="525" y="72" width="405" height="106" rx="10" fill="#ffffff" stroke="#1d4ed8" stroke-width="2"/>
+  <rect x="525" y="72" width="405" height="30" rx="9" fill="#1d4ed8"/>
+  <rect x="525" y="92" width="405" height="10" fill="#1d4ed8"/>
+  <text x="541" y="92" class="cardTitle">U2 — EDO de Orden Superior  (Alta · 93% finales)</text>
+  <text x="541" y="124" class="body">• Superposición (n = 4), Wronskiano, coef. constantes</text>
+  <text x="541" y="144" class="body">• Coef. indeterminados y duplicidad (A = 1 / (2ak + b))</text>
+  <text x="541" y="164" class="bodyBold">Modelos: Masa-resorte · Resonancia · Circuito LRC</text>
+
+  <!-- Flecha U1 -> U2 -->
+  <line x1="435" y1="125" x2="520" y2="125" stroke="#1d4ed8" stroke-width="2.2" marker-end="url(#arrBlue)"/>
+  <text x="478" y="116" text-anchor="middle" class="edgeLbl">orden 1→n</text>
+
+  <!-- U3: Fila central izquierda (MÁXIMA PRIORIDAD) -->
+  <rect x="30" y="216" width="398" height="114" rx="10" fill="#ffffff" stroke="#dc2626" stroke-width="2.4"/>
+  <rect x="30" y="216" width="398" height="30" rx="9" fill="#dc2626"/>
+  <rect x="30" y="236" width="398" height="10" fill="#dc2626"/>
+  <text x="46" y="236" class="cardTitle">U3 — Laplace y z  (MÁXIMA · 100% · sin tabla)</text>
+  <text x="46" y="268" class="body">• Tabla de memoria + traslaciones + U(t − a)</text>
+  <text x="46" y="288" class="body">• Convolución, integral, periódicas, δ(t − t₀)</text>
+  <text x="46" y="308" class="bodyBold">PVI · Redes 2 mallas · Transf. z / ROC</text>
+
+  <!-- U4: Fila central derecha (MUY ALTA / EN ALZA) -->
+  <rect x="532" y="216" width="398" height="114" rx="10" fill="#ffffff" stroke="#d97706" stroke-width="2.4"/>
+  <rect x="532" y="216" width="398" height="30" rx="9" fill="#d97706"/>
+  <rect x="532" y="236" width="398" height="10" fill="#d97706"/>
+  <text x="548" y="236" class="cardTitle">U4 — Series de Fourier  (MUY ALTA · 93%)</text>
+  <text x="548" y="268" class="body">• Ortogonalidad (a₀/2), Dirichlet y Gibbs</text>
+  <text x="548" y="288" class="body">• Simetrías ocultas y medio intervalo</text>
+  <text x="548" y="308" class="bodyBold">Fuerza periódica · Sumas numéricas</text>
+
+  <!-- Flecha U2 -> U3 (diagonal suave, resuelve PVI masa-resorte/LRC en s) -->
+  <path d="M 610 178 L 610 197 L 285 197 L 285 212" fill="none" stroke="#dc2626" stroke-width="2" marker-end="url(#arrRed)"/>
+  <rect x="335" y="186" width="218" height="22" rx="4" fill="#fef2f2" stroke="#fca5a5" stroke-width="1"/>
+  <text x="444" y="201" text-anchor="middle" class="edgeLbl">resuelve PVI y redes en s</text>
+
+  <!-- Flecha U2 -> U4 (fuerza impulsora periódica) -->
+  <line x1="765" y1="178" x2="765" y2="212" stroke="#d97706" stroke-width="2" marker-end="url(#arrRed)"/>
+  <text x="842" y="201" text-anchor="middle" class="edgeLbl">mx'' + kx = F(t)</text>
+
+  <!-- Flecha U3 <-> U4 (referencia señales periódicas) -->
+  <line x1="432" y1="273" x2="528" y2="273" stroke="#334155" stroke-width="1.6" stroke-dasharray="5,3" marker-end="url(#arrBlue)" marker-start="url(#arrBlue)"/>
+  <text x="480" y="263" text-anchor="middle" class="edgeLbl">periódicas</text>
+
+  <!-- U5: Fila inferior centrada (DEFENSIVO) -->
+  <rect x="200" y="362" width="560" height="76" rx="10" fill="#ffffff" stroke="#059669" stroke-width="2"/>
+  <rect x="200" y="362" width="560" height="28" rx="9" fill="#059669"/>
+  <rect x="200" y="380" width="560" height="10" fill="#059669"/>
+  <text x="480" y="381" text-anchor="middle" class="cardTitle">U5 — EDP y Ecuación de Onda 1D  (Baja / Defensivo · sin calor)</text>
+  <text x="480" y="408" text-anchor="middle" class="body">Clasificación Δ = B² − 4AC  ·  Separación u(x, t) = X(x)·T(t)  (κ = −λ² &lt; 0 y +λ² &gt; 0)</text>
+  <text x="480" y="427" text-anchor="middle" class="bodyBold">Ondas estacionarias con extremos fijos → serie de senos de medio intervalo</text>
+
+  <!-- Flechas U2 y U4 -> U5 -->
+  <path d="M 240 330 L 240 346 L 340 346 L 340 358" fill="none" stroke="#059669" stroke-width="1.8" stroke-dasharray="4,3" marker-end="url(#arrGreen)"/>
+  <text x="168" y="350" text-anchor="middle" class="edgeLbl">EDO homogéneas</text>
+  <path d="M 720 330 L 720 346 L 620 346 L 620 358" fill="none" stroke="#059669" stroke-width="2" marker-end="url(#arrGreen)"/>
+  <text x="795" y="350" text-anchor="middle" class="edgeLbl">senos en (0, L)</text>
+</svg>

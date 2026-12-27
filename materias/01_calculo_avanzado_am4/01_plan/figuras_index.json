@@ -1,0 +1,282 @@
+[
+  {
+    "id": "fig-u1-01",
+    "alt": "Campo de direcciones y curvas integrales de yy' = -x",
+    "caption": "Figura 1.1 — Campo de direcciones de la EDO $y\\,y' = -x$ ($y' = -x/y$) junto con su familia uniparamétrica de curvas integrales $x^2 + y^2 = k$ (solución general implícita). Al imponer la condición inicial $y(0) = 2$ se selecciona la solución particular $x^2 + y^2 = 4$ (en azul); los círculos abiertos en $(\\pm 2, 0)$ indican puntos sobre $y = 0$ donde la derivada $y'$ deja de existir (tangente vertical), por lo que las soluciones explícitas $y = \\pm\\sqrt{4 - x^2}$ tienen intervalo de validez $I = (-2, 2)$.",
+    "path": "../assets/u01_fig01_curvas_integrales_clasificacion.svg",
+    "unit": "Unidad 1 — Ecuaciones Diferenciales Ordinarias de Primer Orden y Aplicaciones",
+    "topic_id": "tema-u1-definiciones-y-primitiva",
+    "file": "02_fases/01_unidad1_edo_primer_orden.md",
+    "line": 65
+  },
+  {
+    "id": "fig-u1-02",
+    "alt": "Región de existencia y unicidad para y'=sqrt(y-x) y no unicidad en y'=3y^(2/3)",
+    "caption": "Figura 1.2 — Comparación geométrica del Teorema de Existencia y Unicidad. (a) Para $y' = \\sqrt{y-x}$, tanto $f$ como $\\partial f/\\partial y$ son continuas en el semiplano abierto $y > x$; como $(0,1)$ admite un rectángulo abierto $R$ contenido en esa región, existe una única curva solución local. (b) Para $y' = 3y^{2/3}$, $\\partial f/\\partial y = 2y^{-1/3}$ es discontinua sobre toda la recta $y = 0$, permitiendo que por $(0,0)$ pasen múltiples soluciones ($y_1 = 0$, $y_2 = x^3$ y familias pegadas $y_3$).",
+    "path": "../assets/u01_fig02_region_existencia_unicidad.svg",
+    "unit": "Unidad 1 — Ecuaciones Diferenciales Ordinarias de Primer Orden y Aplicaciones",
+    "topic_id": "tema-u1-pvi-existencia-unicidad",
+    "file": "02_fases/01_unidad1_edo_primer_orden.md",
+    "line": 176
+  },
+  {
+    "id": "fig-u1-03",
+    "alt": "Diagrama de decisión para clasificar y resolver EDO de primer orden",
+    "caption": "Figura 1.3 — Árbol de decisión operativo para identificar la estructura de una EDO de primer orden y seleccionar el método exacto de resolución, incluyendo los tres casos de la ecuación de Bernoulli.",
+    "path": "../assets/u01_fig03_diagrama_decision_edo1.svg",
+    "unit": "Unidad 1 — Ecuaciones Diferenciales Ordinarias de Primer Orden y Aplicaciones",
+    "topic_id": "tema-u1-metodos-resolucion",
+    "file": "02_fases/01_unidad1_edo_primer_orden.md",
+    "line": 393
+  },
+  {
+    "id": "fig-u1-04",
+    "alt": "Curva de enfriamiento de Newton y lectura gráfica de parámetros",
+    "caption": "Figura 1.4 — Curva de enfriamiento de Newton correspondiente al Final 01/12/2026 ($T_0 = 100\\,^\\circ\\mathrm{C}$, $T_m = 20\\,^\\circ\\mathrm{C}$, $T(10) = 60\\,^\\circ\\mathrm{C}$). La asíntota horizontal fija $T_m$, el punto de calibración fija $k = -\\frac{\\ln 2}{10}$ y la tangente inicial corta a $T_m$ en la constante térmica $\\tau = -1/k \\approx 14{,}43\\text{ min}$.",
+    "path": "../assets/u01_fig04_enfriamiento_newton.svg",
+    "unit": "Unidad 1 — Ecuaciones Diferenciales Ordinarias de Primer Orden y Aplicaciones",
+    "topic_id": "tema-u1-modelos-informatica",
+    "file": "02_fases/01_unidad1_edo_primer_orden.md",
+    "line": 513
+  },
+  {
+    "id": "fig-u1-05",
+    "alt": "Esquema de balance de masa en un tanque de mezclas",
+    "caption": "Figura 1.5 — Esquema físico del balance de masa en un tanque con mezcla homogénea instantánea. El volumen varía linealmente según la diferencia de caudales $r_e - r_s$, determinando si el sistema mantiene nivel constante, se desborda ($r_e > r_s$) o se vacía ($r_e < r_s$).",
+    "path": "../assets/u01_fig05_tanque_mezclas.svg",
+    "unit": "Unidad 1 — Ecuaciones Diferenciales Ordinarias de Primer Orden y Aplicaciones",
+    "topic_id": "tema-u1-modelos-informatica",
+    "file": "02_fases/01_unidad1_edo_primer_orden.md",
+    "line": 550
+  },
+  {
+    "id": "fig-u1-06",
+    "alt": "Circuito eléctrico RC en serie gobernado por la 2.ª Ley de Kirchhoff",
+    "caption": "Figura 1.6 — Esquema del circuito $RC$ en serie. Las caídas de tensión $v_R = R\\,i$ y $v_C = q/C$ igualan a la fuente $E(t)$; al sustituir $i(t) = dq/dt$ resulta la EDO lineal de primer orden de la [Fórmula](#form-u1-circuito-rc).",
+    "path": "../assets/u01_fig06_circuito_rc.svg",
+    "unit": "Unidad 1 — Ecuaciones Diferenciales Ordinarias de Primer Orden y Aplicaciones",
+    "topic_id": "tema-u1-modelos-informatica",
+    "file": "02_fases/01_unidad1_edo_primer_orden.md",
+    "line": 576
+  },
+  {
+    "id": "fig-u2-01",
+    "alt": "Estructura del espacio de soluciones de una EDO lineal de orden n",
+    "caption": "Figura 2.1 — Arquitectura global de la resolución de una EDO lineal de orden $n$: la rama izquierda construye la solución complementaria $y_c$ mediante un conjunto fundamental validado por el Wronskiano; la rama derecha halla una solución particular $y_p$; ambas convergen en $y = y_c + y_p$.",
+    "path": "../assets/u02_fig01_estructura_espacio_soluciones.svg",
+    "unit": "Unidad 2 — Ecuaciones Diferenciales Lineales de Orden Superior y Modelos",
+    "topic_id": "tema-u2-teoria-preliminar-wronskiano",
+    "file": "02_fases/02_unidad2_edo_orden_superior.md",
+    "line": 145
+  },
+  {
+    "id": "fig-u2-02",
+    "alt": "Respuestas fundamentales según el discriminante de la ecuación característica",
+    "caption": "Figura 2.2 — Comparación visual de las funciones fundamentales de $y'' + ay' + by = 0$ según el signo del discriminante: (a) decaimiento puramente exponencial ($\\Delta > 0$); (b) aparición del factor secular $xe^{m_1 x}$ con máximo en $x = 1$ ($\\Delta = 0$); (c) oscilaciones reales moduladas por la envolvente exponencial $\\pm e^{\\alpha x}$ ($\\Delta < 0$).",
+    "path": "../assets/u02_fig02_raices_plano_complejo.svg",
+    "unit": "Unidad 2 — Ecuaciones Diferenciales Lineales de Orden Superior y Modelos",
+    "topic_id": "tema-u2-homogeneas-coef-constantes",
+    "file": "02_fases/02_unidad2_edo_orden_superior.md",
+    "line": 282
+  },
+  {
+    "id": "fig-u2-03",
+    "alt": "Descomposición de y = y_c + y_p con duplicidad en coeficientes indeterminados",
+    "caption": "Figura 2.3 — Visualización de las tres componentes de la solución de $y'' - 3y' + 2y = e^x + 2x$ (Final 01/12/2026, Ej. 2.c) para $c_1 = 1,\\ c_2 = 0{,}25$: la parte complementaria $y_c$, el término con duplicidad $y_{p1} = -xe^x$ y el aporte polinomial $y_{p2} = x + 1{,}5$.",
+    "path": "../assets/u02_fig03_duplicidad_coef_indeterminados.svg",
+    "unit": "Unidad 2 — Ecuaciones Diferenciales Lineales de Orden Superior y Modelos",
+    "topic_id": "tema-u2-no-homogeneas-coef-indeterminados",
+    "file": "02_fases/02_unidad2_edo_orden_superior.md",
+    "line": 452
+  },
+  {
+    "id": "fig-u2-04",
+    "alt": "Esquema físico del sistema masa-resorte en sus tres estados",
+    "caption": "Figura 2.4 — Esquema físico del sistema masa-resorte vertical: (a) longitud natural $l$; (b) equilibrio estático ($x = 0$, $mg = ks$); (c) posición dinámica con eje $+x$ hacia abajo y diagrama de cuerpo libre completo.",
+    "path": "../assets/u02_fig04_esquema_masa_resorte.svg",
+    "unit": "Unidad 2 — Ecuaciones Diferenciales Lineales de Orden Superior y Modelos",
+    "topic_id": "tema-u2-masa-resorte-libre",
+    "file": "02_fases/02_unidad2_edo_orden_superior.md",
+    "line": 519
+  },
+  {
+    "id": "fig-u2-05",
+    "alt": "Comparación de los tres regímenes de amortiguamiento con envolvente exponencial",
+    "caption": "Figura 2.5 — Comparación de los tres regímenes de movimiento libre amortiguado para $\\omega_0 = 4$ y condiciones iniciales $x(0) = 1$, $x'(0) = 0$. En el caso subamortiguado ($\\lambda = 0{,}6$), la curva oscila acotada exactamente por la envolvente exponencial $\\pm A e^{-\\lambda t}$.",
+    "path": "../assets/u02_fig05_regimenes_amortiguamiento.svg",
+    "unit": "Unidad 2 — Ecuaciones Diferenciales Lineales de Orden Superior y Modelos",
+    "topic_id": "tema-u2-masa-resorte-libre",
+    "file": "02_fases/02_unidad2_edo_orden_superior.md",
+    "line": 574
+  },
+  {
+    "id": "fig-u2-06",
+    "alt": "Movimiento forzado amortiguado y resonancia pura con envolvente lineal",
+    "caption": "Figura 2.6 — (a) Movimiento forzado amortiguado ($x'' + 2x' + 2x = 4\\cos t + 2\\operatorname{sen} t$, $x(0)=0, x'(0)=7$): la parte transitoria no periódica $x_c(t) = 5e^{-t}\\operatorname{sen} t$ se extingue y sobrevive solo la respuesta estacionaria periódica $x_p(t) = 2\\operatorname{sen} t$. (b) Resonancia pura ($\\beta = 0,\\ \\omega = \\omega_0 = 2$): la amplitud crece indefinidamente entre las rectas envolventes $\\pm Ct = \\pm 0{,}5t$.",
+    "path": "../assets/u02_fig06_forzado_y_resonancia.svg",
+    "unit": "Unidad 2 — Ecuaciones Diferenciales Lineales de Orden Superior y Modelos",
+    "topic_id": "tema-u2-masa-resorte-forzado-lrc",
+    "file": "02_fases/02_unidad2_edo_orden_superior.md",
+    "line": 664
+  },
+  {
+    "id": "fig-u2-07",
+    "alt": "Circuito eléctrico LRC en serie gobernado por la 2.ª Ley de Kirchhoff",
+    "caption": "Figura 2.7 — Circuito $LRC$ en serie. Las caídas de tensión $v_L = L\\,di/dt$, $v_R = R\\,i$ y $v_C = q/C$ igualan a la fuente $E(t)$, generando una EDO lineal de 2.° orden matemáticamente idéntica al sistema masa-resorte forzado amortiguado.",
+    "path": "../assets/u02_fig07_circuito_lrc.svg",
+    "unit": "Unidad 2 — Ecuaciones Diferenciales Lineales de Orden Superior y Modelos",
+    "topic_id": "tema-u2-masa-resorte-forzado-lrc",
+    "file": "02_fases/02_unidad2_edo_orden_superior.md",
+    "line": 700
+  },
+  {
+    "id": "fig-u3-01",
+    "alt": "Orden exponencial y contraejemplo de condición suficiente en Laplace",
+    "caption": "Figura 3.1 — (a) Una función continua por tramos acotada entre $\\pm Me^{ct}$ es de orden exponencial $c$ (su transformada converge para $s > c$), mientras que $g(t) = e^{0{,}52t^2}$ sobrepasa toda exponencial. (b) Contraejemplo de condición suficiente: $f(t) = t^{-1/2}$ diverge en $t = 0^+$, pero el área bajo $e^{-st}t^{-1/2}$ es finita para todo $s > 0$.",
+    "path": "../assets/u03_fig01_existencia_orden_exponencial.svg",
+    "unit": "Unidad 3 — Transformada de Laplace e Introducción a Transformada $z$",
+    "topic_id": "tema-u3-definicion-existencia-basicas",
+    "file": "02_fases/03_unidad3_transformada_laplace.md",
+    "line": 75
+  },
+  {
+    "id": "fig-u3-02",
+    "alt": "Diagrama de flujo del método de Laplace para resolver un PVI lineal",
+    "caption": "Figura 3.2 — Esquema operativo del método de la Transformada de Laplace para resolver un PVI lineal con coeficientes constantes: el operador $\\mathcal{L}$ traslada el problema al dominio algebraico $s$ absorbiendo las condiciones iniciales, y $\\mathcal{L}^{-1}$ devuelve la solución particular $y(t)$.",
+    "path": "../assets/u03_fig02_flujo_laplace_edo.svg",
+    "unit": "Unidad 3 — Transformada de Laplace e Introducción a Transformada $z$",
+    "topic_id": "tema-u3-inversa-derivadas-edo",
+    "file": "02_fases/03_unidad3_transformada_laplace.md",
+    "line": 205
+  },
+  {
+    "id": "fig-u3-03",
+    "alt": "Las cuatro manipulaciones clásicas con función escalón unitario y sus transformadas",
+    "caption": "Figura 3.3 — Comparación directa de las cuatro manipulaciones gráficas con la función escalón unitario $\\mathcal{U}(t - a)$ evaluadas habitualmente en finales UCASAL, junto con su Transformada de Laplace exacta. La línea punteada gris muestra la señal base $f(t)$.",
+    "path": "../assets/u03_fig03_cuatro_manipulaciones_heaviside.svg",
+    "unit": "Unidad 3 — Transformada de Laplace e Introducción a Transformada $z$",
+    "topic_id": "tema-u3-traslacion-escalon-escala",
+    "file": "02_fases/03_unidad3_transformada_laplace.md",
+    "line": 328
+  },
+  {
+    "id": "fig-u3-04",
+    "alt": "Región de integración del Teorema de Convolución en el plano (t, τ)",
+    "caption": "Figura 3.4 — Cambio de orden de integración en el Teorema de Convolución: integrar primero $t$ desde $\\tau$ hasta $\\infty$ (flecha roja punteada) equivale a integrar primero $\\tau$ desde $0$ hasta $t$ (flecha azul sólida) y luego $t$ desde $0$ hasta $\\infty$.",
+    "path": "../assets/u03_fig04_region_integracion_convolucion.svg",
+    "unit": "Unidad 3 — Transformada de Laplace e Introducción a Transformada $z$",
+    "topic_id": "tema-u3-derivadas-convolucion-integral",
+    "file": "02_fases/03_unidad3_transformada_laplace.md",
+    "line": 475
+  },
+  {
+    "id": "fig-u3-05",
+    "alt": "Señal periódica cuadrada y aproximación del impulso unitario Delta de Dirac",
+    "caption": "Figura 3.5 — (a) Onda cuadrada periódica de período $T = 2$ ($E = 1$ en $[0, 1)$, $0$ en $[1, 2)$). (b) Aproximación del impulso unitario $\\delta(t - t_0)$ mediante pulsos rectangulares de área constante $1$ cuando $a \\to 0^+$.",
+    "path": "../assets/u03_fig05_periodica_y_dirac.svg",
+    "unit": "Unidad 3 — Transformada de Laplace e Introducción a Transformada $z$",
+    "topic_id": "tema-u3-periodicas-dirac",
+    "file": "02_fases/03_unidad3_transformada_laplace.md",
+    "line": 658
+  },
+  {
+    "id": "fig-u3-06",
+    "alt": "Red eléctrica de dos mallas con inductor, dos resistores y capacitor",
+    "caption": "Figura 3.6 — Esquema de la red eléctrica de dos mallas evaluada en el Final 01/07/2023 (Ej. 4.b). En el nodo superior se cumple $i_1(t) = i_2(t) + i_3(t)$; las corrientes $i_2$ e $i_3$ se obtienen resolviendo el sistema algebraico en el dominio $s$.",
+    "path": "../assets/u03_fig06_red_electrica_dos_mallas.svg",
+    "unit": "Unidad 3 — Transformada de Laplace e Introducción a Transformada $z$",
+    "topic_id": "tema-u3-sistemas-edo-redes",
+    "file": "02_fases/03_unidad3_transformada_laplace.md",
+    "line": 731
+  },
+  {
+    "id": "fig-u3-07",
+    "alt": "Región de Convergencia (ROC) en el plano complejo z para el escalón discreto",
+    "caption": "Figura 3.7 — Representación de la Región de Convergencia (ROC) en el plano complejo $z$ para $x[n] = a^n u[n]$ (ilustrada para el escalón discreto unitario $u[n]$, con $a = 1$): cero en $z = 0$, polo en $z = 1$ y convergencia absoluta en el exterior $\\lvert z \\rvert > 1$.",
+    "path": "../assets/u03_fig07_roc_transformada_z.svg",
+    "unit": "Unidad 3 — Transformada de Laplace e Introducción a Transformada $z$",
+    "topic_id": "tema-u3-transformada-z",
+    "file": "02_fases/03_unidad3_transformada_laplace.md",
+    "line": 825
+  },
+  {
+    "id": "fig-u4-01",
+    "alt": "Base trigonométrica ortogonal e interpretación geométrica de la cancelación de integrales en menos pi a pi",
+    "caption": "Figura 4.1 — (A) Primeras funciones del sistema trigonométrico en $[-\\pi, \\pi]$. (B) El producto de dos armónicos distintos ($\\cos x \\cos 2x$) genera áreas positivas y negativas iguales cuya suma es $0$ (ortogonalidad), mientras que $\\cos^2 x \\ge 0$ acumula norma cuadrada $\\pi$.",
+    "path": "../assets/u04_fig01_ortogonalidad_armonicos.svg",
+    "unit": "Unidad 4 — Series de Fourier y Aplicaciones",
+    "topic_id": "tema-u4-ortogonalidad-coeficientes",
+    "file": "02_fases/04_unidad4_series_fourier.md",
+    "line": 109
+  },
+  {
+    "id": "fig-u4-02",
+    "alt": "Extensión periódica de la función del Final Dic 2025 Ej. 5 con círculos abiertos en límites laterales y círculos llenos en los puntos medios de Dirichlet",
+    "caption": "Figura 4.2 — Extensión periódica ($T = 2\\pi$) del [Ejercicio 4.1](#ej-u4-01) en $[-3\\pi, 3\\pi]$. Los círculos abiertos marcan los límites laterales $\\tilde{f}(x_0^-)$ y $\\tilde{f}(x_0^+)$; los círculos llenos rojos marcan el valor exacto $S(x_0)$ fijado por Dirichlet en los saltos ($3/2$ en $2k\\pi$ y $(3-\\pi)/2 \\approx -0{,}071$ en $(2k+1)\\pi$). El punto verde muestra que $x = 3{,}14 < \\pi$ permanece en el tramo continuo.",
+    "path": "../assets/u04_fig02_extension_periodica_dirichlet.svg",
+    "unit": "Unidad 4 — Series de Fourier y Aplicaciones",
+    "topic_id": "tema-u4-convergencia-gibbs-sumas",
+    "file": "02_fases/04_unidad4_series_fourier.md",
+    "line": 213
+  },
+  {
+    "id": "fig-u4-03",
+    "alt": "Fenómeno de Gibbs en la onda cuadrada impar con sumas parciales N=3, N=11 y N=51 y zoom en el sobrepico cerca de t=0",
+    "caption": "Figura 4.3 — Fenómeno de Gibbs en la onda cuadrada impar $f(t) = \\pm 1$ para sumas parciales hasta los armónicos $N = 3, 11$ y $51$. El zoom en (B) demuestra que al aumentar $N$ el primer pico se desplaza hacia $t = 0^+$, pero su amplitud permanece clavada cerca de $1{,}179$ ($\\approx 9\\%$ del salto total $\\Delta = 2$).",
+    "path": "../assets/u04_fig03_fenomeno_gibbs.svg",
+    "unit": "Unidad 4 — Series de Fourier y Aplicaciones",
+    "topic_id": "tema-u4-convergencia-gibbs-sumas",
+    "file": "02_fases/04_unidad4_series_fourier.md",
+    "line": 225
+  },
+  {
+    "id": "fig-u4-04",
+    "alt": "Corrimiento vertical de onda cuadrada para forzar simetría impar y comparación de extensiones par e impar en medio intervalo",
+    "caption": "Figura 4.4 — (A) Transformación vertical de la onda cuadrada $f(t) \\in \\{0, 2\\}$ restando su valor medio $c = 1$ para obtener $g(t) = f(t) - 1$ impar (solo $b_n$). (B) Para $f(t) = 3 - t$ en $(0, 3)$, la extensión par (cosenos, azul) resulta continua en todo $\\mathbb{R}$, mientras que la extensión impar (senos, roja) presenta saltos en $t = 6k$ donde la serie converge a $0$.",
+    "path": "../assets/u04_fig04_simetria_y_medio_intervalo.svg",
+    "unit": "Unidad 4 — Series de Fourier y Aplicaciones",
+    "topic_id": "tema-u4-simetrias-medio-intervalo",
+    "file": "02_fases/04_unidad4_series_fourier.md",
+    "line": 343
+  },
+  {
+    "id": "fig-u4-05",
+    "alt": "Fuerza impulsora periódica par y respuesta particular suavizada de x'' + 2x = F(t) del Final 01/12/2026 Ej. 4",
+    "caption": "Figura 4.5 — Resolución visual del [Ejercicio 4.4](#ej-u4-04) (Final 01/12/2026, Ej. 4). (A) Fuerza impulsora triangular par $F(t)$ y su truncamiento a 3 armónicos impares ($n = 1, 3, 5$). (B) Respuesta particular $x_p(t)$ frente al equilibrio cuasiestático $F(t)/2$: el armónico $n = 1$ responde **en fase** ($2 - 1^2 = +1 > 0$), mientras que los armónicos $n \\ge 3$ quedan invertidos ($2 - n^2 < 0$) y fuertemente atenuados ($O(1/n^4)$), suavizando por completo las esquinas.",
+    "path": "../assets/u04_fig05_fuerza_impulsora_periodica.svg",
+    "unit": "Unidad 4 — Series de Fourier y Aplicaciones",
+    "topic_id": "tema-u4-fuerza-impulsora-periodica",
+    "file": "02_fases/04_unidad4_series_fourier.md",
+    "line": 483
+  },
+  {
+    "id": "fig-u5-01",
+    "alt": "Clasificación de EDP lineales de segundo orden y flujo de separación de variables",
+    "caption": "Figura 5.1 — (A) Clasificación de EDP lineales de segundo orden con coeficientes constantes según $\\Delta = B^2 - 4AC$, destacando la ecuación hiperbólica de onda dentro del alcance de Informática. (B) Secuencia operativa de 4 pasos del método de separación de variables.",
+    "path": "../assets/u05_fig01_clasificacion_y_separacion_edp.svg",
+    "unit": "Unidad 5 — Ecuaciones en Derivadas Parciales (EDP)",
+    "topic_id": "tema-u5-clasificacion-separacion-variables",
+    "file": "02_fases/05_unidad5_edp.md",
+    "line": 51
+  },
+  {
+    "id": "fig-u5-02",
+    "alt": "Elemento diferencial de cuerda vibrante y modos normales de la ecuación de onda unidimensional",
+    "caption": "Figura 5.2 — (A) Elemento diferencial $[x, x+\\Delta x]$ de la cuerda tensada con fuerzas tangentes $\\mathbf{T}_1, \\mathbf{T}_2$ y ángulos pequeños $\\theta_1, \\theta_2$. (B) Primeros tres modos normales espaciales ($n = 1, 2, 3$) para $L = \\pi$ correspondientes al caso $-\\lambda^2 < 0$, junto con dos instantes ($at = \\pi/6$ y $\\pi/2$) de la solución del [Ejercicio 5.2](#ej-u5-02) (TP5 Ej. 11).",
+    "path": "../assets/u05_fig02_cuerda_vibrante_onda.svg",
+    "unit": "Unidad 5 — Ecuaciones en Derivadas Parciales (EDP)",
+    "topic_id": "tema-u5-ecuacion-onda",
+    "file": "02_fases/05_unidad5_edp.md",
+    "line": 178
+  },
+  {
+    "id": "fig-idx-01",
+    "alt": "Mapa conceptual de integración de las cinco unidades de Cálculo Avanzado AM4",
+    "caption": "Figura I.1 — Articulación curricular y jerarquía real de examen final de las cinco unidades de Cálculo Avanzado / AM4 (Ingeniería en Informática, UCASAL).",
+    "path": "../assets/idx_fig01_mapa_conceptual_am4.svg",
+    "unit": "Glosario, Índices y Formulario Maestro",
+    "topic_id": null,
+    "file": "04_indices/99_glosario_e_indice.md",
+    "line": 244
+  }
+]

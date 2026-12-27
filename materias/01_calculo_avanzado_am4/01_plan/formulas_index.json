@@ -1,0 +1,382 @@
+[
+  {
+    "id": "form-u1-edo-lineal-n",
+    "title": "Forma canónica de una EDO lineal de orden $n$",
+    "unit": "Unidad 1 — Ecuaciones Diferenciales Ordinarias de Primer Orden y Aplicaciones",
+    "topic_id": "tema-u1-definiciones-y-primitiva",
+    "topic_title": "1.1 Definiciones, clasificación, tipos de soluciones y EDO de una familia de curvas",
+    "file": "02_fases/01_unidad1_edo_primer_orden.md",
+    "line": 26,
+    "body_md": "**Forma canónica de una EDO lineal de orden $n$**\n\n$$a_n(x)\\frac{d^n y}{dx^n} + a_{n-1}(x)\\frac{d^{n-1} y}{dx^{n-1}} + \\cdots + a_1(x)\\frac{dy}{dx} + a_0(x)y = g(x)$$\n\n| Símbolo | Significado físico / matemático | Dominio / Unidades | Restricciones |\n| --- | --- | --- | --- |\n| $x$ | Variable independiente (tiempo, posición, etc.) | $x \\in I \\subseteq \\mathbb{R}$ | Intervalo $I$ abierto, cerrado o infinito |\n| $y = y(x)$ | Variable dependiente (incógnita) | $y \\in C^n(I)$ | Solo aparece con exponente $1$ (sin funciones no lineales de $y$) |\n| $y', \\dots, y^{(n)}$ | Derivadas ordinarias sucesivas de $y$ respecto de $x$ | $C^{n-k}(I)$ | Todas de **primer grado** y sin productos entre sí |\n| $a_k(x)$ | Coeficientes variables o constantes ($k=0,\\dots,n$) | Funciones de $x$ en $I$ | Dependen **únicamente** de $x$; $a_n(x) \\neq 0$ en $I$ |\n| $g(x)$ | Término independiente (forzamiento o entrada) | Función de $x$ en $I$ | Si $g(x) \\equiv 0$, la EDO es **homogénea** |\n\n- **Hipótesis / Validez:** Las dos condiciones equivalentes de linealidad son: (i) $y$ y todas sus derivadas son de primer grado (exponente $1$), y (ii) cada coeficiente $a_k$ y el término $g$ dependen exclusivamente de la variable independiente $x$ (no de $y$ ni de sus derivadas)."
+  },
+  {
+    "id": "form-u1-existencia-unicidad",
+    "title": "Teorema de Existencia y Unicidad (para PVI de 1.° orden)",
+    "unit": "Unidad 1 — Ecuaciones Diferenciales Ordinarias de Primer Orden y Aplicaciones",
+    "topic_id": "tema-u1-pvi-existencia-unicidad",
+    "topic_title": "1.2 Problema de Valor Inicial (PVI) y Teorema de Existencia y Unicidad",
+    "file": "02_fases/01_unidad1_edo_primer_orden.md",
+    "line": 147,
+    "body_md": "**Teorema de Existencia y Unicidad (para PVI de 1.° orden)**\n\nSea $R = \\{(x, y) \\in \\mathbb{R}^2 : a \\le x \\le b,\\; c \\le y \\le d\\}$ una región rectangular cerrada del plano $xy$ que contiene al punto $(x_0, y_0)$ en su **interior** ($a < x_0 < b$, $c < y_0 < d$).\n\n$$\\text{Si } f(x, y) \\text{ y } \\frac{\\partial f}{\\partial y}(x, y) \\text{ son continuas en } R \\implies \\exists\\, I_0 = (x_0 - h,\\, x_0 + h) \\subseteq [a, b] \\ (h > 0)$$\n$$\\text{y existe una \\textbf{única} función } y(x) \\text{ definida en } I_0 \\text{ que satisface } y' = f(x, y),\\; y(x_0) = y_0.$$\n\n| Símbolo | Significado físico / matemático | Dominio / Unidades | Restricciones |\n| --- | --- | --- | --- |\n| $f(x, y)$ | Segundo miembro de la EDO en forma normal $y' = f(x,y)$ | $\\mathbb{R}^2 \\to \\mathbb{R}$ | Debe estar **despejada** $y'$ antes de definir $f$ |\n| $\\partial f/\\partial y$ | Derivada parcial de $f$ respecto de $y$ | $\\mathbb{R}^2 \\to \\mathbb{R}$ | Debe ser continua en $R$ para garantizar **unicidad** |\n| $R$ | Rectángulo cerrado de análisis | $[a,b]\\times[c,d] \\subset \\mathbb{R}^2$ | $(x_0, y_0)$ debe pertenecer al **interior** de $R$ |\n| $I_0$ | Intervalo abierto local de existencia y unicidad | $(x_0 - h, x_0 + h)$, $h > 0$ | Garantiza unicidad *local*; no fija el tamaño exacto de $h$ |\n\n- **Hipótesis / Validez:** Las condiciones de continuidad de $f$ y $\\partial f/\\partial y$ en $R$ son **suficientes, pero NO necesarias**. Si $f$ es continua pero $\\partial f/\\partial y$ no lo es, puede existir más de una solución (o igualmente una sola)."
+  },
+  {
+    "id": "form-u1-separables",
+    "title": "Ecuación diferencial a variables separables",
+    "unit": "Unidad 1 — Ecuaciones Diferenciales Ordinarias de Primer Orden y Aplicaciones",
+    "topic_id": "tema-u1-metodos-resolucion",
+    "topic_title": "1.3 Variables separables, EDO lineal (factor integrante) y ecuación de Bernoulli",
+    "file": "02_fases/01_unidad1_edo_primer_orden.md",
+    "line": 255,
+    "body_md": "**Ecuación diferencial a variables separables**\n\n$$\\frac{dy}{dx} = g(x)\\,h(y) \\;\\Longrightarrow\\; \\int \\frac{dy}{h(y)} = \\int g(x)\\,dx + C \\qquad (h(y) \\neq 0)$$\n\n| Símbolo | Significado físico / matemático | Dominio / Unidades | Restricciones |\n| --- | --- | --- | --- |\n| $g(x)$ | Factor que depende **solo** de $x$ | Continua en $I_x \\subseteq \\mathbb{R}$ | — |\n| $h(y)$ | Factor que depende **solo** de $y$ | Continua en $I_y \\subseteq \\mathbb{R}$ | Si $h(y_0)=0$, $y \\equiv y_0$ es solución constante |\n| $C$ | Constante arbitraria de integración | $C \\in \\mathbb{R}$ | Se fija con la condición inicial del PVI |\n\n- **Hipótesis / Validez:** Al dividir por $h(y)$ se asume $h(y) \\neq 0$. Siempre se deben comprobar por separado las raíces $y_0$ de $h(y) = 0$: las funciones constantes $y(x) \\equiv y_0$ son soluciones de equilibrio que pueden ser soluciones singulares perdidas al dividir."
+  },
+  {
+    "id": "form-u1-factor-integrante",
+    "title": "Factor integrante y solución general de la EDO lineal de 1.° orden",
+    "unit": "Unidad 1 — Ecuaciones Diferenciales Ordinarias de Primer Orden y Aplicaciones",
+    "topic_id": "tema-u1-metodos-resolucion",
+    "topic_title": "1.3 Variables separables, EDO lineal (factor integrante) y ecuación de Bernoulli",
+    "file": "02_fases/01_unidad1_edo_primer_orden.md",
+    "line": 280,
+    "body_md": "**Factor integrante y solución general de la EDO lineal de 1.° orden**\n\n$$y' + a(x)\\,y = b(x) \\implies \\mu(x) = e^{\\int a(x)\\,dx}, \\qquad y(x) = e^{-\\int a(x)\\,dx}\\!\\left(\\int e^{\\int a(x)\\,dx}\\,b(x)\\,dx + C\\right)$$\n\n| Símbolo | Significado físico / matemático | Dominio / Unidades | Restricciones |\n| --- | --- | --- | --- |\n| $a(x)$ | Coeficiente de $y$ en la **forma estándar** | Continua en $I \\subseteq \\mathbb{R}$ | Exige coeficiente $1$ delante de $y'$ |\n| $b(x)$ | Término independiente (entrada/excitación) | Continua en $I \\subseteq \\mathbb{R}$ | Si $b(x) \\equiv 0$, $y_h(x) = Ce^{-\\int a(x)\\,dx}$ |\n| $\\mu(x)$ | Factor integrante ($\\mu'(x) = a(x)\\mu(x)$) | $\\mu(x) > 0$ en $I$ | Nunca se anula en $I$ |\n| $A(x)$ | Una primitiva fija de $a(x)$ ($A'(x) = a(x)$) | $C^1(I)$ | Se elige constante de integración $0$ |\n| $C$ | Constante arbitraria de integración | $C \\in \\mathbb{R}$ | — |\n\n- **Hipótesis / Validez:** La ecuación debe escribirse primero en forma estándar (dividiendo por $a_1(x) \\neq 0$ en $I$), y $a(x), b(x)$ deben ser continuas en $I$."
+  },
+  {
+    "id": "form-u1-bernoulli",
+    "title": "Reducción de la ecuación de Bernoulli (todos los casos de $n \\in \\mathbb{R}$)",
+    "unit": "Unidad 1 — Ecuaciones Diferenciales Ordinarias de Primer Orden y Aplicaciones",
+    "topic_id": "tema-u1-metodos-resolucion",
+    "topic_title": "1.3 Variables separables, EDO lineal (factor integrante) y ecuación de Bernoulli",
+    "file": "02_fases/01_unidad1_edo_primer_orden.md",
+    "line": 344,
+    "body_md": "**Reducción de la ecuación de Bernoulli (todos los casos de $n \\in \\mathbb{R}$)**\n\n$$y' + a(x)\\,y = b(x)\\,y^n \\;\\xrightarrow{\\;z = y^{1-n}\\;(n \\neq 0, 1)\\;}\\; z' + (1 - n)\\,a(x)\\,z = (1 - n)\\,b(x)$$\n\n| Símbolo | Significado físico / matemático | Dominio / Unidades | Restricciones |\n| --- | --- | --- | --- |\n| $n$ | Exponente real de $y$ en el segundo miembro | $n \\in \\mathbb{R}$ | Determina si la EDO es lineal ($n=0,1$) o no lineal ($n\\neq 0,1$) |\n| $a(x), b(x)$ | Funciones continuas de la variable independiente | $C(I)$ | Coeficiente de $y'$ ya normalizado a $1$ |\n| $z$ | Variable auxiliar de linealización | $z = y^{1-n}$ | Solo aplica para $n \\neq 0$ y $n \\neq 1$ |\n\n- **Hipótesis / Validez:** Al dividir por $y^n$ se asume $y \\neq 0$. Si $n > 0$, verificar además si $y(x) \\equiv 0$ es una solución trivial/singular perdida."
+  },
+  {
+    "id": "form-u1-enfriamiento-newton",
+    "title": "Ley de Enfriamiento / Calentamiento de Newton",
+    "unit": "Unidad 1 — Ecuaciones Diferenciales Ordinarias de Primer Orden y Aplicaciones",
+    "topic_id": "tema-u1-modelos-informatica",
+    "topic_title": "1.4 Modelos prioritarios para Informática: Enfriamiento de Newton, Mezclas y Circuito RC",
+    "file": "02_fases/01_unidad1_edo_primer_orden.md",
+    "line": 485,
+    "body_md": "**Ley de Enfriamiento / Calentamiento de Newton**\n\n$$\\frac{dT}{dt} = k\\,(T - T_m), \\quad T(0) = T_0 \\;\\Longrightarrow\\; T(t) = T_m + (T_0 - T_m)\\,e^{kt}$$\n\n| Símbolo | Significado físico / matemático | Dominio / Unidades | Restricciones |\n| --- | --- | --- | --- |\n| $T(t)$ | Temperatura del cuerpo en el instante $t$ | $^\\circ\\mathrm{C}$ o $^\\circ\\mathrm{F}$ | Tiende asintóticamente a $T_m$ si $t \\to \\infty$ |\n| $T_m$ | Temperatura ambiente del medio (constante) | $^\\circ\\mathrm{C}$ o $^\\circ\\mathrm{F}$ | En los apuntes UCASAL suele escribirse $T_A$ |\n| $T_0$ | Temperatura inicial del cuerpo en $t = 0$ | $^\\circ\\mathrm{C}$ o $^\\circ\\mathrm{F}$ | Si $T_0 > T_m$ enfría; si $T_0 < T_m$ calienta |\n| $k$ | Constante de proporcionalidad térmica | $\\mathrm{min}^{-1}$ o $\\mathrm{s}^{-1}$ | **$k < 0$** siempre (tanto para enfriar como para calentar) |\n| $t$ | Tiempo transcurrido | $t \\ge 0$ [min, s o h] | Misma unidad temporal que $k^{-1}$ |\n\n- **Hipótesis / Validez:** La EDO es de 1.° orden, **lineal** y a **variables separables**. Requiere $T_m$ constante y distribución térmica uniforme en el cuerpo."
+  },
+  {
+    "id": "form-u1-mezclas",
+    "title": "Ecuación diferencial de mezclas (volumen constante o variable)",
+    "unit": "Unidad 1 — Ecuaciones Diferenciales Ordinarias de Primer Orden y Aplicaciones",
+    "topic_id": "tema-u1-modelos-informatica",
+    "topic_title": "1.4 Modelos prioritarios para Informática: Enfriamiento de Newton, Mezclas y Circuito RC",
+    "file": "02_fases/01_unidad1_edo_primer_orden.md",
+    "line": 521,
+    "body_md": "**Ecuación diferencial de mezclas (volumen constante o variable)**\n\n$$\\frac{dA}{dt} + \\frac{r_s}{V_0 + (r_e - r_s)\\,t}\\,A(t) = r_e\\,c_e, \\qquad A(0) = A_0$$\n\n| Símbolo | Significado físico / matemático | Dominio / Unidades | Restricciones |\n| --- | --- | --- | --- |\n| $A(t)$ | Masa de sal disuelta en el tanque en el instante $t$ | lb o kg | $A(t) \\ge 0$; **NO** es la concentración |\n| $V(t)$ | Volumen de líquido: $V(t) = V_0 + (r_e - r_s)t$ | gal o L | Debe cumplirse $0 < V(t) \\le V_{\\max}$ |\n| $V_0$ | Volumen inicial de líquido en $t = 0$ | gal o L | **NO** confundir con $A_0$ |\n| $r_e,\\ r_s$ | Caudales volumétricos de entrada y salida | gal/min o L/min | Constantes no negativas |\n| $c_e$ | Concentración de sal del flujo entrante | lb/gal o kg/L | Si entra agua pura, $c_e = 0$ |\n| $c_s(t)$ | Concentración saliente: $c_s(t) = A(t)/V(t)$ | lb/gal o kg/L | Hipótesis de mezcla instantánea homogénea |\n\n- **Hipótesis / Validez:** Es una EDO de 1.° orden, **lineal** (se resuelve con factor integrante). *Equivalencia con las diapositivas de cátedra (`Aplicaciones 1`):* $Q(t) \\equiv V(t)$, $\\lambda_e, \\lambda_s \\equiv c_e, c_s$ y $V_e, V_s \\equiv r_e, r_s$."
+  },
+  {
+    "id": "form-u1-circuito-rc",
+    "title": "Circuito $RC$ en serie (2.ª Ley de Kirchhoff)",
+    "unit": "Unidad 1 — Ecuaciones Diferenciales Ordinarias de Primer Orden y Aplicaciones",
+    "topic_id": "tema-u1-modelos-informatica",
+    "topic_title": "1.4 Modelos prioritarios para Informática: Enfriamiento de Newton, Mezclas y Circuito RC",
+    "file": "02_fases/01_unidad1_edo_primer_orden.md",
+    "line": 559,
+    "body_md": "**Circuito $RC$ en serie (2.ª Ley de Kirchhoff)**\n\n$$R\\frac{dq}{dt} + \\frac{1}{C}\\,q = E(t), \\quad q(0) = q_0 \\qquad \\xrightarrow{\\;E(t)=E_0\\text{ cte.}\\;}\\qquad q(t) = C E_0 + (q_0 - C E_0)\\,e^{-\\frac{t}{RC}}$$\n\n| Símbolo | Significado físico / matemático | Dominio / Unidades (SI) | Restricciones |\n| --- | --- | --- | --- |\n| $q(t)$ | Carga eléctrica en el capacitor | culombios [$\\mathrm{C}$] | $i(t) = dq/dt$ |\n| $i(t)$ | Corriente eléctrica en la malla | amperios [$\\mathrm{A} = \\mathrm{C/s}$] | En $E_0$ cte.: $i(t) = \\frac{E_0 - q_0/C}{R}e^{-t/(RC)}$ |\n| $R$ | Resistencia eléctrica | ohmios [$\\Omega$] | $R > 0$ |\n| $C$ | Capacitancia del condensador | faradios [$\\mathrm{F}$] | $C > 0$ |\n| $E(t)$ | Fuerza electromotriz (tensión aplicada) | voltios [$\\mathrm{V}$] | Constante, sinusoidal o por tramos |\n| $\\tau = RC$ | Constante de tiempo del circuito | segundos [$\\mathrm{s}$] | Controla la rapidez de carga/descarga |\n\n- **Hipótesis / Validez:** EDO lineal de 1.° orden con factor integrante $\\mu(t) = e^{t/(RC)}$. Al llevar a forma estándar se divide siempre por $R$: $q' + \\frac{1}{RC}q = \\frac{E(t)}{R}$."
+  },
+  {
+    "id": "form-u2-superposicion",
+    "title": "Principio de Superposición (EDO lineales homogéneas)",
+    "unit": "Unidad 2 — Ecuaciones Diferenciales Lineales de Orden Superior y Modelos",
+    "topic_id": "tema-u2-teoria-preliminar-wronskiano",
+    "topic_title": "2.1 Teoría preliminar, Principio de Superposición, Wronskiano y Conjunto Fundamental",
+    "file": "02_fases/02_unidad2_edo_orden_superior.md",
+    "line": 28,
+    "body_md": "**Principio de Superposición (EDO lineales homogéneas)**\n\nSi $y_1(x), y_2(x), \\dots, y_k(x)$ son soluciones de la EDO lineal homogénea $L[y] = 0$ en un intervalo $I$, entonces toda combinación lineal:\n$$y(x) = c_1 y_1(x) + c_2 y_2(x) + \\cdots + c_k y_k(x) \\qquad (c_1, \\dots, c_k \\in \\mathbb{R})$$\ntambién es solución de $L[y] = 0$ en $I$.\n\n| Símbolo | Significado físico / matemático | Dominio / Unidades | Restricciones |\n| --- | --- | --- | --- |\n| $L$ | Operador diferencial lineal de orden $n$ | $C^n(I) \\to C(I)$ | Solo válido si $L[y] = 0$ (**homogénea**) |\n| $y_1, \\dots, y_k$ | Soluciones individuales de $L[y] = 0$ | $C^n(I)$ | No exige aún que sean LI |\n| $c_1, \\dots, c_k$ | Constantes reales arbitrarias | $\\mathbb{R}$ | Coeficientes constantes de la combinación lineal |\n\n- **Hipótesis / Validez:** Exclusivo para EDO **lineales y homogéneas** ($g(x) \\equiv 0$). **Corolarios:** (1) todo múltiplo constante $c\\,y_1(x)$ de una solución también es solución; (2) una EDO lineal homogénea siempre posee la solución trivial $y(x) \\equiv 0$."
+  },
+  {
+    "id": "form-u2-wronskiano",
+    "title": "Determinante Wronskiano y criterio de independencia lineal",
+    "unit": "Unidad 2 — Ecuaciones Diferenciales Lineales de Orden Superior y Modelos",
+    "topic_id": "tema-u2-teoria-preliminar-wronskiano",
+    "topic_title": "2.1 Teoría preliminar, Principio de Superposición, Wronskiano y Conjunto Fundamental",
+    "file": "02_fases/02_unidad2_edo_orden_superior.md",
+    "line": 91,
+    "body_md": "**Determinante Wronskiano y criterio de independencia lineal**\n\n$$W(f_1, f_2, \\dots, f_n)(x) = \\begin{vmatrix} f_1 & f_2 & \\cdots & f_n \\\\ f_1' & f_2' & \\cdots & f_n' \\\\ \\vdots & \\vdots & \\ddots & \\vdots \\\\ f_1^{(n-1)} & f_2^{(n-1)} & \\cdots & f_n^{(n-1)} \\end{vmatrix}$$\n\nSi $y_1, \\dots, y_n$ son $n$ **soluciones** de una EDO lineal homogénea de orden $n$ en $I$ (con $a_n(x) \\neq 0$ y coeficientes continuos):\n$$\\{y_1, \\dots, y_n\\} \\text{ es LI en } I \\;\\Longleftrightarrow\\; W(y_1, \\dots, y_n)(x) \\neq 0 \\quad \\forall x \\in I$$\n\n| Símbolo | Significado físico / matemático | Dominio / Unidades | Restricciones |\n| --- | --- | --- | --- |\n| $W(f_1,\\dots,f_n)$ | Determinante de orden $n \\times n$ de funciones y derivadas | Función escalar en $I$ | Requiere $f_j \\in C^{n-1}(I)$ |\n| $\\{y_1, \\dots, y_n\\}$ | **Conjunto fundamental de soluciones** (si es LI) | $n$ soluciones en $I$ | Cantidad exacta igual al orden $n$ |\n| $y_c(x)$ | Solución general homogénea (complementaria) | $\\sum_{j=1}^n c_j y_j(x)$ | Contiene $n$ constantes arbitrarias |\n\n- **Hipótesis / Validez:** El bicondicional ($\\Leftrightarrow$) vale **exclusivamente** cuando las $n$ funciones son soluciones de una **misma** EDO lineal homogénea de orden $n$ con coeficientes continuos y $a_n(x) \\neq 0$ en $I$."
+  },
+  {
+    "id": "form-u2-homogenea-constantes",
+    "title": "Soluciones de la EDO lineal homogénea con coeficientes constantes",
+    "unit": "Unidad 2 — Ecuaciones Diferenciales Lineales de Orden Superior y Modelos",
+    "topic_id": "tema-u2-homogeneas-coef-constantes",
+    "topic_title": "2.2 EDO lineales homogéneas con coeficientes constantes",
+    "file": "02_fases/02_unidad2_edo_orden_superior.md",
+    "line": 215,
+    "body_md": "**Soluciones de la EDO lineal homogénea con coeficientes constantes**\n\nPara $ay'' + by' + cy = 0$ (o en forma mónica $y'' + py' + qy = 0$) con ecuación auxiliar $P(m) = 0$:\n\n| Caso | Discriminante / Raíces | Conjunto fundamental | Solución general real $y_c(x)$ |\n| --- | --- | --- | --- |\n| **I. Reales distintas** | $\\Delta > 0$: $m_1 \\neq m_2 \\in \\mathbb{R}$ | $\\{e^{m_1 x},\\; e^{m_2 x}\\}$ | $c_1 e^{m_1 x} + c_2 e^{m_2 x}$ |\n| **II. Reales iguales** | $\\Delta = 0$: $m_1 = m_2 = -\\frac{b}{2a}$ | $\\{e^{m_1 x},\\; x e^{m_1 x}\\}$ | $(c_1 + c_2 x)\\,e^{m_1 x}$ |\n| **III. Complejas conjugadas** | $\\Delta < 0$: $m_{1,2} = \\alpha \\pm i\\beta$ ($\\beta > 0$) | $\\{e^{\\alpha x}\\cos\\beta x,\\; e^{\\alpha x}\\operatorname{sen}\\beta x\\}$ | $e^{\\alpha x}\\bigl(c_1\\cos\\beta x + c_2\\operatorname{sen}\\beta x\\bigr)$ |\n\n**Extensión a orden $n$ con multiplicidad $k$:**\n- Raíz real $m$ de multiplicidad $k$: aporta $\\{e^{mx},\\; xe^{mx},\\; \\dots,\\; x^{k-1}e^{mx}\\}$.\n- Par complejo conjugado $\\alpha \\pm i\\beta$ de multiplicidad $k$: aporta $\\{x^j e^{\\alpha x}\\cos\\beta x,\\; x^j e^{\\alpha x}\\operatorname{sen}\\beta x\\}_{j=0}^{k-1}$.\n\n- **Hipótesis / Validez:** Coeficientes $a_k \\in \\mathbb{R}$ constantes y $a_n \\neq 0$. El intervalo de validez es todo $(-\\infty, +\\infty)$."
+  },
+  {
+    "id": "form-u2-no-homogenea-estructura",
+    "title": "Teorema de estructura de las EDO lineales no homogéneas",
+    "unit": "Unidad 2 — Ecuaciones Diferenciales Lineales de Orden Superior y Modelos",
+    "topic_id": "tema-u2-no-homogeneas-coef-indeterminados",
+    "topic_title": "2.3 EDO lineales no homogéneas y Método de Coeficientes Indeterminados",
+    "file": "02_fases/02_unidad2_edo_orden_superior.md",
+    "line": 346,
+    "body_md": "**Teorema de estructura de las EDO lineales no homogéneas**\n\nSea $y_p(x)$ **cualquier** solución particular (sin parámetros) de $L[y] = g(x)$ en $I$, y sea $y_c(x) = c_1 y_1(x) + \\dots + c_n y_n(x)$ la solución general de la homogénea asociada $L[y] = 0$ en $I$. Entonces la **solución general** de $L[y] = g(x)$ en $I$ es:\n$$y(x) = y_c(x) + y_p(x) = c_1 y_1(x) + \\cdots + c_n y_n(x) + y_p(x)$$\n\n| Símbolo | Significado físico / matemático | Dominio / Unidades | Restricciones |\n| --- | --- | --- | --- |\n| $y_c(x)$ | Solución **complementaria** (de $L[y] = 0$) | $C^n(I)$ | Contiene las $n$ constantes arbitrarias |\n| $y_p(x)$ | Solución **particular** (de $L[y] = g(x)$) | $C^n(I)$ | **Sin** constantes arbitrarias |\n| $g(x)$ | Término no homogéneo (entrada / excitación) | $C(I)$ | No idénticamente nulo |\n\n- **Hipótesis / Validez:** Coeficientes continuos en $I$ y $a_n(x) \\neq 0$ en $I$. Si $g(x) = g_1(x) + \\dots + g_k(x)$, por el **principio de superposición no homogéneo** se halla $y_{pi}$ para cada $g_i$ y se suma: $y_p = y_{p1} + \\dots + y_{pk}$."
+  },
+  {
+    "id": "form-u2-duplicidad-exp",
+    "title": "Caso de duplicidad simple para excitación exponencial",
+    "unit": "Unidad 2 — Ecuaciones Diferenciales Lineales de Orden Superior y Modelos",
+    "topic_id": "tema-u2-no-homogeneas-coef-indeterminados",
+    "topic_title": "2.3 EDO lineales no homogéneas y Método de Coeficientes Indeterminados",
+    "file": "02_fases/02_unidad2_edo_orden_superior.md",
+    "line": 406,
+    "body_md": "**Caso de duplicidad simple para excitación exponencial**\n\nEn $a y'' + b y' + c y = e^{kx}$ ($a \\neq 0$), si $k$ es una raíz **simple** de la ecuación auxiliar $P(m) = am^2 + bm + c = 0$:\n$$y_p(x) = A\\,x\\,e^{kx}, \\qquad A = \\frac{1}{2ak + b} = \\frac{1}{P'(k)}$$\n\n| Símbolo | Significado físico / matemático | Dominio / Unidades | Restricciones |\n| --- | --- | --- | --- |\n| $a, b, c$ | Coeficientes constantes de la EDO | $\\mathbb{R}$ | $a \\neq 0$ |\n| $k$ | Exponente del término $e^{kx}$ | $\\mathbb{R}$ (o $\\mathbb{C}$) | Raíz **simple** de $P(m)=0$: $P(k)=0$ y $P'(k)\\neq 0$ |\n| $A$ | Coeficiente indeterminado exacto | $\\mathbb{R}$ | $2ak + b \\neq 0$ (si fuera $0$, $k$ sería raíz doble $\\implies y_p = Ax^2 e^{kx}$) |\n\n- **Hipótesis / Validez:** Exige que $k$ sea raíz de multiplicidad **uno** ($2ak + b \\neq 0$)."
+  },
+  {
+    "id": "form-u2-masa-resorte-libre",
+    "title": "Movimiento armónico simple (MAS) y forma alternativa",
+    "unit": "Unidad 2 — Ecuaciones Diferenciales Lineales de Orden Superior y Modelos",
+    "topic_id": "tema-u2-masa-resorte-libre",
+    "topic_title": "2.4 Sistema masa-resorte: movimiento libre no amortiguado y libre amortiguado",
+    "file": "02_fases/02_unidad2_edo_orden_superior.md",
+    "line": 529,
+    "body_md": "**Movimiento armónico simple (MAS) y forma alternativa**\n\n$$\\frac{d^2 x}{dt^2} + \\omega_0^2\\,x = 0, \\quad \\omega_0 = \\sqrt{\\frac{k}{m}} \\;\\Longrightarrow\\; x(t) = c_1\\cos(\\omega_0 t) + c_2\\operatorname{sen}(\\omega_0 t) = A\\operatorname{sen}(\\omega_0 t + \\phi)$$\n\n$$T = \\frac{2\\pi}{\\omega_0}, \\qquad f = \\frac{1}{T} = \\frac{\\omega_0}{2\\pi}, \\qquad A = \\sqrt{c_1^2 + c_2^2}, \\qquad \\operatorname{sen}\\phi = \\frac{c_1}{A}, \\quad \\cos\\phi = \\frac{c_2}{A}, \\quad \\tan\\phi = \\frac{c_1}{c_2}$$\n\n| Símbolo | Significado físico / matemático | Unidades (SI / Inglés) | Restricciones |\n| --- | --- | --- | --- |\n| $x(t)$ | Desplazamiento desde el equilibrio estático | $\\mathrm{m}$ / $\\mathrm{pie}$ | $+x$ hacia abajo |\n| $m$ | Masa suspendida ($m = W/g$) | $\\mathrm{kg}$ / $\\mathrm{slug}$ | $m > 0$ |\n| $k$ | Constante elástica del resorte ($k = W/s$) | $\\mathrm{N/m}$ / $\\mathrm{lb/pie}$ | $k > 0$ |\n| $\\omega_0$ | Frecuencia circular natural | $\\mathrm{rad/s}$ | $\\omega_0 = \\sqrt{k/m}$ |\n| $A, \\phi$ | Amplitud y ángulo de fase | $\\mathrm{m}$ (o $\\mathrm{pie}$), $\\mathrm{rad}$ | El cuadrante de $\\phi$ lo fijan los signos de $c_1, c_2$ |\n\n- **Hipótesis / Validez:** Sin fricción ($\\beta = 0$) ni fuerzas externas ($f(t) = 0$). La energía mecánica se conserva y la oscilación es perpetua con amplitud constante $A$."
+  },
+  {
+    "id": "form-u2-masa-resorte-amortiguado",
+    "title": "Ecuación y raíces del movimiento libre amortiguado",
+    "unit": "Unidad 2 — Ecuaciones Diferenciales Lineales de Orden Superior y Modelos",
+    "topic_id": "tema-u2-masa-resorte-libre",
+    "topic_title": "2.4 Sistema masa-resorte: movimiento libre no amortiguado y libre amortiguado",
+    "file": "02_fases/02_unidad2_edo_orden_superior.md",
+    "line": 552,
+    "body_md": "**Ecuación y raíces del movimiento libre amortiguado**\n\n$$\\frac{d^2 x}{dt^2} + 2\\lambda\\frac{dx}{dt} + \\omega_0^2\\,x = 0, \\qquad 2\\lambda = \\frac{\\beta}{m}, \\quad \\omega_0^2 = \\frac{k}{m} \\;\\Longrightarrow\\; r_{1,2} = -\\lambda \\pm \\sqrt{\\lambda^2 - \\omega_0^2}$$\n\n| Símbolo | Significado físico / matemático | Unidades (SI / Inglés) | Restricciones |\n| --- | --- | --- | --- |\n| $\\beta$ | Constante de amortiguamiento viscoso | $\\mathrm{N\\cdot s/m}$ / $\\mathrm{lb\\cdot s/pie}$ | $\\beta > 0$ |\n| $\\lambda$ | Parámetro de amortiguamiento ($\\beta / 2m$) | $\\mathrm{s}^{-1}$ | $\\lambda > 0$ |\n| $\\omega_d$ | Cuasifrecuencia (solo subamortiguado) | $\\mathrm{rad/s}$ | $\\omega_d = \\sqrt{\\omega_0^2 - \\lambda^2}$ |\n\n- **Hipótesis / Validez:** Como $\\lambda > 0$ y $\\omega_0 > 0$, en los **tres** casos las raíces tienen parte real estrictamente negativa, por lo que $\\lim_{t\\to\\infty} x(t) = 0$."
+  },
+  {
+    "id": "form-u2-forzado-resonancia",
+    "title": "Movimiento forzado no amortiguado y resonancia pura",
+    "unit": "Unidad 2 — Ecuaciones Diferenciales Lineales de Orden Superior y Modelos",
+    "topic_id": "tema-u2-masa-resorte-forzado-lrc",
+    "topic_title": "2.5 Movimiento forzado, resonancia pura y Circuito LRC en serie",
+    "file": "02_fases/02_unidad2_edo_orden_superior.md",
+    "line": 647,
+    "body_md": "**Movimiento forzado no amortiguado y resonancia pura**\n\nPara $\\dfrac{d^2 x}{dt^2} + \\omega_0^2\\,x = \\dfrac{F_0}{m}\\cos(\\omega t)$ con reposo inicial $x(0) = 0,\\ x'(0) = 0$:\n\n$$x(t) = \\begin{cases} \\dfrac{F_0}{m(\\omega_0^2 - \\omega^2)}\\bigl(\\cos\\omega t - \\cos\\omega_0 t\\bigr), & \\text{si } \\omega \\neq \\omega_0 \\quad (\\text{acotada}) \\\\[10pt] \\dfrac{F_0}{2m\\omega_0}\\,t\\,\\operatorname{sen}(\\omega_0 t), & \\text{si } \\omega = \\omega_0 \\quad (\\textbf{resonancia pura}) \\end{cases}$$\n\n| Símbolo | Significado físico / matemático | Unidades (SI / Inglés) | Restricciones |\n| --- | --- | --- | --- |\n| $\\omega_0$ | Frecuencia circular natural ($\\sqrt{k/m}$) | $\\mathrm{rad/s}$ | $\\omega_0 > 0$ |\n| $\\omega$ | Frecuencia circular de la fuerza externa | $\\mathrm{rad/s}$ | $\\omega > 0$ |\n| $F_0$ | Amplitud de la fuerza externa $f(t)$ | $\\mathrm{N}$ / $\\mathrm{lb}$ | $F_0 > 0$ |\n| $C = \\frac{F_0}{2m\\omega_0}$ | Pendiente de la envolvente lineal en resonancia | $\\mathrm{m/s}$ / $\\mathrm{pie/s}$ | Envuelve a $x(t)$ entre $\\pm Ct$ |\n\n- **Hipótesis / Validez:** Modelo idealizado con $\\beta = 0$. En sistemas reales siempre existe algo de amortiguamiento ($\\beta > 0$), que limita la amplitud máxima aunque sigue pudiendo provocar daños estructurales graves si $\\omega \\approx \\omega_0$. *(Nota de notación: en el Final 13/12/2022 las letras $\\omega$ y $\\omega_0$ aparecen intercambiadas respecto de la convención habitual; el significado físico es idéntico).*"
+  },
+  {
+    "id": "form-u2-circuito-lrc",
+    "title": "Circuito $LRC$ en serie y criterio de sobreamortiguamiento",
+    "unit": "Unidad 2 — Ecuaciones Diferenciales Lineales de Orden Superior y Modelos",
+    "topic_id": "tema-u2-masa-resorte-forzado-lrc",
+    "topic_title": "2.5 Movimiento forzado, resonancia pura y Circuito LRC en serie",
+    "file": "02_fases/02_unidad2_edo_orden_superior.md",
+    "line": 673,
+    "body_md": "**Circuito $LRC$ en serie y criterio de sobreamortiguamiento**\n\n$$L\\frac{d^2 q}{dt^2} + R\\frac{dq}{dt} + \\frac{1}{C}\\,q = E(t) \\qquad \\text{Discriminante: } \\Delta = R^2 - \\frac{4L}{C}$$\n\n| Símbolo | Significado físico / matemático | Unidades (SI) | Restricciones |\n| --- | --- | --- | --- |\n| $L$ | Inductancia | henrios [$\\mathrm{H}$] | $L > 0$ |\n| $R$ | Resistencia eléctrica | ohmios [$\\Omega$] | $R \\ge 0$ |\n| $C$ | Capacitancia | faradios [$\\mathrm{F}$] | $C > 0$ |\n| $q(t), i(t)$ | Carga del capacitor y corriente ($i = dq/dt$) | $\\mathrm{C}$, $\\mathrm{A}$ | — |\n| $E(t)$ | Fuerza electromotriz aplicada | voltios [$\\mathrm{V}$] | Si $E \\equiv 0$, circuito libre |\n\n- **Clasificación eléctrica (análogo directo al masa-resorte):**\n  - **Sobreamortiguado:** $R^2 - \\dfrac{4L}{C} > 0 \\iff R > 2\\sqrt{\\dfrac{L}{C}}$ (dos raíces reales negativas distintas; descarga sin oscilar).\n  - **Críticamente amortiguado:** $R^2 - \\dfrac{4L}{C} = 0 \\iff R = 2\\sqrt{\\dfrac{L}{C}}$ (raíz real negativa doble).\n  - **Subamortiguado:** $R^2 - \\dfrac{4L}{C} < 0 \\iff R < 2\\sqrt{\\dfrac{L}{C}}$ (oscilación amortiguada de carga y corriente)."
+  },
+  {
+    "id": "form-u3-definicion-laplace",
+    "title": "Definición formal de la Transformada de Laplace",
+    "unit": "Unidad 3 — Transformada de Laplace e Introducción a Transformada $z$",
+    "topic_id": "tema-u3-definicion-existencia-basicas",
+    "topic_title": "3.1 Definición, linealidad, condiciones de existencia y Tabla Mínima de Memoria",
+    "file": "02_fases/03_unidad3_transformada_laplace.md",
+    "line": 16,
+    "body_md": "**Definición formal de la Transformada de Laplace**\n\nSea $f(t)$ una función definida para $t \\ge 0$. Su Transformada de Laplace es la función $F(s)$ definida por la integral impropia:\n$$\\mathcal{L}\\{f(t)\\} = F(s) = \\int_0^{\\infty} e^{-st}\\,f(t)\\,dt = \\lim_{b \\to \\infty} \\int_0^{b} e^{-st}\\,f(t)\\,dt$$\nsiempre y cuando dicho límite exista y sea finito.\n\n| Símbolo | Significado físico / matemático | Dominio / Unidades | Restricciones |\n| --- | --- | --- | --- |\n| $f(t)$ | Señal o función en el dominio temporal | $t \\in [0, \\infty)$ | Solo importa su comportamiento para $t \\ge 0$ |\n| $s$ | Parámetro de frecuencia compleja | $s \\in \\mathbb{R}$ (o $\\mathbb{C}$), $\\mathrm{s}^{-1}$ | Restringido al semiplano donde la integral converge |\n| $e^{-st}$ | Núcleo (kernel) de transformación | Adimensional | Amortigua $f(t)$ cuando $s$ es suficientemente grande |\n| $F(s)$ | Imagen o transformada de Laplace | $\\mathcal{L}\\{f(t)\\}$ | Convención: minúscula en $t$, mayúscula en $s$ |\n\n- **Hipótesis / Validez:** Por tratarse de una integral impropia de límite superior infinito, siempre debe verificarse el dominio de convergencia en $s$."
+  },
+  {
+    "id": "form-u3-existencia",
+    "title": "Teorema — Condiciones suficientes para la existencia de $\\mathcal{L}\\{f(t)\\}$",
+    "unit": "Unidad 3 — Transformada de Laplace e Introducción a Transformada $z$",
+    "topic_id": "tema-u3-definicion-existencia-basicas",
+    "topic_title": "3.1 Definición, linealidad, condiciones de existencia y Tabla Mínima de Memoria",
+    "file": "02_fases/03_unidad3_transformada_laplace.md",
+    "line": 57,
+    "body_md": "**Teorema — Condiciones suficientes para la existencia de $\\mathcal{L}\\{f(t)\\}$**\n\nSi $f(t)$ es **continua por tramos** en $[0, \\infty)$ y de **orden exponencial $c$**, entonces la Transformada de Laplace $\\mathcal{L}\\{f(t)\\} = F(s)$ **existe** para todo $s > c$. Además, cumple el comportamiento asintótico:\n$$\\lim_{s \\to \\infty} F(s) = 0$$\n\n| Símbolo | Significado físico / matemático | Dominio / Unidades | Restricciones |\n| --- | --- | --- | --- |\n| $c$ | Exponente de cota exponencial | $c \\in \\mathbb{R}$ | Fija la abscisa de convergencia $s > c$ |\n| $M, T$ | Constantes de acotación | $M > 0,\\ T > 0$ | $\\lvert f(t) \\rvert \\le Me^{ct}$ para $t > T$ |\n\n- **Hipótesis / Validez:** Las condiciones son **suficientes, pero NO necesarias**. El teorema de comportamiento asintótico ($\\lim_{s\\to\\infty} F(s) = 0$) sirve como chequeo instantáneo: por ejemplo, $F(s) = s$ o $F(s) = \\frac{s^2 - 1}{s^2 + 1}$ NO pueden ser transformadas de funciones continuas por tramos de orden exponencial."
+  },
+  {
+    "id": "form-u3-tabla-memoria",
+    "title": "Tabla Mínima de Memoria — Transformadas Básicas de Laplace",
+    "unit": "Unidad 3 — Transformada de Laplace e Introducción a Transformada $z$",
+    "topic_id": "tema-u3-definicion-existencia-basicas",
+    "topic_title": "3.1 Definición, linealidad, condiciones de existencia y Tabla Mínima de Memoria",
+    "file": "02_fases/03_unidad3_transformada_laplace.md",
+    "line": 82,
+    "body_md": "**Tabla Mínima de Memoria — Transformadas Básicas de Laplace**\n\n| Función $f(t)$ | Transformada $F(s) = \\mathcal{L}\\{f(t)\\}$ | Dominio de $s$ | Deducción rápida / regla de memoria |\n| --- | --- | --- | --- |\n| $1$ | $\\dfrac{1}{s}$ | $s > 0$ | $\\int_0^\\infty e^{-st}\\,dt = \\left[-\\frac{e^{-st}}{s}\\right]_0^\\infty$ |\n| $t^n$ ($n = 0,1,2,\\dots$) | $\\dfrac{n!}{s^{n+1}}$ | $s > 0$ | Integración por partes reiterada: $\\mathcal{L}\\{t^n\\} = \\frac{n}{s}\\mathcal{L}\\{t^{n-1}\\}$ |\n| $e^{at}$ | $\\dfrac{1}{s - a}$ | $s > a$ | $\\int_0^\\infty e^{-(s-a)t}\\,dt = \\frac{1}{s-a}$ |\n| $\\operatorname{sen}(kt)$ | $\\dfrac{k}{s^2 + k^2}$ | $s > 0$ | **S**eno $\\to$ **c**onstante $k$ arriba, signo **$+$** abajo |\n| $\\cos(kt)$ | $\\dfrac{s}{s^2 + k^2}$ | $s > 0$ | **C**oseno $\\to$ **$s$** arriba, signo **$+$** abajo |\n| $\\operatorname{senh}(kt)$ | $\\dfrac{k}{s^2 - k^2}$ | $s > \\lvert k \\rvert$ | Linealidad sobre $\\frac{e^{kt} - e^{-kt}}{2}$ (signo **$-$** abajo) |\n| $\\cosh(kt)$ | $\\dfrac{s}{s^2 - k^2}$ | $s > \\lvert k \\rvert$ | Linealidad sobre $\\frac{e^{kt} + e^{-kt}}{2}$ (signo **$-$** abajo) |\n| $\\mathcal{U}(t - a)$ ($a \\ge 0$) | $\\dfrac{e^{-as}}{s}$ | $s > 0$ | $\\int_a^\\infty e^{-st}\\,dt$ (demostrada en [Tema 3.3](#form-u3-escalon)) |\n| $\\delta(t - t_0)$ ($t_0 \\ge 0$) | $e^{-st_0}$ | todo $s$ | Límite de pulso rectangular (demostrada en [Tema 3.5](#form-u3-dirac)); si $t_0=0 \\to 1$ |\n\n- **Hipótesis / Validez:** Para reconstruir $\\operatorname{sen}(kt)$ y $\\cos(kt)$ sin tabla si falla la memoria: integrar por partes dos veces $\\int_0^\\infty e^{-st}\\operatorname{sen}(kt)\\,dt = \\frac{k}{s}\\int_0^\\infty e^{-st}\\cos(kt)\\,dt = \\frac{k}{s^2} - \\frac{k^2}{s^2}\\mathcal{L}\\{\\operatorname{sen} kt\\}$ y despejar $\\mathcal{L}\\{\\operatorname{sen} kt\\} = \\frac{k}{s^2+k^2}$."
+  },
+  {
+    "id": "form-u3-derivadas",
+    "title": "Teorema de la Transformada de Derivadas",
+    "unit": "Unidad 3 — Transformada de Laplace e Introducción a Transformada $z$",
+    "topic_id": "tema-u3-inversa-derivadas-edo",
+    "topic_title": "3.2 Transformada inversa, transformada de derivadas y resolución de EDO lineales",
+    "file": "02_fases/03_unidad3_transformada_laplace.md",
+    "line": 175,
+    "body_md": "**Teorema de la Transformada de Derivadas**\n\nSi $f, f', \\dots, f^{(n-1)}$ son continuas en $[0, \\infty)$ y de orden exponencial, y $f^{(n)}$ es continua por tramos en $[0, \\infty)$, entonces:\n$$\\mathcal{L}\\bigl\\{f^{(n)}(t)\\bigr\\} = s^n F(s) - s^{n-1}f(0) - s^{n-2}f'(0) - \\cdots - s\\,f^{(n-2)}(0) - f^{(n-1)}(0)$$\n\nCasos más usados en exámenes:\n$$\\begin{aligned}\n\\mathcal{L}\\{f'(t)\\} &= s\\,F(s) - f(0) \\\\\n\\mathcal{L}\\{f''(t)\\} &= s^2\\,F(s) - s\\,f(0) - f'(0) \\\\\n\\mathcal{L}\\{f'''(t)\\} &= s^3\\,F(s) - s^2\\,f(0) - s\\,f'(0) - f''(0)\n\\end{aligned}$$\n\n| Símbolo | Significado físico / matemático | Dominio / Unidades | Restricciones |\n| --- | --- | --- | --- |\n| $F(s)$ | $\\mathcal{L}\\{f(t)\\}$ | Dominio $s$ | $s > c$ (cota exponencial) |\n| $f(0), f'(0), \\dots$ | Condiciones iniciales en $t = 0$ (o $0^+$) | Valores reales conocidos | Exige condiciones **en el origen $t = 0$** |\n| $n$ | Orden de la derivada | Entero $n \\ge 1$ | El polinomio en $s$ decrece de $s^n$ a $s^0$ |\n\n- **Hipótesis / Validez:** **Deducción rápida para $n = 1$ (por partes):** con $u = e^{-st}$ ($du = -se^{-st}\\,dt$) y $dv = f'(t)\\,dt$ ($v = f(t)$), resulta $\\int_0^\\infty e^{-st}f'(t)\\,dt = \\bigl[e^{-st}f(t)\\bigr]_0^\\infty + s\\int_0^\\infty e^{-st}f(t)\\,dt = -f(0) + sF(s)$ (el límite en $\\infty$ es $0$ por orden exponencial). Aplicando la misma regla a $f'$ se obtiene $n=2$, y por inducción el orden $n$."
+  },
+  {
+    "id": "form-u3-primer-traslacion",
+    "title": "Primer Teorema de Traslación (traslación en el eje $s$)",
+    "unit": "Unidad 3 — Transformada de Laplace e Introducción a Transformada $z$",
+    "topic_id": "tema-u3-traslacion-escalon-escala",
+    "topic_title": "3.3 Teoremas de traslación, función escalón unitario y cambio de escala",
+    "file": "02_fases/03_unidad3_transformada_laplace.md",
+    "line": 266,
+    "body_md": "**Primer Teorema de Traslación (traslación en el eje $s$)**\n\nSi $\\mathcal{L}\\{f(t)\\} = F(s)$ para $s > c$ y $a \\in \\mathbb{R}$:\n$$\\mathcal{L}\\bigl\\{e^{at} f(t)\\bigr\\} = F(s - a) = \\left.\\mathcal{L}\\{f(t)\\}\\right|_{s \\to s - a} \\qquad (s > c + a)$$\n**Forma inversa:** $\\mathcal{L}^{-1}\\bigl\\{F(s - a)\\bigr\\} = \\mathcal{L}^{-1}\\bigl\\{\\left.F(s)\\right|_{s \\to s - a}\\bigr\\} = e^{at} f(t)$.\n\n| Símbolo | Significado físico / matemático | Dominio / Unidades | Restricciones |\n| --- | --- | --- | --- |\n| $a$ | Tasa de crecimiento/decaimiento exponencial | $a \\in \\mathbb{R}$ | Desplaza el eje $s$ en $+a$ ($s \\to s - a$) |\n| $F(s - a)$ | Transformada de $f$ evaluada en $s - a$ | $s > c + a$ | Si aparece $s + 2$, entonces $a = -2$ |\n\n- **Hipótesis / Validez:** $f$ debe admitir transformada de Laplace $F(s)$ para $s > c$."
+  },
+  {
+    "id": "form-u3-escalon",
+    "title": "Transformada de la función escalón unitario",
+    "unit": "Unidad 3 — Transformada de Laplace e Introducción a Transformada $z$",
+    "topic_id": "tema-u3-traslacion-escalon-escala",
+    "topic_title": "3.3 Teoremas de traslación, función escalón unitario y cambio de escala",
+    "file": "02_fases/03_unidad3_transformada_laplace.md",
+    "line": 293,
+    "body_md": "**Transformada de la función escalón unitario**\n\n$$\\mathcal{L}\\bigl\\{\\mathcal{U}(t - a)\\bigr\\} = \\frac{e^{-as}}{s} \\qquad (a \\ge 0,\\; s > 0)$$\n\n| Símbolo | Significado físico / matemático | Dominio / Unidades | Restricciones |\n| --- | --- | --- | --- |\n| $a$ | Instante de encendido del escalón | $a \\ge 0$ [s] | Si $a = 0$, $\\mathcal{L}\\{\\mathcal{U}(t)\\} = 1/s$ |\n| $\\mathcal{U}(t - a)$ | Escalón unitario de Heaviside | Adimensional ($\\in \\{0, 1\\}$) | Discontinuidad de salto $+1$ en $t = a$ |\n\n- **Hipótesis / Validez:** Requiere $s > 0$ para que $\\lim_{b\\to\\infty} e^{-sb} = 0$."
+  },
+  {
+    "id": "form-u3-segundo-traslacion",
+    "title": "Segundo Teorema de Traslación (traslación en el eje $t$ — ambas formas)",
+    "unit": "Unidad 3 — Transformada de Laplace e Introducción a Transformada $z$",
+    "topic_id": "tema-u3-traslacion-escalon-escala",
+    "topic_title": "3.3 Teoremas de traslación, función escalón unitario y cambio de escala",
+    "file": "02_fases/03_unidad3_transformada_laplace.md",
+    "line": 333,
+    "body_md": "**Segundo Teorema de Traslación (traslación en el eje $t$ — ambas formas)**\n\nSi $\\mathcal{L}\\{f(t)\\} = F(s)$ y $a > 0$:\n$$\\textbf{Forma estándar:}\\qquad \\mathcal{L}\\bigl\\{f(t - a)\\,\\mathcal{U}(t - a)\\bigr\\} = e^{-as}\\,F(s)$$\n$$\\textbf{Forma alternativa:}\\qquad \\mathcal{L}\\bigl\\{g(t)\\,\\mathcal{U}(t - a)\\bigr\\} = e^{-as}\\,\\mathcal{L}\\bigl\\{g(t + a)\\bigr\\}$$\n**Forma inversa:** $\\mathcal{L}^{-1}\\bigl\\{e^{-as}\\,F(s)\\bigr\\} = f(t - a)\\,\\mathcal{U}(t - a)$, donde $f(t) = \\mathcal{L}^{-1}\\{F(s)\\}$.\n\n| Símbolo | Significado físico / matemático | Dominio / Unidades | Restricciones |\n| --- | --- | --- | --- |\n| $a$ | Retardo temporal | $a > 0$ [s] | Exige coincidencia con $\\mathcal{U}(t - a)$ |\n| $f(t-a)\\mathcal{U}(t-a)$ | Función desplazada y activada en $a$ | $t \\ge 0$ | Vale $0$ en $[0, a)$ |\n| $g(t)\\mathcal{U}(t-a)$ | Función **sin desplazar** recortada en $a$ | $t \\ge 0$ | Se reemplaza $t \\to t + a$ dentro de $\\mathcal{L}$ |\n\n- **Hipótesis / Validez:** La forma estándar exige que $f$ y $\\mathcal{U}$ tengan exactamente el mismo desplazamiento $(t - a)$. Cuando no coinciden (ej. $t^2\\mathcal{U}(t-2)$ o $\\cos t\\,\\mathcal{U}(t-\\pi)$), la **forma alternativa** evita errores algebraicos."
+  },
+  {
+    "id": "form-u3-cambio-escala",
+    "title": "Teorema de Cambio de Escala (tiempo y frecuencia)",
+    "unit": "Unidad 3 — Transformada de Laplace e Introducción a Transformada $z$",
+    "topic_id": "tema-u3-traslacion-escalon-escala",
+    "topic_title": "3.3 Teoremas de traslación, función escalón unitario y cambio de escala",
+    "file": "02_fases/03_unidad3_transformada_laplace.md",
+    "line": 363,
+    "body_md": "**Teorema de Cambio de Escala (tiempo y frecuencia)**\n\nSi $\\mathcal{L}\\{g(t)\\} = G(s)$ (o $\\mathcal{L}\\{f(t)\\} = F(s)$):\n$$\\textbf{En tiempo ($a > 0$):}\\qquad \\mathcal{L}\\bigl\\{g(at)\\bigr\\} = \\frac{1}{a}\\,G\\!\\left(\\frac{s}{a}\\right)$$\n$$\\textbf{En frecuencia ($k > 0$):}\\qquad \\mathcal{L}^{-1}\\bigl\\{F(ks)\\bigr\\} = \\frac{1}{k}\\,f\\!\\left(\\frac{t}{k}\\right)$$\n\n| Símbolo | Significado físico / matemático | Dominio / Unidades | Restricciones |\n| --- | --- | --- | --- |\n| $a$ | Factor de compresión/expansión temporal | $a > 0$ | Comprimir en $t$ expande en $s$ |\n| $k$ | Factor de escalamiento frecuencial | $k > 0$ | Equivalente a tomar $a = 1/k$ |\n\n- **Hipótesis / Validez:** Ambas propiedades son estrictamente equivalentes; exigen constante positiva ($a > 0,\\ k > 0$) para conservar la orientación de los límites $[0, \\infty)$."
+  },
+  {
+    "id": "form-u3-derivada-s",
+    "title": "Derivadas de una Transformada de Laplace",
+    "unit": "Unidad 3 — Transformada de Laplace e Introducción a Transformada $z$",
+    "topic_id": "tema-u3-derivadas-convolucion-integral",
+    "topic_title": "3.4 Derivadas de transformadas, convolución, transformada de una integral y Volterra",
+    "file": "02_fases/03_unidad3_transformada_laplace.md",
+    "line": 441,
+    "body_md": "**Derivadas de una Transformada de Laplace**\n\nSi $F(s) = \\mathcal{L}\\{f(t)\\}$ y $n = 1, 2, 3, \\dots$:\n$$\\mathcal{L}\\bigl\\{t^n f(t)\\bigr\\} = (-1)^n\\,\\frac{d^n}{ds^n}F(s)$$\n\n- **Deducción rápida ($n = 1$):** $\\dfrac{dF}{ds} = \\int_0^{\\infty} \\dfrac{\\partial}{\\partial s}\\bigl(e^{-st}f(t)\\bigr)\\,dt = -\\int_0^{\\infty} e^{-st}\\,t f(t)\\,dt = -\\mathcal{L}\\{t f(t)\\}$.\n- **Ejemplo esencial sin tabla:** $\\mathcal{L}\\{t\\operatorname{sen}(kt)\\} = -\\dfrac{d}{ds}\\!\\left(\\dfrac{k}{s^2+k^2}\\right) = \\dfrac{2ks}{(s^2+k^2)^2}$."
+  },
+  {
+    "id": "form-u3-convolucion",
+    "title": "Teorema de Convolución (directo e inverso)",
+    "unit": "Unidad 3 — Transformada de Laplace e Introducción a Transformada $z$",
+    "topic_id": "tema-u3-derivadas-convolucion-integral",
+    "topic_title": "3.4 Derivadas de transformadas, convolución, transformada de una integral y Volterra",
+    "file": "02_fases/03_unidad3_transformada_laplace.md",
+    "line": 457,
+    "body_md": "**Teorema de Convolución (directo e inverso)**\n\nSi $f$ y $g$ son continuas por tramos en $[0, \\infty)$ y de orden exponencial:\n$$\\mathcal{L}\\{f * g\\} = \\mathcal{L}\\{f(t)\\}\\,\\mathcal{L}\\{g(t)\\} = F(s)\\,G(s) \\qquad \\Longleftrightarrow \\qquad \\mathcal{L}^{-1}\\bigl\\{F(s)\\,G(s)\\bigr\\} = (f * g)(t) = \\int_0^t f(\\tau)\\,g(t - \\tau)\\,d\\tau$$\n\n| Símbolo | Significado físico / matemático | Dominio / Unidades | Restricciones |\n| --- | --- | --- | --- |\n| $*$ | Producto de convolución | Operación binaria conmutativa | **NO** es multiplicación ordinaria |\n| $\\tau$ | Variable muda de integración | $\\tau \\in [0, t]$ | Desaparece tras evaluar los límites |\n\n- **Idea clave de la demostración (ver [Figura 3.4](#fig-u3-04)):** escribiendo $F(s)G(s) = \\int_0^\\infty f(\\tau)\\left(\\int_0^\\infty e^{-s(\\tau+\\beta)}g(\\beta)\\,d\\beta\\right)d\\tau$, haciendo $t = \\tau + \\beta$ ($dt = d\\beta$, $t \\in [\\tau, \\infty)$) e invirtiendo el orden de integración en la región triangular $0 \\le \\tau \\le t < \\infty$, resulta $\\int_0^\\infty e^{-st}\\left(\\int_0^t f(\\tau)g(t-\\tau)\\,d\\tau\\right)dt = \\mathcal{L}\\{f * g\\}$."
+  },
+  {
+    "id": "form-u3-integral",
+    "title": "Transformada de una integral (directa e inversa)",
+    "unit": "Unidad 3 — Transformada de Laplace e Introducción a Transformada $z$",
+    "topic_id": "tema-u3-derivadas-convolucion-integral",
+    "topic_title": "3.4 Derivadas de transformadas, convolución, transformada de una integral y Volterra",
+    "file": "02_fases/03_unidad3_transformada_laplace.md",
+    "line": 480,
+    "body_md": "**Transformada de una integral (directa e inversa)**\n\n$$\\mathcal{L}\\!\\left\\{\\int_0^t f(\\tau)\\,d\\tau\\right\\} = \\frac{F(s)}{s} \\qquad \\Longleftrightarrow \\qquad \\mathcal{L}^{-1}\\!\\left\\{\\frac{F(s)}{s}\\right\\} = \\int_0^t f(\\tau)\\,d\\tau$$\n\n| Símbolo | Significado físico / matemático | Dominio / Unidades | Restricciones |\n| --- | --- | --- | --- |\n| $F(s)$ | $\\mathcal{L}\\{f(t)\\}$ | Dominio $s$ | $s > \\max(0, c)$ |\n| $g(t) = \\int_0^t f(\\tau)\\,d\\tau$ | Primitiva nula en $0$ ($g(0) = 0$) | $t \\ge 0$ | $g'(t) = f(t)$ donde $f$ es continua |\n\n- **Hipótesis / Validez:** $f(t)$ continua por tramos en $[0, \\infty)$ y de orden exponencial $c$."
+  },
+  {
+    "id": "form-u3-periodica",
+    "title": "Transformada de Laplace de una función periódica",
+    "unit": "Unidad 3 — Transformada de Laplace e Introducción a Transformada $z$",
+    "topic_id": "tema-u3-periodicas-dirac",
+    "topic_title": "3.5 Transformada de funciones periódicas e Impulso Unitario (Delta de Dirac)",
+    "file": "02_fases/03_unidad3_transformada_laplace.md",
+    "line": 590,
+    "body_md": "**Transformada de Laplace de una función periódica**\n\nSi $f(t)$ es continua por tramos en $[0, \\infty)$, de orden exponencial y periódica de período $T > 0$ ($f(t + T) = f(t)$ para todo $t \\ge 0$), entonces:\n$$\\mathcal{L}\\{f(t)\\} = \\frac{1}{1 - e^{-sT}}\\int_0^T e^{-st}\\,f(t)\\,dt \\qquad (s > 0)$$\n\n| Símbolo | Significado físico / matemático | Dominio / Unidades | Restricciones |\n| --- | --- | --- | --- |\n| $T$ | Período fundamental de la señal | $T > 0$ [s] | $f(t + nT) = f(t)$ para todo $n \\in \\mathbb{N}_0$ |\n| $1/(1 - e^{-sT})$ | Factor de repetición periódica (serie geométrica) | $s > 0$ | Converge porque $0 < e^{-sT} < 1$ |\n\n- **Hipótesis / Validez:** Solo se necesita integrar en el **primer período** $[0, T]$."
+  },
+  {
+    "id": "form-u3-dirac",
+    "title": "Transformada de Laplace del impulso unitario (Delta de Dirac)",
+    "unit": "Unidad 3 — Transformada de Laplace e Introducción a Transformada $z$",
+    "topic_id": "tema-u3-periodicas-dirac",
+    "topic_title": "3.5 Transformada de funciones periódicas e Impulso Unitario (Delta de Dirac)",
+    "file": "02_fases/03_unidad3_transformada_laplace.md",
+    "line": 630,
+    "body_md": "**Transformada de Laplace del impulso unitario (Delta de Dirac)**\n\n$$\\mathcal{L}\\bigl\\{\\delta(t - t_0)\\bigr\\} = e^{-st_0} \\quad (t_0 > 0) \\qquad \\text{y} \\qquad \\mathcal{L}\\bigl\\{\\delta(t)\\bigr\\} = 1 \\quad (t_0 = 0)$$\n\n| Símbolo | Significado físico / matemático | Dominio / Unidades | Restricciones |\n| --- | --- | --- | --- |\n| $t_0$ | Instante de aplicación del impulso | $t_0 \\ge 0$ [s] | En $t_0 = 0$, límite $t_0 \\to 0^+$ da $1$ |\n| $\\delta_a(t-t_0)$ | Pulso rectangular aproximante | Altura $\\frac{1}{2a}$, ancho $2a$ | Área constante igual a $1$ |\n\n- **Hipótesis / Validez:** Es una *función generalizada* (distribución), no una función ordinaria continua por tramos. **Propiedad de muestreo:** $\\int_0^\\infty f(t)\\delta(t-t_0)\\,dt = f(t_0)$ si $t_0 > 0$."
+  },
+  {
+    "id": "form-u3-redes-dos-mallas",
+    "title": "Red eléctrica de dos mallas ($L, R_1, R_2, C$) — Leyes de Kirchhoff",
+    "unit": "Unidad 3 — Transformada de Laplace e Introducción a Transformada $z$",
+    "topic_id": "tema-u3-sistemas-edo-redes",
+    "topic_title": "3.6 Sistemas de EDO por Laplace: redes eléctricas de dos mallas y resortes acoplados",
+    "file": "02_fases/03_unidad3_transformada_laplace.md",
+    "line": 714,
+    "body_md": "**Red eléctrica de dos mallas ($L, R_1, R_2, C$) — Leyes de Kirchhoff**\n\nCon la 1.ª Ley de Kirchhoff en el nodo superior ($i_1 = i_2 + i_3$) y la 2.ª Ley de Kirchhoff en ambas mallas ([Figura 3.6](#fig-u3-06)):\n$$\\begin{cases} L\\dfrac{di_2}{dt} + L\\dfrac{di_3}{dt} + R_1 i_2 = E(t) & (\\text{Malla 1: } L, R_1, E) \\\\[8pt] -R_1\\dfrac{di_2}{dt} + R_2\\dfrac{di_3}{dt} + \\dfrac{1}{C} i_3 = 0 & (\\text{Malla 2 derivada: } R_1, R_2, C) \\end{cases}$$\n\n| Símbolo | Significado físico / matemático | Unidades (SI) | Restricciones |\n| --- | --- | --- | --- |\n| $i_1(t)$ | Corriente principal por el inductor $L$ | $\\mathrm{A}$ | $i_1 = i_2 + i_3$ (Ley de nodos) |\n| $i_2(t), i_3(t)$ | Corrientes en rama central ($R_1$) y derecha ($R_2, C$) | $\\mathrm{A}$ | Incógnitas acopladas del sistema |\n| $L, R_1, R_2, C$ | Parámetros pasivos constantes | $\\mathrm{H},\\ \\Omega,\\ \\Omega,\\ \\mathrm{F}$ | Positivos |\n\n- **Origen de la 2.ª ecuación:** recorriendo la Malla 2 (en sentido horario) se tiene $-R_1 i_2 + R_2 i_3 + \\frac{1}{C}q_3 = 0$. Derivando respecto de $t$ y usando $\\frac{dq_3}{dt} = i_3$ se elimina $q_3$ para quedar únicamente en función de $i_2$ e $i_3$."
+  },
+  {
+    "id": "form-u3-transformada-z",
+    "title": "Definición formal de la Transformada $z$",
+    "unit": "Unidad 3 — Transformada de Laplace e Introducción a Transformada $z$",
+    "topic_id": "tema-u3-transformada-z",
+    "topic_title": "3.7 Introducción acotada a la Transformada $z$ y Región de Convergencia (ROC)",
+    "file": "02_fases/03_unidad3_transformada_laplace.md",
+    "line": 810,
+    "body_md": "**Definición formal de la Transformada $z$**\n\n$$X(z) = \\mathcal{Z}\\bigl\\{x[n]\\bigr\\} = \\sum_{n = -\\infty}^{\\infty} x[n]\\,z^{-n} \\qquad \\left(\\text{forma unilateral causal: } X(z) = \\sum_{n = 0}^{\\infty} x[n]\\,z^{-n}\\right)$$\n\n| Símbolo | Significado físico / matemático | Dominio / Unidades | Restricciones |\n| --- | --- | --- | --- |\n| $x[n]$ | Señal o secuencia en tiempo discreto | $n \\in \\mathbb{Z}$ (muestra entera) | Causal si $x[n] = 0$ para $n < 0$ |\n| $z$ | Variable compleja del dominio transformado | $z \\in \\mathbb{C}$ | Excluye polos de $X(z)$ |\n| $X(z)$ | Transformada $z$ de la secuencia $x[n]$ | Serie de Laurent en $z$ | Debe ir acompañada de su **ROC** |\n| $\\text{ROC}$ | Región de Convergencia en el plano $z$ | $\\{z \\in \\mathbb{C} : \\sum \\lvert x[n]z^{-n}\\rvert < \\infty\\}$ | Nunca contiene polos |\n\n- **Concepto de Región de Convergencia (ROC):** es el conjunto de todos los valores complejos $z \\in \\mathbb{C}$ para los cuales la serie de potencias converge absolutamente. Sin especificar la ROC, la expresión racional de $X(z)$ no define unívocamente a la secuencia $x[n]$. Para señales causales ($x[n] = 0$ si $n < 0$), la ROC es siempre el **exterior de un círculo** $\\lvert z \\rvert > R$ (ver [Figura 3.7](#fig-u3-07))."
+  },
+  {
+    "id": "form-u4-serie-fourier",
+    "title": "Serie trigonométrica de Fourier y fórmulas de Euler-Fourier (período $T = 2L$)",
+    "unit": "Unidad 4 — Series de Fourier y Aplicaciones",
+    "topic_id": "tema-u4-ortogonalidad-coeficientes",
+    "topic_title": "4.1 Funciones periódicas, ortogonalidad y deducción de los coeficientes de Fourier",
+    "file": "02_fases/04_unidad4_series_fourier.md",
+    "line": 27,
+    "body_md": "**Serie trigonométrica de Fourier y fórmulas de Euler-Fourier (período $T = 2L$)**\n\n$$f(x) \\sim \\frac{a_0}{2} + \\sum_{n=1}^{\\infty} \\left[ a_n \\cos\\!\\left(\\frac{n\\pi x}{L}\\right) + b_n \\operatorname{sen}\\!\\left(\\frac{n\\pi x}{L}\\right) \\right]$$\n\ncon coeficientes:\n$$a_0 = \\frac{1}{L}\\int_{-L}^{L} f(x)\\,dx, \\qquad a_n = \\frac{1}{L}\\int_{-L}^{L} f(x)\\cos\\!\\left(\\frac{n\\pi x}{L}\\right)dx, \\qquad b_n = \\frac{1}{L}\\int_{-L}^{L} f(x)\\operatorname{sen}\\!\\left(\\frac{n\\pi x}{L}\\right)dx \\quad (n \\ge 1)$$\n\nCaso particular $T = 2\\pi$ ($L = \\pi$): $\\dfrac{n\\pi x}{L} = nx$ y el factor frontal es $\\dfrac{1}{\\pi}$.\n\n| Símbolo | Significado matemático / físico | Unidades típicas | Dominio / restricciones |\n| --- | --- | --- | --- |\n| $L = T/2$ | Semiperíodo de la señal periódica | rad (si $x$ es ángulo) o s (si $x=t$) | $L > 0$, $T = 2L > 0$ |\n| $n$ | Índice del armónico ($n=1$: fundamental) | adimensional | $n \\in \\mathbb{N} = \\{1, 2, 3, \\dots\\}$ |\n| $\\omega_n = n\\pi/L$ | Frecuencia angular del $n$-ésimo armónico | rad/s (o adim.) | Múltiplo entero de $\\omega_1 = \\pi/L$ |\n| $a_0/2$ | Valor medio (componente continua / DC) | mismas que $f(x)$ | $\\frac{1}{2L}\\int_{-L}^{L} f(x)\\,dx$ |\n| $a_n, b_n$ | Coeficientes de los armónicos par e impar | mismas que $f(x)$ | Requieren integrabilidad de $f$ en $[-L, L]$ |\n| $\\sim$ | Asociación formal (no implica igualdad puntual aún) | — | Igualdad regida por [Dirichlet](#form-u4-dirichlet) |"
+  },
+  {
+    "id": "form-u4-dirichlet",
+    "title": "Teorema de Convergencia de Fourier (Condiciones de Dirichlet)",
+    "unit": "Unidad 4 — Series de Fourier y Aplicaciones",
+    "topic_id": "tema-u4-convergencia-gibbs-sumas",
+    "topic_title": "4.2 Convergencia (Dirichlet), extensión periódica, fenómeno de Gibbs y suma de series numéricas",
+    "file": "02_fases/04_unidad4_series_fourier.md",
+    "line": 185,
+    "body_md": "**Teorema de Convergencia de Fourier (Condiciones de Dirichlet)**\n\nSi $f$ y $f'$ son **continuas por tramos** en el intervalo $(-L, L)$ (condiciones *suficientes*, no necesarias), entonces la serie de Fourier de la extensión periódica $\\tilde{f}$ de período $T = 2L$ converge en **todo** $x \\in \\mathbb{R}$ al valor:\n$$S(x) = \\frac{\\tilde{f}(x^+) + \\tilde{f}(x^-)}{2}$$\n\nEn particular:\n1. En todo punto $x_0$ donde $\\tilde{f}$ es **continua**: $S(x_0) = \\tilde{f}(x_0)$.\n2. En todo punto $x_0$ de **discontinuidad de salto finito** (incluidos los extremos $x_0 = (2k+1)L$):\n   $$S(x_0) = \\frac{\\tilde{f}(x_0^+) + \\tilde{f}(x_0^-)}{2}$$\n\n| Símbolo | Significado matemático / físico | Unidades típicas | Dominio / restricciones |\n| --- | --- | --- | --- |\n| $\\tilde{f}(x)$ | Extensión periódica de $f$ con período $T = 2L$ | mismas que $f$ | $\\tilde{f}(x + 2kL) = f(x)$, $k \\in \\mathbb{Z}$ |\n| $\\tilde{f}(x_0^+), \\tilde{f}(x_0^-)$ | Límites laterales por derecha e izquierda en $x_0$ | mismas que $f$ | Deben existir y ser finitos |\n| $S(x)$ | Límite puntual de la serie de Fourier en $x$ | mismas que $f$ | Promedio de los límites laterales |\n| $f'$ | Derivada primera de $f$ | $f$ / unidad de $x$ | Continua por tramos en $(-L, L)$ |"
+  },
+  {
+    "id": "form-u4-simetrias-medio-intervalo",
+    "title": "Simplificación por simetría y desarrollos de medio intervalo en $(0, L)$",
+    "unit": "Unidad 4 — Series de Fourier y Aplicaciones",
+    "topic_id": "tema-u4-simetrias-medio-intervalo",
+    "topic_title": "4.3 Simetrías, transformación de señales y desarrollos de medio intervalo",
+    "file": "02_fases/04_unidad4_series_fourier.md",
+    "line": 316,
+    "body_md": "**Simplificación por simetría y desarrollos de medio intervalo en $(0, L)$**\n\n| Tipo de función / extensión | Coeficientes nulos | Coeficientes a calcular | Serie resultante (período $T = 2L$) |\n| --- | --- | --- | --- |\n| **$f$ par** en $(-L, L)$ (o ext. par) | $b_n = 0$ | $a_0 = \\dfrac{2}{L}\\displaystyle\\int_0^L f(x)\\,dx$, $\\quad a_n = \\dfrac{2}{L}\\displaystyle\\int_0^L f(x)\\cos\\!\\left(\\frac{n\\pi x}{L}\\right)dx$ | $\\dfrac{a_0}{2} + \\displaystyle\\sum_{n=1}^\\infty a_n \\cos\\!\\left(\\frac{n\\pi x}{L}\\right)$ *(cosenos)* |\n| **$f$ impar** en $(-L, L)$ (o ext. impar) | $a_0 = 0,\\ a_n = 0$ | $b_n = \\dfrac{2}{L}\\displaystyle\\int_0^L f(x)\\operatorname{sen}\\!\\left(\\frac{n\\pi x}{L}\\right)dx$ | $\\displaystyle\\sum_{n=1}^\\infty b_n \\operatorname{sen}\\!\\left(\\frac{n\\pi x}{L}\\right)$ *(senos)* |\n| **Onda con simetría oculta** ($f(t) = c + g(t)$) | Según paridad de $g$ | $c = \\text{valor medio}$; calcular solo la serie de $g(t)$ | $f(t) \\sim c + S_g(t)$ |\n\n| Símbolo | Significado matemático / físico | Unidades típicas | Dominio / restricciones |\n| --- | --- | --- | --- |\n| $L$ | Longitud del medio intervalo $(0, L)$ | rad, m o s | $L > 0$; extensión tiene período $T = 2L$ |\n| $c$ | Desplazamiento vertical (componente DC) | mismas que $f(t)$ | Se resta para centrar $g(t) = f(t) - c$ |\n| $g(t)$ | Señal centrada con simetría par o impar | mismas que $f(t)$ | $g(-t) = \\pm g(t)$ en $(-L, L)$ |"
+  },
+  {
+    "id": "form-u4-fuerza-impulsora",
+    "title": "Solución estacionaria de $mx'' + kx = F(t)$ ante fuerza periódica (sin amortiguamiento)",
+    "unit": "Unidad 4 — Series de Fourier y Aplicaciones",
+    "topic_id": "tema-u4-fuerza-impulsora-periodica",
+    "topic_title": "4.4 Aplicación a EDO con fuerza impulsora periódica",
+    "file": "02_fases/04_unidad4_series_fourier.md",
+    "line": 420,
+    "body_md": "**Solución estacionaria de $mx'' + kx = F(t)$ ante fuerza periódica (sin amortiguamiento)**\n\nSi $F(t) \\sim \\dfrac{a_0}{2} + \\displaystyle\\sum_{n=1}^{\\infty}\\bigl[a_n\\cos(\\omega_n t) + b_n\\operatorname{sen}(\\omega_n t)\\bigr]$ con $\\omega_n = \\dfrac{n\\pi}{L}$ y **no hay resonancia** ($\\omega_n \\neq \\omega_0 = \\sqrt{k/m}$ para todo $n \\ge 1$):\n\n$$x_p(t) = \\frac{a_0}{2k} + \\sum_{n=1}^{\\infty} \\frac{a_n\\cos(\\omega_n t) + b_n\\operatorname{sen}(\\omega_n t)}{k - m\\omega_n^2}$$\n\nLa solución general es $x(t) = x_c(t) + x_p(t) = c_1\\cos(\\omega_0 t) + c_2\\operatorname{sen}(\\omega_0 t) + x_p(t)$.\n\n| Símbolo | Significado matemático / físico | Unidades típicas | Dominio / restricciones |\n| --- | --- | --- | --- |\n| $m$ | Masa del oscilador | kg (o slug) | $m > 0$ |\n| $k$ | Constante elástica del resorte | N/m (o lb/pie) | $k > 0$ |\n| $\\omega_0 = \\sqrt{k/m}$ | Frecuencia natural del sistema libre | rad/s | Si $\\exists n_0 : \\omega_{n_0} = \\omega_0 \\implies$ **resonancia** |\n| $\\omega_n = n\\pi/L$ | Frecuencia angular del $n$-ésimo armónico de $F$ | rad/s | $n \\in \\mathbb{N}$, $T = 2L > 0$ |\n| $k - m\\omega_n^2$ | Denominador de impedancia mecánica del armónico $n$ | N/m | Debe ser $\\neq 0$; decae como $O(n^2)$ |\n| $x_p(t)$ | Respuesta particular periódica (estacionaria) | m (o pies) | Más suave que $F$ (amplitud extra $\\sim 1/n^2$) |"
+  },
+  {
+    "id": "form-u5-clasificacion-edp",
+    "title": "Forma general y clasificación de EDP lineales de 2.° orden (coeficientes constantes)",
+    "unit": "Unidad 5 — Ecuaciones en Derivadas Parciales (EDP)",
+    "topic_id": "tema-u5-clasificacion-separacion-variables",
+    "topic_title": "5.1 Definición, clasificación de EDP de 2.° orden y separación de variables",
+    "file": "02_fases/05_unidad5_edp.md",
+    "line": 23,
+    "body_md": "**Forma general y clasificación de EDP lineales de 2.° orden (coeficientes constantes)**\n\n$$A\\,\\frac{\\partial^2 u}{\\partial x^2} + B\\,\\frac{\\partial^2 u}{\\partial x\\,\\partial y} + C\\,\\frac{\\partial^2 u}{\\partial y^2} + D\\,\\frac{\\partial u}{\\partial x} + E\\,\\frac{\\partial u}{\\partial y} + F\\,u = 0$$\n\nCon al menos uno de $A, B, C$ distinto de cero, el tipo de EDP queda determinado por el **discriminante** $\\Delta = B^2 - 4AC$:\n\n| Condición sobre $\\Delta = B^2 - 4AC$ | Clasificación | Ecuación modelo típica | Alcance Informática |\n| --- | --- | --- | --- |\n| $B^2 - 4AC > 0$ | **Hiperbólica** | Ecuación de onda: $a^2 u_{xx} - u_{tt} = 0$ | **Sí (prioritaria)** |\n| $B^2 - 4AC = 0$ | **Parabólica** | Difusión: $u_{xx} - u_t = 0$ | Solo mención clasificatoria |\n| $B^2 - 4AC < 0$ | **Elíptica** | Ecuación de Laplace: $u_{xx} + u_{yy} = 0$ | Solo mención clasificatoria |\n\n| Símbolo | Significado matemático / físico | Unidades típicas | Dominio / restricciones |\n| --- | --- | --- | --- |\n| $u(x, y)$ | Variable dependiente (campo incógnita) | depende del modelo | Con derivadas parciales hasta 2.° orden |\n| $x, y$ (o $x, t$) | Variables independientes espaciales / temporal | m, s | Región abierta del plano $xy$ (o $[0, L] \\times (0, \\infty)$) |\n| $A, B, C, D, E, F$ | Coeficientes reales constantes de la EDP | consistentes por término | $(A, B, C) \\neq (0, 0, 0)$ |\n| $\\Delta = B^2 - 4AC$ | Discriminante de la parte principal | cuadradas de $A, B, C$ | No depende de $D, E, F$ ni de $G$ |"
+  },
+  {
+    "id": "form-u5-ecuacion-onda",
+    "title": "Ecuación de onda unidimensional y soluciones producto $u(x, t) = X(x)\\,T(t)$",
+    "unit": "Unidad 5 — Ecuaciones en Derivadas Parciales (EDP)",
+    "topic_id": "tema-u5-ecuacion-onda",
+    "topic_title": "5.2 Ecuación de onda unidimensional y soluciones producto ($-\\lambda^2 < 0$ y $\\lambda^2 > 0$)",
+    "file": "02_fases/05_unidad5_edp.md",
+    "line": 146,
+    "body_md": "**Ecuación de onda unidimensional y soluciones producto $u(x, t) = X(x)\\,T(t)$**\n\n$$a^2\\,\\frac{\\partial^2 u}{\\partial x^2} = \\frac{\\partial^2 u}{\\partial t^2} \\qquad \\left(a^2 = \\frac{T}{\\rho} > 0,\\ \\text{clasificación: \\textbf{hiperbólica}},\\ \\Delta = 4a^2 > 0\\right)$$\n\nAl sustituir $u(x, t) = X(x)\\,T(t)$ y separar variables se obtiene $\\dfrac{X''(x)}{X(x)} = \\dfrac{T''(t)}{a^2\\,T(t)} = \\kappa$, que produce el par de EDO $X'' - \\kappa X = 0$ y $T'' - a^2 \\kappa T = 0$, con tres casos:\n\n| Constante de separación $\\kappa$ | Ecuaciones ordinarias | Solución producto $u(x, t) = X(x)\\,T(t)$ |\n| --- | --- | --- |\n| $\\kappa = -\\lambda^2 < 0$ ($\\lambda > 0$) | $X'' + \\lambda^2 X = 0$, $\\ T'' + a^2\\lambda^2 T = 0$ | $\\bigl[c_1\\cos(\\lambda x) + c_2\\operatorname{sen}(\\lambda x)\\bigr]\\bigl[c_3\\cos(a\\lambda t) + c_4\\operatorname{sen}(a\\lambda t)\\bigr]$ |\n| $\\kappa = +\\lambda^2 > 0$ ($\\lambda > 0$) | $X'' - \\lambda^2 X = 0$, $\\ T'' - a^2\\lambda^2 T = 0$ | $\\bigl(c_1 e^{\\lambda x} + c_2 e^{-\\lambda x}\\bigr)\\bigl(c_3 e^{a\\lambda t} + c_4 e^{-a\\lambda t}\\bigr)$ |\n| $\\kappa = 0$ | $X'' = 0$, $\\ T'' = 0$ | $(c_1 + c_2 x)(c_3 + c_4 t)$ |\n\n| Símbolo | Significado matemático / físico | Unidades típicas | Dominio / restricciones |\n| --- | --- | --- | --- |\n| $u(x, t)$ | Desplazamiento transversal de la cuerda | m | $0 \\le x \\le L$, $t \\ge 0$ |\n| $L$ | Longitud de la cuerda | m | $L > 0$ |\n| $T$ | Magnitud de la tensión tangencial | N | $T > 0$ (constante) |\n| $\\rho$ | Densidad lineal de masa | kg/m | $\\rho > 0$ (constante) |\n| $a = \\sqrt{T/\\rho}$ | Velocidad de propagación de la onda | m/s | $a > 0$ |\n| $\\kappa, \\lambda$ | Constante de separación y parámetro real | $\\text{m}^{-1}$ ($\\lambda$) | $\\lambda > 0$ (no confundir $\\kappa = -\\lambda^2$ con $-\\lambda$) |"
+  }
+]

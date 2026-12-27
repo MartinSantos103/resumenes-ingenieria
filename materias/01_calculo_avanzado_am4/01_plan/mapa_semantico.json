@@ -1,0 +1,2964 @@
+{
+  "generated_at": "2026-12-26T15:15:41",
+  "counts": {
+    "topics": 22,
+    "formulas": 38,
+    "figures": 28,
+    "exercises": 24,
+    "finals": 84,
+    "glossary": 37
+  },
+  "duplicate_hints": [],
+  "topics": [
+    {
+      "id": "tema-u1-definiciones-y-primitiva",
+      "title": "1.1 Definiciones, clasificación, tipos de soluciones y EDO de una familia de curvas",
+      "unit": "Unidad 1 — Ecuaciones Diferenciales Ordinarias de Primer Orden y Aplicaciones",
+      "file": "02_fases/01_unidad1_edo_primer_orden.md",
+      "line": 7,
+      "keywords": [
+        "ecuación diferencial ordinaria",
+        "orden",
+        "grado",
+        "linealidad",
+        "solución general",
+        "solución particular",
+        "solución singular",
+        "curva integral",
+        "familia de curvas"
+      ],
+      "prerequisites": [],
+      "formulas": [
+        "form-u1-edo-lineal-n"
+      ],
+      "figures": [
+        "fig-u1-01"
+      ],
+      "exercises": [
+        "ej-u1-01"
+      ],
+      "source": "`Ecuaciones diferenciales1 .pdf` (pp. 1–20); `Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen.pdf` Sec. 1.1 (PDF pp. 39–47 / libro pp. 5–13); `TP1-CA.pdf` (pp. 1–2)",
+      "outgoing_links": [
+        "fig-u1-01"
+      ],
+      "summary": "En ingeniería rara vez conocemos de entrada la ley explícita que describe una magnitud $y(t)$ (como la temperatura de un procesador, la concentración de soluto en un tanque o la carga de un capacitor); lo que las leye...",
+      "word_count": 1764,
+      "evaluated_in": [
+        {
+          "id": "final-2026-12-ej1",
+          "title": "Final 01/12/2026 — Ej. 1"
+        },
+        {
+          "id": "final-2025-12-ej1",
+          "title": "Final Dic 2025 — Ej. 1"
+        },
+        {
+          "id": "final-2025-02b-ej1",
+          "title": "Final Feb 2025 (2.°) — Ej. 1"
+        },
+        {
+          "id": "final-2025-02b-ej2",
+          "title": "Final Feb 2025 (2.°) — Ej. 2"
+        },
+        {
+          "id": "final-2024-11-ej1",
+          "title": "Final Nov 2024 — Ej. 1"
+        },
+        {
+          "id": "final-2024-02b-ej1",
+          "title": "Final 27/02/2024 — Ej. 1"
+        },
+        {
+          "id": "final-2023-07b-ej1",
+          "title": "Final 25/07/2023 — Ej. 1"
+        },
+        {
+          "id": "final-2022-02-ej1",
+          "title": "Final 22/02/2022 — Ej. 1"
+        }
+      ]
+    },
+    {
+      "id": "tema-u1-pvi-existencia-unicidad",
+      "title": "1.2 Problema de Valor Inicial (PVI) y Teorema de Existencia y Unicidad",
+      "unit": "Unidad 1 — Ecuaciones Diferenciales Ordinarias de Primer Orden y Aplicaciones",
+      "file": "02_fases/01_unidad1_edo_primer_orden.md",
+      "line": 129,
+      "keywords": [
+        "problema de valor inicial",
+        "problema de Cauchy",
+        "problema de contorno",
+        "teorema de existencia y unicidad",
+        "condición suficiente"
+      ],
+      "prerequisites": [
+        "tema-u1-definiciones-y-primitiva"
+      ],
+      "formulas": [
+        "form-u1-existencia-unicidad"
+      ],
+      "figures": [
+        "fig-u1-02"
+      ],
+      "exercises": [
+        "ej-u1-02"
+      ],
+      "source": "`Ecuaciones diferenciales2 .pdf` (pp. 2–3, 13–17); `Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen.pdf` Sec. 1.2 (PDF pp. 48–54 / libro pp. 14–20); `TP1-CA.pdf` (p. 2)",
+      "outgoing_links": [
+        "fig-u1-02",
+        "tema-u1-definiciones-y-primitiva"
+      ],
+      "summary": "La solución general de una EDO representa infinitas evoluciones posibles de un sistema (una familia de curvas). Para predecir **un único** comportamiento físico real necesitamos fijar su estado en un instante inicial...",
+      "word_count": 1641,
+      "evaluated_in": [
+        {
+          "id": "final-2026-12-ej1",
+          "title": "Final 01/12/2026 — Ej. 1"
+        },
+        {
+          "id": "final-2025-12-ej1",
+          "title": "Final Dic 2025 — Ej. 1"
+        },
+        {
+          "id": "final-2025-02b-ej1",
+          "title": "Final Feb 2025 (2.°) — Ej. 1"
+        },
+        {
+          "id": "final-2024-12-ej1",
+          "title": "Final Dic 2024 — Ej. 1"
+        },
+        {
+          "id": "final-2024-11-ej1",
+          "title": "Final Nov 2024 — Ej. 1"
+        },
+        {
+          "id": "final-2023-07a-ej1",
+          "title": "Final 01/07/2023 — Ej. 1"
+        },
+        {
+          "id": "final-2021-06-ej1",
+          "title": "Final 29/06/2021 — Ej. 1"
+        }
+      ]
+    },
+    {
+      "id": "tema-u1-metodos-resolucion",
+      "title": "1.3 Variables separables, EDO lineal (factor integrante) y ecuación de Bernoulli",
+      "unit": "Unidad 1 — Ecuaciones Diferenciales Ordinarias de Primer Orden y Aplicaciones",
+      "file": "02_fases/01_unidad1_edo_primer_orden.md",
+      "line": 245,
+      "keywords": [
+        "variables separables",
+        "ecuación reducible",
+        "ecuación diferencial lineal de primer orden",
+        "factor integrante",
+        "ecuación de Bernoulli"
+      ],
+      "prerequisites": [
+        "tema-u1-definiciones-y-primitiva",
+        "tema-u1-pvi-existencia-unicidad"
+      ],
+      "formulas": [
+        "form-u1-separables",
+        "form-u1-factor-integrante",
+        "form-u1-bernoulli"
+      ],
+      "figures": [
+        "fig-u1-03"
+      ],
+      "exercises": [
+        "ej-u1-03"
+      ],
+      "source": "`Ecuaciones diferenciales2 .pdf` (pp. 4–12); `Ecuaciones diferenciales3 .pdf` (pp. 1–17); `Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen.pdf` Sec. 2.2–2.3 y 2.5 (PDF pp. 79–93, 101–104 / libro pp. 45–59, 67–70); `TP1-CA.pdf` (pp. 2–3)",
+      "outgoing_links": [
+        "fig-u1-03",
+        "form-u1-factor-integrante",
+        "tema-u1-definiciones-y-primitiva",
+        "tema-u1-pvi-existencia-unicidad"
+      ],
+      "summary": "No existe una fórmula universal para integrar cualquier EDO de primer orden. En la práctica se reconoce primero la **estructura algebraica** de $y' = f(x, y)$ y se aplica la transformación exacta que permite aislar de...",
+      "word_count": 2680,
+      "evaluated_in": [
+        {
+          "id": "final-2026-02-ej1",
+          "title": "Final Feb 2026 — Ej. 1"
+        },
+        {
+          "id": "final-2024-02b-ej1",
+          "title": "Final 27/02/2024 — Ej. 1"
+        },
+        {
+          "id": "final-2024-02a-ej1",
+          "title": "Final 06/02/2024 — Ej. 1"
+        },
+        {
+          "id": "final-2023-11-ej1",
+          "title": "Final Nov 2023 — Ej. 1"
+        }
+      ]
+    },
+    {
+      "id": "tema-u1-modelos-informatica",
+      "title": "1.4 Modelos prioritarios para Informática: Enfriamiento de Newton, Mezclas y Circuito RC",
+      "unit": "Unidad 1 — Ecuaciones Diferenciales Ordinarias de Primer Orden y Aplicaciones",
+      "file": "02_fases/01_unidad1_edo_primer_orden.md",
+      "line": 475,
+      "keywords": [
+        "ley de enfriamiento de Newton",
+        "mezclas",
+        "volumen constante",
+        "volumen variable",
+        "desborde",
+        "circuito RC en serie",
+        "constante de tiempo"
+      ],
+      "prerequisites": [
+        "tema-u1-pvi-existencia-unicidad",
+        "tema-u1-metodos-resolucion"
+      ],
+      "formulas": [
+        "form-u1-enfriamiento-newton",
+        "form-u1-mezclas",
+        "form-u1-circuito-rc"
+      ],
+      "figures": [
+        "fig-u1-04",
+        "fig-u1-05",
+        "fig-u1-06"
+      ],
+      "exercises": [
+        "ej-u1-04",
+        "ej-u1-05",
+        "ej-u1-06"
+      ],
+      "source": "`Aplicaciones 1 (3).pdf` (pp. 1–2, 7–9); `Aplicaciones 2.pdf` (pp. 1–3, 11–12); `Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen.pdf` Sec. 1.3 y 2.7 (PDF pp. 55–66, 109–118 / libro pp. 21–32, 75–84); `TP2-CA-22.pdf` (pp. 2–4)",
+      "outgoing_links": [
+        "fig-u1-04",
+        "fig-u1-06",
+        "form-u1-circuito-rc",
+        "form-u1-enfriamiento-newton",
+        "tema-u1-metodos-resolucion",
+        "tema-u1-pvi-existencia-unicidad"
+      ],
+      "summary": "La rapidez con la que cambia la temperatura $T(t)$ de un cuerpo es proporcional a la diferencia entre su temperatura actual y la temperatura constante $T_m$ del medio ambiente que lo rodea. Aplicando $T(0) = T_0$: $C...",
+      "word_count": 3465,
+      "evaluated_in": [
+        {
+          "id": "final-2026-12-ej1",
+          "title": "Final 01/12/2026 — Ej. 1"
+        },
+        {
+          "id": "final-2026-02-ej2",
+          "title": "Final Feb 2026 — Ej. 2"
+        },
+        {
+          "id": "final-2024-12-ej2",
+          "title": "Final Dic 2024 — Ej. 2"
+        },
+        {
+          "id": "final-2024-02a-ej1",
+          "title": "Final 06/02/2024 — Ej. 1"
+        },
+        {
+          "id": "final-2023-11-ej1",
+          "title": "Final Nov 2023 — Ej. 1"
+        },
+        {
+          "id": "final-2021-06-ej2",
+          "title": "Final 29/06/2021 — Ej. 2"
+        },
+        {
+          "id": "final-anexo-b-ej1",
+          "title": "Anexo B — Ej. 1"
+        }
+      ]
+    },
+    {
+      "id": "tema-u2-teoria-preliminar-wronskiano",
+      "title": "2.1 Teoría preliminar, Principio de Superposición, Wronskiano y Conjunto Fundamental",
+      "unit": "Unidad 2 — Ecuaciones Diferenciales Lineales de Orden Superior y Modelos",
+      "file": "02_fases/02_unidad2_edo_orden_superior.md",
+      "line": 7,
+      "keywords": [
+        "operador diferencial lineal",
+        "principio de superposición",
+        "dependencia lineal",
+        "independencia lineal",
+        "wronskiano",
+        "conjunto fundamental de soluciones"
+      ],
+      "prerequisites": [
+        "tema-u1-definiciones-y-primitiva",
+        "tema-u1-pvi-existencia-unicidad"
+      ],
+      "formulas": [
+        "form-u2-superposicion",
+        "form-u2-wronskiano"
+      ],
+      "figures": [
+        "fig-u2-01"
+      ],
+      "exercises": [
+        "ej-u2-01"
+      ],
+      "source": "`1 Ec.difsuperior (2).pdf` (pp. 1–21); `Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen.pdf` Sec. 3.1.1–3.1.2 (PDF pp. 139–145 / libro pp. 105–111); `TP3-CA-22.pdf` (pp. 1–2)",
+      "outgoing_links": [
+        "form-u1-edo-lineal-n",
+        "form-u1-existencia-unicidad",
+        "form-u2-superposicion",
+        "tema-u1-definiciones-y-primitiva",
+        "tema-u1-pvi-existencia-unicidad"
+      ],
+      "summary": "Mientras las ecuaciones de primer orden modelan procesos de memoria simple (enfriamiento, mezcla, circuito $RC$), los sistemas físicos con **inercia y almacenamiento dual de energía** (masa-resorte, circuito $LRC$) re...",
+      "word_count": 2695,
+      "evaluated_in": [
+        {
+          "id": "final-2026-12-ej2",
+          "title": "Final 01/12/2026 — Ej. 2"
+        },
+        {
+          "id": "final-2025-12-ej2",
+          "title": "Final Dic 2025 — Ej. 2"
+        },
+        {
+          "id": "final-2025-02a-ej1",
+          "title": "Final Feb 2025 (1.°) — Ej. 1"
+        },
+        {
+          "id": "final-2023-07b-ej2",
+          "title": "Final 25/07/2023 — Ej. 2"
+        },
+        {
+          "id": "final-2021-06-ej1",
+          "title": "Final 29/06/2021 — Ej. 1"
+        }
+      ]
+    },
+    {
+      "id": "tema-u2-homogeneas-coef-constantes",
+      "title": "2.2 EDO lineales homogéneas con coeficientes constantes",
+      "unit": "Unidad 2 — Ecuaciones Diferenciales Lineales de Orden Superior y Modelos",
+      "file": "02_fases/02_unidad2_edo_orden_superior.md",
+      "line": 201,
+      "keywords": [
+        "ecuación característica",
+        "polinomio auxiliar",
+        "raíces reales distintas",
+        "raíces repetidas",
+        "raíces complejas conjugadas",
+        "fórmula de Euler",
+        "multiplicidad"
+      ],
+      "prerequisites": [
+        "tema-u2-teoria-preliminar-wronskiano"
+      ],
+      "formulas": [
+        "form-u2-homogenea-constantes"
+      ],
+      "figures": [
+        "fig-u2-02"
+      ],
+      "exercises": [
+        "ej-u2-02"
+      ],
+      "source": "`2 Ecuacdifsup1 (1).pdf` (pp. 1–23); `Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen.pdf` Sec. 3.3 (PDF pp. 153–159 / libro pp. 119–125); `TP3-CA-22.pdf` (pp. 2–3)",
+      "outgoing_links": [
+        "form-u2-homogenea-constantes",
+        "form-u2-superposicion",
+        "form-u2-wronskiano",
+        "tema-u2-teoria-preliminar-wronskiano"
+      ],
+      "summary": "Consideremos la EDO lineal homogénea de segundo orden con coeficientes constantes reales $a, b, c$ ($a \\neq 0$): Proponiendo la solución exponencial $y(x) = e^{mx}$, sus derivadas son $y' = m e^{mx}$ y $y'' = m^2 e^{m...",
+      "word_count": 1958,
+      "evaluated_in": [
+        {
+          "id": "final-2026-12-ej2",
+          "title": "Final 01/12/2026 — Ej. 2"
+        },
+        {
+          "id": "final-2026-02-ej2",
+          "title": "Final Feb 2026 — Ej. 2"
+        },
+        {
+          "id": "final-2025-12-ej2",
+          "title": "Final Dic 2025 — Ej. 2"
+        },
+        {
+          "id": "final-2025-02b-ej2",
+          "title": "Final Feb 2025 (2.°) — Ej. 2"
+        },
+        {
+          "id": "final-2024-02b-ej2",
+          "title": "Final 27/02/2024 — Ej. 2"
+        },
+        {
+          "id": "final-2023-07b-ej2",
+          "title": "Final 25/07/2023 — Ej. 2"
+        },
+        {
+          "id": "final-2022-02-ej1",
+          "title": "Final 22/02/2022 — Ej. 1"
+        },
+        {
+          "id": "final-anexo-a-ej2",
+          "title": "Anexo A — Ej. 2"
+        }
+      ]
+    },
+    {
+      "id": "tema-u2-no-homogeneas-coef-indeterminados",
+      "title": "2.3 EDO lineales no homogéneas y Método de Coeficientes Indeterminados",
+      "unit": "Unidad 2 — Ecuaciones Diferenciales Lineales de Orden Superior y Modelos",
+      "file": "02_fases/02_unidad2_edo_orden_superior.md",
+      "line": 340,
+      "keywords": [
+        "solución complementaria",
+        "solución particular",
+        "coeficientes indeterminados",
+        "regla de duplicidad",
+        "principio de superposición no homogéneo"
+      ],
+      "prerequisites": [
+        "tema-u2-teoria-preliminar-wronskiano",
+        "tema-u2-homogeneas-coef-constantes"
+      ],
+      "formulas": [
+        "form-u2-no-homogenea-estructura",
+        "form-u2-duplicidad-exp"
+      ],
+      "figures": [
+        "fig-u2-03"
+      ],
+      "exercises": [
+        "ej-u2-03"
+      ],
+      "source": "`3 Ecuacdifsup2 (3).pdf` (pp. 1–17); `Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen.pdf` Sec. 3.1.3 y 3.4 (PDF pp. 146–149, 160–168 / libro pp. 112–115, 126–134); `TP3-CA-22.pdf` (pp. 3–4)",
+      "outgoing_links": [
+        "form-u2-duplicidad-exp",
+        "tema-u2-homogeneas-coef-constantes",
+        "tema-u2-teoria-preliminar-wronskiano"
+      ],
+      "summary": "1. **Toda función de la forma $y = y_c + y_p$ es solución:** Aplicamos $L$ y usamos su linealidad: 2. **Toda solución $Y(x)$ de $L[y] = g(x)$ tiene esa forma:** Sea $Y(x)$ una solución cualquiera de $L[y] = g(x)$ en $...",
+      "word_count": 1945,
+      "evaluated_in": [
+        {
+          "id": "final-2026-12-ej2",
+          "title": "Final 01/12/2026 — Ej. 2"
+        },
+        {
+          "id": "final-2025-12-ej3",
+          "title": "Final Dic 2025 — Ej. 3"
+        },
+        {
+          "id": "final-2023-07a-ej2",
+          "title": "Final 01/07/2023 — Ej. 2"
+        },
+        {
+          "id": "final-anexo-a-ej1",
+          "title": "Anexo A — Ej. 1"
+        }
+      ]
+    },
+    {
+      "id": "tema-u2-masa-resorte-libre",
+      "title": "2.4 Sistema masa-resorte: movimiento libre no amortiguado y libre amortiguado",
+      "unit": "Unidad 2 — Ecuaciones Diferenciales Lineales de Orden Superior y Modelos",
+      "file": "02_fases/02_unidad2_edo_orden_superior.md",
+      "line": 507,
+      "keywords": [
+        "sistema masa-resorte",
+        "ley de Hooke",
+        "movimiento armónico simple",
+        "forma alternativa",
+        "sobreamortiguado",
+        "críticamente amortiguado",
+        "subamortiguado",
+        "sistema inglés"
+      ],
+      "prerequisites": [
+        "tema-u2-homogeneas-coef-constantes"
+      ],
+      "formulas": [
+        "form-u2-masa-resorte-libre",
+        "form-u2-masa-resorte-amortiguado"
+      ],
+      "figures": [
+        "fig-u2-04",
+        "fig-u2-05"
+      ],
+      "exercises": [
+        "ej-u2-04"
+      ],
+      "source": "`3 Ecuacdifsup2 (3).pdf` (pp. 18–27); `Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen.pdf` Sec. 3.8.1–3.8.2 (PDF pp. 184–190 / libro pp. 150–156); `TP3-CA-22.pdf` (pp. 4–6)",
+      "outgoing_links": [
+        "fig-u2-04",
+        "tema-u2-homogeneas-coef-constantes"
+      ],
+      "summary": "Un resorte vertical de longitud natural $l$ y constante elástica $k > 0$ sostiene una masa $m$. Al colgarla, el resorte se estira una distancia estática $s$ hasta alcanzar el **equilibrio estático**, donde el peso $W...",
+      "word_count": 1669,
+      "evaluated_in": [
+        {
+          "id": "final-2025-02b-ej3",
+          "title": "Final Feb 2025 (2.°) — Ej. 3"
+        },
+        {
+          "id": "final-2024-11-ej2",
+          "title": "Final Nov 2024 — Ej. 2"
+        },
+        {
+          "id": "final-2024-02b-ej2",
+          "title": "Final 27/02/2024 — Ej. 2"
+        },
+        {
+          "id": "final-2023-07b-ej3",
+          "title": "Final 25/07/2023 — Ej. 3"
+        }
+      ]
+    },
+    {
+      "id": "tema-u2-masa-resorte-forzado-lrc",
+      "title": "2.5 Movimiento forzado, resonancia pura y Circuito LRC en serie",
+      "unit": "Unidad 2 — Ecuaciones Diferenciales Lineales de Orden Superior y Modelos",
+      "file": "02_fases/02_unidad2_edo_orden_superior.md",
+      "line": 629,
+      "keywords": [
+        "movimiento forzado",
+        "solución transitoria",
+        "solución estacionaria",
+        "resonancia pura",
+        "circuito LRC en serie",
+        "analogía electromecánica",
+        "sobreamortiguamiento"
+      ],
+      "prerequisites": [
+        "tema-u2-no-homogeneas-coef-indeterminados",
+        "tema-u2-masa-resorte-libre",
+        "tema-u1-modelos-informatica"
+      ],
+      "formulas": [
+        "form-u2-forzado-resonancia",
+        "form-u2-circuito-lrc"
+      ],
+      "figures": [
+        "fig-u2-06",
+        "fig-u2-07"
+      ],
+      "exercises": [
+        "ej-u2-05"
+      ],
+      "source": "`3 Ecuacdifsup2 (3).pdf` (pp. 28–30); `Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen.pdf` Sec. 3.8.3–3.8.4 (PDF pp. 190–199 / libro pp. 156–165)",
+      "outgoing_links": [
+        "fig-u2-07",
+        "form-u1-circuito-rc",
+        "form-u2-circuito-lrc",
+        "form-u2-no-homogenea-estructura",
+        "tema-u1-modelos-informatica",
+        "tema-u2-masa-resorte-libre",
+        "tema-u2-no-homogeneas-coef-indeterminados"
+      ],
+      "summary": "Si además actúa una fuerza externa $f(t)$ sobre la masa, la 2.ª Ley de Newton da una EDO lineal **no homogénea**: con $2\\lambda = \\beta/m$, $\\omega_0^2 = k/m$ y $F(t) = f(t)/m$. Su solución general es $x(t) = x_c(t) +...",
+      "word_count": 2367,
+      "evaluated_in": [
+        {
+          "id": "final-2025-12-ej3",
+          "title": "Final Dic 2025 — Ej. 3"
+        },
+        {
+          "id": "final-2025-02a-ej2",
+          "title": "Final Feb 2025 (1.°) — Ej. 2"
+        },
+        {
+          "id": "final-2024-12-ej3",
+          "title": "Final Dic 2024 — Ej. 3"
+        },
+        {
+          "id": "final-2024-02b-ej2",
+          "title": "Final 27/02/2024 — Ej. 2"
+        },
+        {
+          "id": "final-2023-07a-ej3",
+          "title": "Final 01/07/2023 — Ej. 3"
+        },
+        {
+          "id": "final-2022-12-ej1",
+          "title": "Final 13/12/2022 — Ej. 1"
+        },
+        {
+          "id": "final-anexo-a-ej1",
+          "title": "Anexo A — Ej. 1"
+        },
+        {
+          "id": "final-anexo-b-ej2",
+          "title": "Anexo B — Ej. 2"
+        }
+      ]
+    },
+    {
+      "id": "tema-u3-definicion-existencia-basicas",
+      "title": "3.1 Definición, linealidad, condiciones de existencia y Tabla Mínima de Memoria",
+      "unit": "Unidad 3 — Transformada de Laplace e Introducción a Transformada $z$",
+      "file": "02_fases/03_unidad3_transformada_laplace.md",
+      "line": 8,
+      "keywords": [
+        "transformada de Laplace",
+        "integral impropia",
+        "linealidad",
+        "función continua por tramos",
+        "orden exponencial",
+        "condición suficiente",
+        "tabla mínima de memoria"
+      ],
+      "prerequisites": [
+        "tema-u1-metodos-resolucion",
+        "tema-u2-homogeneas-coef-constantes"
+      ],
+      "formulas": [
+        "form-u3-definicion-laplace",
+        "form-u3-existencia",
+        "form-u3-tabla-memoria"
+      ],
+      "figures": [
+        "fig-u3-01"
+      ],
+      "exercises": [
+        "ej-u3-01"
+      ],
+      "source": "`A Transformada de Laplace-1.pdf` (pp. 1–21); `Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen.pdf` Sec. 4.1 (PDF pp. 228–232 / libro pp. 194–198); `TP4-CA-22.pdf` (pp. 1–2)",
+      "outgoing_links": [
+        "fig-u3-01",
+        "form-u3-definicion-laplace",
+        "form-u3-derivada-s",
+        "form-u3-dirac",
+        "form-u3-escalon",
+        "form-u3-primer-traslacion",
+        "tema-u1-metodos-resolucion",
+        "tema-u2-homogeneas-coef-constantes",
+        "tema-u2-no-homogeneas-coef-indeterminados",
+        "tema-u3-inversa-derivadas-edo",
+        "tema-u3-periodicas-dirac"
+      ],
+      "summary": "En [Unidad 2](#tema-u2-no-homogeneas-coef-indeterminados), resolver una EDO exigía hallar primero $y_c$, luego $y_p$ y finalmente imponer condiciones iniciales, además de limitarse a entradas suaves. La **Transformada...",
+      "word_count": 2196,
+      "evaluated_in": [
+        {
+          "id": "final-2026-12-ej3",
+          "title": "Final 01/12/2026 — Ej. 3"
+        },
+        {
+          "id": "final-2026-02-ej3",
+          "title": "Final Feb 2026 — Ej. 3"
+        },
+        {
+          "id": "final-2025-12-ej4",
+          "title": "Final Dic 2025 — Ej. 4"
+        },
+        {
+          "id": "final-2025-02b-ej3",
+          "title": "Final Feb 2025 (2.°) — Ej. 3"
+        },
+        {
+          "id": "final-2024-12-ej4",
+          "title": "Final Dic 2024 — Ej. 4"
+        },
+        {
+          "id": "final-2024-02b-ej3",
+          "title": "Final 27/02/2024 — Ej. 3"
+        },
+        {
+          "id": "final-2023-07b-ej3",
+          "title": "Final 25/07/2023 — Ej. 3"
+        },
+        {
+          "id": "final-2023-07b-ej4",
+          "title": "Final 25/07/2023 — Ej. 4"
+        },
+        {
+          "id": "final-2022-12-ej3",
+          "title": "Final 13/12/2022 — Ej. 3"
+        },
+        {
+          "id": "final-2022-02-ej2",
+          "title": "Final 22/02/2022 — Ej. 2"
+        },
+        {
+          "id": "final-2021-06-ej3",
+          "title": "Final 29/06/2021 — Ej. 3"
+        }
+      ]
+    },
+    {
+      "id": "tema-u3-inversa-derivadas-edo",
+      "title": "3.2 Transformada inversa, transformada de derivadas y resolución de EDO lineales",
+      "unit": "Unidad 3 — Transformada de Laplace e Introducción a Transformada $z$",
+      "file": "02_fases/03_unidad3_transformada_laplace.md",
+      "line": 154,
+      "keywords": [
+        "transformada inversa",
+        "fracciones parciales",
+        "fracciones impropias",
+        "transformada de derivadas",
+        "resolución de PVI por Laplace"
+      ],
+      "prerequisites": [
+        "tema-u3-definicion-existencia-basicas"
+      ],
+      "formulas": [
+        "form-u3-derivadas"
+      ],
+      "figures": [
+        "fig-u3-02"
+      ],
+      "exercises": [
+        "ej-u3-02"
+      ],
+      "source": "`A Transformada de Laplace-1.pdf` (pp. 22–36); `Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen.pdf` Sec. 4.2 (PDF pp. 233–240 / libro pp. 199–206); `TP4-CA-22.pdf` (pp. 2–3)",
+      "outgoing_links": [
+        "fig-u3-02",
+        "form-u3-derivadas",
+        "form-u3-dirac",
+        "form-u3-primer-traslacion",
+        "form-u3-segundo-traslacion",
+        "tema-u3-definicion-existencia-basicas"
+      ],
+      "summary": "Si $\\mathcal{L}\\{f(t)\\} = F(s)$, entonces decimos que $f(t)$ es una **transformada inversa de Laplace** de $F(s)$ y escribimos $\\mathcal{L}^{-1}\\{F(s)\\} = f(t)$. El operador $\\mathcal{L}^{-1}$ también es **lineal**: 1...",
+      "word_count": 1563,
+      "evaluated_in": [
+        {
+          "id": "final-2026-12-ej3",
+          "title": "Final 01/12/2026 — Ej. 3"
+        },
+        {
+          "id": "final-2026-02-ej4",
+          "title": "Final Feb 2026 — Ej. 4"
+        },
+        {
+          "id": "final-2025-12-ej4",
+          "title": "Final Dic 2025 — Ej. 4"
+        },
+        {
+          "id": "final-2025-02b-ej3",
+          "title": "Final Feb 2025 (2.°) — Ej. 3"
+        },
+        {
+          "id": "final-2024-02b-ej4",
+          "title": "Final 27/02/2024 — Ej. 4"
+        },
+        {
+          "id": "final-2024-02a-ej3",
+          "title": "Final 06/02/2024 — Ej. 3"
+        },
+        {
+          "id": "final-2024-02a-ej4",
+          "title": "Final 06/02/2024 — Ej. 4"
+        },
+        {
+          "id": "final-2023-11-ej4",
+          "title": "Final Nov 2023 — Ej. 4"
+        },
+        {
+          "id": "final-2023-07b-ej3",
+          "title": "Final 25/07/2023 — Ej. 3"
+        },
+        {
+          "id": "final-2022-02-ej3",
+          "title": "Final 22/02/2022 — Ej. 3"
+        },
+        {
+          "id": "final-anexo-a-ej3",
+          "title": "Anexo A — Ej. 3"
+        }
+      ]
+    },
+    {
+      "id": "tema-u3-traslacion-escalon-escala",
+      "title": "3.3 Teoremas de traslación, función escalón unitario y cambio de escala",
+      "unit": "Unidad 3 — Transformada de Laplace e Introducción a Transformada $z$",
+      "file": "02_fases/03_unidad3_transformada_laplace.md",
+      "line": 260,
+      "keywords": [
+        "primer teorema de traslación",
+        "segundo teorema de traslación",
+        "función escalón unitario",
+        "Heaviside",
+        "cambio de escala en tiempo",
+        "cambio de escala en frecuencia"
+      ],
+      "prerequisites": [
+        "tema-u3-definicion-existencia-basicas",
+        "tema-u3-inversa-derivadas-edo"
+      ],
+      "formulas": [
+        "form-u3-primer-traslacion",
+        "form-u3-escalon",
+        "form-u3-segundo-traslacion",
+        "form-u3-cambio-escala"
+      ],
+      "figures": [
+        "fig-u3-03"
+      ],
+      "exercises": [
+        "ej-u3-03"
+      ],
+      "source": "`B Transformada de Laplace-2 (2) (1).pdf` (pp. 1–37); `Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen.pdf` Sec. 4.3 (PDF pp. 241–251 / libro pp. 207–217); `TP4-CA-22.pdf` (p. 3)",
+      "outgoing_links": [
+        "form-u3-definicion-laplace",
+        "form-u3-primer-traslacion",
+        "form-u3-segundo-traslacion",
+        "tema-u3-definicion-existencia-basicas",
+        "tema-u3-inversa-derivadas-edo"
+      ],
+      "summary": "Por la [definición de Laplace](#form-u3-definicion-laplace) y producto de potencias de igual base ($e^{-st}e^{at} = e^{-(s-a)t}$): válida siempre que $s - a > c \\iff s > c + a$. $\\qquad \\blacksquare$ La **función esca...",
+      "word_count": 2440,
+      "evaluated_in": [
+        {
+          "id": "final-2026-12-ej3",
+          "title": "Final 01/12/2026 — Ej. 3"
+        },
+        {
+          "id": "final-2026-02-ej3",
+          "title": "Final Feb 2026 — Ej. 3"
+        },
+        {
+          "id": "final-2026-02-ej4",
+          "title": "Final Feb 2026 — Ej. 4"
+        },
+        {
+          "id": "final-2025-12-ej4",
+          "title": "Final Dic 2025 — Ej. 4"
+        },
+        {
+          "id": "final-2025-02a-ej3",
+          "title": "Final Feb 2025 (1.°) — Ej. 3"
+        },
+        {
+          "id": "final-2024-12-ej4",
+          "title": "Final Dic 2024 — Ej. 4"
+        },
+        {
+          "id": "final-2024-11-ej3",
+          "title": "Final Nov 2024 — Ej. 3"
+        },
+        {
+          "id": "final-2024-11-ej4",
+          "title": "Final Nov 2024 — Ej. 4"
+        },
+        {
+          "id": "final-2024-02a-ej2",
+          "title": "Final 06/02/2024 — Ej. 2"
+        },
+        {
+          "id": "final-2023-11-ej2",
+          "title": "Final Nov 2023 — Ej. 2"
+        },
+        {
+          "id": "final-2023-07b-ej3",
+          "title": "Final 25/07/2023 — Ej. 3"
+        },
+        {
+          "id": "final-2023-07b-ej4",
+          "title": "Final 25/07/2023 — Ej. 4"
+        },
+        {
+          "id": "final-2022-12-ej2",
+          "title": "Final 13/12/2022 — Ej. 2"
+        },
+        {
+          "id": "final-2022-02-ej2",
+          "title": "Final 22/02/2022 — Ej. 2"
+        },
+        {
+          "id": "final-2022-02-ej3",
+          "title": "Final 22/02/2022 — Ej. 3"
+        },
+        {
+          "id": "final-2021-06-ej3",
+          "title": "Final 29/06/2021 — Ej. 3"
+        },
+        {
+          "id": "final-anexo-a-ej4",
+          "title": "Anexo A — Ej. 4"
+        },
+        {
+          "id": "final-anexo-b-ej3",
+          "title": "Anexo B — Ej. 3"
+        }
+      ]
+    },
+    {
+      "id": "tema-u3-derivadas-convolucion-integral",
+      "title": "3.4 Derivadas de transformadas, convolución, transformada de una integral y Volterra",
+      "unit": "Unidad 3 — Transformada de Laplace e Introducción a Transformada $z$",
+      "file": "02_fases/03_unidad3_transformada_laplace.md",
+      "line": 435,
+      "keywords": [
+        "derivada de una transformada",
+        "convolución",
+        "falsa distributividad",
+        "transformada de una integral",
+        "ecuación integral de Volterra",
+        "doble camino"
+      ],
+      "prerequisites": [
+        "tema-u3-definicion-existencia-basicas",
+        "tema-u3-traslacion-escalon-escala"
+      ],
+      "formulas": [
+        "form-u3-derivada-s",
+        "form-u3-convolucion",
+        "form-u3-integral"
+      ],
+      "figures": [
+        "fig-u3-04"
+      ],
+      "exercises": [
+        "ej-u3-04"
+      ],
+      "source": "`B Transformada de Laplace-2 (2) (1).pdf` (pp. 38–59); `Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen.pdf` Sec. 4.4.1–4.4.2 (PDF pp. 252–257 / libro pp. 218–223)",
+      "outgoing_links": [
+        "fig-u3-04",
+        "form-u3-convolucion",
+        "form-u3-derivadas",
+        "form-u3-integral",
+        "tema-u3-definicion-existencia-basicas",
+        "tema-u3-traslacion-escalon-escala"
+      ],
+      "summary": "Si $f$ y $g$ son continuas por tramos en $[0, \\infty)$, su **convolución** $(f * g)(t)$ es la función: y satisface la propiedad **conmutativa** $(f * g)(t) = (g * f)(t)$. - **Vía 1 — Directa (vía Transformada de la De...",
+      "word_count": 2002,
+      "evaluated_in": [
+        {
+          "id": "final-2026-02-ej4",
+          "title": "Final Feb 2026 — Ej. 4"
+        },
+        {
+          "id": "final-2025-12-ej4",
+          "title": "Final Dic 2025 — Ej. 4"
+        },
+        {
+          "id": "final-2025-02b-ej4",
+          "title": "Final Feb 2025 (2.°) — Ej. 4"
+        },
+        {
+          "id": "final-2025-02a-ej4",
+          "title": "Final Feb 2025 (1.°) — Ej. 4"
+        },
+        {
+          "id": "final-2024-12-ej4",
+          "title": "Final Dic 2024 — Ej. 4"
+        },
+        {
+          "id": "final-2024-11-ej3",
+          "title": "Final Nov 2024 — Ej. 3"
+        },
+        {
+          "id": "final-2024-02b-ej3",
+          "title": "Final 27/02/2024 — Ej. 3"
+        },
+        {
+          "id": "final-2024-02a-ej2",
+          "title": "Final 06/02/2024 — Ej. 2"
+        },
+        {
+          "id": "final-2024-02a-ej4",
+          "title": "Final 06/02/2024 — Ej. 4"
+        },
+        {
+          "id": "final-2023-07b-ej4",
+          "title": "Final 25/07/2023 — Ej. 4"
+        },
+        {
+          "id": "final-2022-12-ej3",
+          "title": "Final 13/12/2022 — Ej. 3"
+        },
+        {
+          "id": "final-anexo-b-ej4",
+          "title": "Anexo B — Ej. 4"
+        }
+      ]
+    },
+    {
+      "id": "tema-u3-periodicas-dirac",
+      "title": "3.5 Transformada de funciones periódicas e Impulso Unitario (Delta de Dirac)",
+      "unit": "Unidad 3 — Transformada de Laplace e Introducción a Transformada $z$",
+      "file": "02_fases/03_unidad3_transformada_laplace.md",
+      "line": 584,
+      "keywords": [
+        "función periódica",
+        "serie geométrica",
+        "impulso unitario",
+        "delta de Dirac",
+        "regla de L'Hôpital",
+        "pulso rectangular"
+      ],
+      "prerequisites": [
+        "tema-u3-definicion-existencia-basicas",
+        "tema-u3-traslacion-escalon-escala"
+      ],
+      "formulas": [
+        "form-u3-periodica",
+        "form-u3-dirac"
+      ],
+      "figures": [
+        "fig-u3-05"
+      ],
+      "exercises": [
+        "ej-u3-05"
+      ],
+      "source": "`B Transformada de Laplace-2 (2) (1).pdf` (pp. 60–72); `Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen.pdf` Sec. 4.4.3 y 4.5 (PDF pp. 257–264 / libro pp. 223–230); `TP4-CA-22.pdf` (p. 4)",
+      "outgoing_links": [
+        "fig-u3-05",
+        "form-u3-dirac",
+        "form-u3-escalon",
+        "form-u3-periodica",
+        "form-u3-segundo-traslacion",
+        "form-u3-tabla-memoria",
+        "tema-u3-definicion-existencia-basicas",
+        "tema-u3-traslacion-escalon-escala"
+      ],
+      "summary": "1. **Descomposición del dominio $[0, \\infty)$ en períodos de longitud $T$:** 2. **Cambio de variable en cada subintegral:** En la $n$-ésima integral hacemos $u = t - nT \\implies t = u + nT,\\ dt = du$. Cuando $t = nT \\...",
+      "word_count": 1718,
+      "evaluated_in": [
+        {
+          "id": "final-2025-12-ej4",
+          "title": "Final Dic 2025 — Ej. 4"
+        },
+        {
+          "id": "final-2025-02a-ej4",
+          "title": "Final Feb 2025 (1.°) — Ej. 4"
+        },
+        {
+          "id": "final-2024-11-ej4",
+          "title": "Final Nov 2024 — Ej. 4"
+        },
+        {
+          "id": "final-2024-02b-ej4",
+          "title": "Final 27/02/2024 — Ej. 4"
+        },
+        {
+          "id": "final-2023-11-ej2",
+          "title": "Final Nov 2023 — Ej. 2"
+        },
+        {
+          "id": "final-2023-07a-ej4",
+          "title": "Final 01/07/2023 — Ej. 4"
+        },
+        {
+          "id": "final-2022-12-ej2",
+          "title": "Final 13/12/2022 — Ej. 2"
+        },
+        {
+          "id": "final-2022-12-ej3",
+          "title": "Final 13/12/2022 — Ej. 3"
+        }
+      ]
+    },
+    {
+      "id": "tema-u3-sistemas-edo-redes",
+      "title": "3.6 Sistemas de EDO por Laplace: redes eléctricas de dos mallas y resortes acoplados",
+      "unit": "Unidad 3 — Transformada de Laplace e Introducción a Transformada $z$",
+      "file": "02_fases/03_unidad3_transformada_laplace.md",
+      "line": 706,
+      "keywords": [
+        "sistemas de EDO",
+        "redes eléctricas",
+        "leyes de Kirchhoff",
+        "dos mallas",
+        "resortes acoplados",
+        "regla de Cramer en dominio s"
+      ],
+      "prerequisites": [
+        "tema-u3-inversa-derivadas-edo",
+        "tema-u3-traslacion-escalon-escala",
+        "tema-u2-masa-resorte-forzado-lrc"
+      ],
+      "formulas": [
+        "form-u3-redes-dos-mallas"
+      ],
+      "figures": [
+        "fig-u3-06"
+      ],
+      "exercises": [
+        "ej-u3-06"
+      ],
+      "source": "`B Transformada de Laplace-2 (2) (1).pdf` (pp. 73–80); `Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen.pdf` Sec. 4.6 (PDF pp. 265–269 / libro pp. 231–235); `TP4-CA-22.pdf` (p. 3)",
+      "outgoing_links": [
+        "fig-u3-06",
+        "form-u3-segundo-traslacion",
+        "tema-u2-masa-resorte-forzado-lrc",
+        "tema-u3-inversa-derivadas-edo",
+        "tema-u3-traslacion-escalon-escala"
+      ],
+      "summary": "La Transformada de Laplace convierte un **sistema de EDO lineales acopladas** con coeficientes constantes y condiciones iniciales en $t = 0$ en un simple **sistema algebraico lineal** en el dominio $s$, resoluble por...",
+      "word_count": 1183,
+      "evaluated_in": [
+        {
+          "id": "final-2024-02a-ej3",
+          "title": "Final 06/02/2024 — Ej. 3"
+        },
+        {
+          "id": "final-2023-11-ej3",
+          "title": "Final Nov 2023 — Ej. 3"
+        },
+        {
+          "id": "final-2023-07a-ej4",
+          "title": "Final 01/07/2023 — Ej. 4"
+        },
+        {
+          "id": "final-2022-02-ej1",
+          "title": "Final 22/02/2022 — Ej. 1"
+        }
+      ]
+    },
+    {
+      "id": "tema-u3-transformada-z",
+      "title": "3.7 Introducción acotada a la Transformada $z$ y Región de Convergencia (ROC)",
+      "unit": "Unidad 3 — Transformada de Laplace e Introducción a Transformada $z$",
+      "file": "02_fases/03_unidad3_transformada_laplace.md",
+      "line": 800,
+      "keywords": [
+        "transformada z",
+        "señal discreta",
+        "región de convergencia",
+        "ROC",
+        "escalón discreto"
+      ],
+      "prerequisites": [
+        "tema-u3-definicion-existencia-basicas"
+      ],
+      "formulas": [
+        "form-u3-transformada-z"
+      ],
+      "figures": [
+        "fig-u3-07"
+      ],
+      "exercises": [
+        "ej-u3-07"
+      ],
+      "source": "`Transformada Z-1.pdf` (pp. 1–6); `cap05.pdf` Sec. 5.1–5.2 (pp. 1–16); `TP4-CA-22.pdf` (p. 4)",
+      "outgoing_links": [
+        "fig-u3-07",
+        "form-u3-transformada-z",
+        "tema-u3-definicion-existencia-basicas"
+      ],
+      "summary": "La **Transformada $z$** es la contraparte en **tiempo discreto** de la Transformada de Laplace: transforma una secuencia numérica $x[n]$ ($n \\in \\mathbb{Z}$) en una función de variable compleja $z \\in \\mathbb{C}$, per...",
+      "word_count": 1191,
+      "evaluated_in": [
+        {
+          "id": "final-2024-02a-ej4",
+          "title": "Final 06/02/2024 — Ej. 4"
+        }
+      ]
+    },
+    {
+      "id": "tema-u4-ortogonalidad-coeficientes",
+      "title": "4.1 Funciones periódicas, ortogonalidad y deducción de los coeficientes de Fourier",
+      "unit": "Unidad 4 — Series de Fourier y Aplicaciones",
+      "file": "02_fases/04_unidad4_series_fourier.md",
+      "line": 9,
+      "keywords": [
+        "función periódica",
+        "período fundamental",
+        "producto interno de funciones",
+        "sistema trigonométrico ortogonal",
+        "coeficientes de Fourier",
+        "convención a0/2"
+      ],
+      "prerequisites": [
+        "tema-u2-masa-resorte-libre",
+        "tema-u3-periodicas-dirac"
+      ],
+      "formulas": [
+        "form-u4-serie-fourier"
+      ],
+      "figures": [
+        "fig-u4-01"
+      ],
+      "exercises": [
+        "ej-u4-01"
+      ],
+      "source": "`FourierSeries - 1.pdf` (pp. 1–39); `Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen.pdf` Sec. 10.1–10.2 (PDF pp. 525–532 / libro pp. 491–498); `TP5 AM IV 2022.pdf` (p. 1); Banco de finales (Dic 2025, Ej. 5.a).",
+      "outgoing_links": [
+        "form-u4-dirichlet",
+        "tema-u2-masa-resorte-libre",
+        "tema-u3-periodicas-dirac"
+      ],
+      "summary": "En señales digitales, electrónica y vibraciones mecánicas aparecen excitaciones periódicas no sinusoidales (ondas cuadradas, triangulares, diente de sierra o trenes de pulsos). Una serie de potencias de Taylor aproxim...",
+      "word_count": 2813,
+      "evaluated_in": [
+        {
+          "id": "final-2026-12-ej5",
+          "title": "Final 01/12/2026 — Ej. 5"
+        },
+        {
+          "id": "final-2026-02-ej5",
+          "title": "Final Feb 2026 — Ej. 5"
+        },
+        {
+          "id": "final-2025-12-ej5",
+          "title": "Final Dic 2025 — Ej. 5"
+        },
+        {
+          "id": "final-2025-02a-ej5",
+          "title": "Final Feb 2025 (1.°) — Ej. 5"
+        },
+        {
+          "id": "final-2024-12-ej5",
+          "title": "Final Dic 2024 — Ej. 5"
+        },
+        {
+          "id": "final-2024-11-ej5",
+          "title": "Final Nov 2024 — Ej. 5"
+        },
+        {
+          "id": "final-2024-02b-ej5",
+          "title": "Final 27/02/2024 — Ej. 5"
+        },
+        {
+          "id": "final-2023-07b-ej5",
+          "title": "Final 25/07/2023 — Ej. 5"
+        },
+        {
+          "id": "final-2023-07a-ej5",
+          "title": "Final 01/07/2023 — Ej. 5"
+        },
+        {
+          "id": "final-2021-06-ej4",
+          "title": "Final 29/06/2021 — Ej. 4"
+        },
+        {
+          "id": "final-anexo-b-ej5",
+          "title": "Anexo B — Ej. 5"
+        }
+      ]
+    },
+    {
+      "id": "tema-u4-convergencia-gibbs-sumas",
+      "title": "4.2 Convergencia (Dirichlet), extensión periódica, fenómeno de Gibbs y suma de series numéricas",
+      "unit": "Unidad 4 — Series de Fourier y Aplicaciones",
+      "file": "02_fases/04_unidad4_series_fourier.md",
+      "line": 175,
+      "keywords": [
+        "condiciones de Dirichlet",
+        "continuidad por tramos",
+        "convergencia puntual",
+        "puntos remotos",
+        "fenómeno de Gibbs",
+        "suma de series numéricas"
+      ],
+      "prerequisites": [
+        "tema-u4-ortogonalidad-coeficientes"
+      ],
+      "formulas": [
+        "form-u4-dirichlet"
+      ],
+      "figures": [
+        "fig-u4-02",
+        "fig-u4-03"
+      ],
+      "exercises": [
+        "ej-u4-02"
+      ],
+      "source": "`FourierSeries-2.pdf` (pp. 18–30); `Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen.pdf` Sec. 10.2 (PDF pp. 532–534 / libro pp. 498–500); Banco de finales (Dic 2025 Ej. 5.b; 01/12/2026 Ej. 5.4).",
+      "outgoing_links": [
+        "ej-u4-01",
+        "fig-u4-02",
+        "form-u3-existencia",
+        "form-u4-dirichlet",
+        "tema-u1-pvi-existencia-unicidad",
+        "tema-u4-ortogonalidad-coeficientes"
+      ],
+      "summary": "Calcular los coeficientes $a_n, b_n$ garantiza una **asociación formal** $f(x) \\sim S(x)$, pero un ingeniero necesita saber **a qué valor exacto converge la serie** en cada punto (especialmente cuando la señal tiene s...",
+      "word_count": 2000,
+      "evaluated_in": [
+        {
+          "id": "final-2026-12-ej5",
+          "title": "Final 01/12/2026 — Ej. 5"
+        },
+        {
+          "id": "final-2025-12-ej5",
+          "title": "Final Dic 2025 — Ej. 5"
+        },
+        {
+          "id": "final-2025-02a-ej5",
+          "title": "Final Feb 2025 (1.°) — Ej. 5"
+        },
+        {
+          "id": "final-2024-11-ej5",
+          "title": "Final Nov 2024 — Ej. 5"
+        },
+        {
+          "id": "final-2024-02b-ej5",
+          "title": "Final 27/02/2024 — Ej. 5"
+        },
+        {
+          "id": "final-2023-07b-ej5",
+          "title": "Final 25/07/2023 — Ej. 5"
+        },
+        {
+          "id": "final-2023-07a-ej5",
+          "title": "Final 01/07/2023 — Ej. 5"
+        },
+        {
+          "id": "final-2022-12-ej4",
+          "title": "Final 13/12/2022 — Ej. 4"
+        },
+        {
+          "id": "final-2022-02-ej4",
+          "title": "Final 22/02/2022 — Ej. 4"
+        }
+      ]
+    },
+    {
+      "id": "tema-u4-simetrias-medio-intervalo",
+      "title": "4.3 Simetrías, transformación de señales y desarrollos de medio intervalo",
+      "unit": "Unidad 4 — Series de Fourier y Aplicaciones",
+      "file": "02_fases/04_unidad4_series_fourier.md",
+      "line": 303,
+      "keywords": [
+        "función par",
+        "función impar",
+        "simetría oculta",
+        "corrimiento vertical",
+        "serie de cosenos",
+        "serie de senos",
+        "medio intervalo"
+      ],
+      "prerequisites": [
+        "tema-u4-ortogonalidad-coeficientes",
+        "tema-u4-convergencia-gibbs-sumas"
+      ],
+      "formulas": [
+        "form-u4-simetrias-medio-intervalo"
+      ],
+      "figures": [
+        "fig-u4-04"
+      ],
+      "exercises": [
+        "ej-u4-03"
+      ],
+      "source": "`FourierSeries-2.pdf` (pp. 5–17, 31–36); `Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen.pdf` Sec. 10.3 (PDF pp. 535–539 / libro pp. 501–505); `TP5 AM IV 2022.pdf` (p. 1); Banco de finales (Dic 2022 Ej. 4; Nov 2024 Ej. 5).",
+      "outgoing_links": [
+        "fig-u4-04",
+        "tema-u4-convergencia-gibbs-sumas",
+        "tema-u4-ortogonalidad-coeficientes"
+      ],
+      "summary": "Calcular tres integrales ($a_0, a_n, b_n$) por partes sobre $[-L, L]$ duplica el trabajo algebraico y multiplica las chances de cometer un error de signo en un examen de 2 horas. Explotar la **paridad** de la señal —o...",
+      "word_count": 1983,
+      "evaluated_in": [
+        {
+          "id": "final-2026-12-ej4",
+          "title": "Final 01/12/2026 — Ej. 4"
+        },
+        {
+          "id": "final-2026-12-ej5",
+          "title": "Final 01/12/2026 — Ej. 5"
+        },
+        {
+          "id": "final-2026-02-ej5",
+          "title": "Final Feb 2026 — Ej. 5"
+        },
+        {
+          "id": "final-2024-11-ej5",
+          "title": "Final Nov 2024 — Ej. 5"
+        },
+        {
+          "id": "final-2024-02a-ej5",
+          "title": "Final 06/02/2024 — Ej. 5"
+        },
+        {
+          "id": "final-2023-11-ej5",
+          "title": "Final Nov 2023 — Ej. 5"
+        },
+        {
+          "id": "final-2022-12-ej4",
+          "title": "Final 13/12/2022 — Ej. 4"
+        },
+        {
+          "id": "final-2022-02-ej4",
+          "title": "Final 22/02/2022 — Ej. 4"
+        },
+        {
+          "id": "final-2021-06-ej4",
+          "title": "Final 29/06/2021 — Ej. 4"
+        }
+      ]
+    },
+    {
+      "id": "tema-u4-fuerza-impulsora-periodica",
+      "title": "4.4 Aplicación a EDO con fuerza impulsora periódica",
+      "unit": "Unidad 4 — Series de Fourier y Aplicaciones",
+      "file": "02_fases/04_unidad4_series_fourier.md",
+      "line": 413,
+      "keywords": [
+        "fuerza impulsora periódica",
+        "igualación armónica",
+        "respuesta estacionaria",
+        "filtrado armónico",
+        "chequeo de no resonancia"
+      ],
+      "prerequisites": [
+        "tema-u2-masa-resorte-forzado-lrc",
+        "tema-u4-ortogonalidad-coeficientes",
+        "tema-u4-simetrias-medio-intervalo"
+      ],
+      "formulas": [
+        "form-u4-fuerza-impulsora"
+      ],
+      "figures": [
+        "fig-u4-05"
+      ],
+      "exercises": [
+        "ej-u4-04"
+      ],
+      "source": "`FourierSeries-2.pdf` (pp. 37–43); `Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen.pdf` Sec. 10.3 (PDF pp. 539–541 / libro pp. 505–507); `TP5 AM IV 2022.pdf` (p. 1); Banco de finales (01/12/2026, Ej. 4).",
+      "outgoing_links": [
+        "ej-u4-04",
+        "fig-u4-03",
+        "fig-u4-05",
+        "form-u2-forzado-resonancia",
+        "form-u4-dirichlet",
+        "form-u4-serie-fourier",
+        "tema-u2-masa-resorte-forzado-lrc",
+        "tema-u4-ortogonalidad-coeficientes",
+        "tema-u4-simetrias-medio-intervalo"
+      ],
+      "summary": "En la Unidad 2 resolvimos el oscilador masa-resorte $mx'' + kx = F(t)$ únicamente cuando $F(t)$ era una senoide pura ([Fórmula](#form-u2-forzado-resonancia)). En la práctica, las cargas mecánicas o señales digitales q...",
+      "word_count": 2591,
+      "evaluated_in": [
+        {
+          "id": "final-2026-12-ej4",
+          "title": "Final 01/12/2026 — Ej. 4"
+        },
+        {
+          "id": "final-2025-02a-ej5",
+          "title": "Final Feb 2025 (1.°) — Ej. 5"
+        },
+        {
+          "id": "final-2024-02a-ej5",
+          "title": "Final 06/02/2024 — Ej. 5"
+        },
+        {
+          "id": "final-2023-11-ej5",
+          "title": "Final Nov 2023 — Ej. 5"
+        },
+        {
+          "id": "final-2023-07b-ej5",
+          "title": "Final 25/07/2023 — Ej. 5"
+        }
+      ]
+    },
+    {
+      "id": "tema-u5-clasificacion-separacion-variables",
+      "title": "5.1 Definición, clasificación de EDP de 2.° orden y separación de variables",
+      "unit": "Unidad 5 — Ecuaciones en Derivadas Parciales (EDP)",
+      "file": "02_fases/05_unidad5_edp.md",
+      "line": 8,
+      "keywords": [
+        "ecuación en derivadas parciales",
+        "orden y linealidad",
+        "discriminante B²-4AC",
+        "hiperbólica",
+        "parabólica",
+        "elíptica",
+        "separación de variables"
+      ],
+      "prerequisites": [
+        "tema-u1-definiciones-y-primitiva",
+        "tema-u2-teoria-preliminar-wronskiano"
+      ],
+      "formulas": [
+        "form-u5-clasificacion-edp"
+      ],
+      "figures": [
+        "fig-u5-01"
+      ],
+      "exercises": [
+        "ej-u5-01"
+      ],
+      "source": "`Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen.pdf` Sec. 11.1 (PDF pp. 562–565 / libro pp. 528–531); `TP5 AM IV 2022.pdf` (pp. 1–2); Banco de finales (Dic 2024, Ej. 5.b).",
+      "outgoing_links": [
+        "form-u5-clasificacion-edp",
+        "tema-u1-definiciones-y-primitiva",
+        "tema-u2-teoria-preliminar-wronskiano"
+      ],
+      "summary": "En los modelos de las Unidades 1 a 4 la incógnita dependía de una sola variable (por ejemplo, el tiempo $t$). Cuando una magnitud física varía simultáneamente **en el espacio y en el tiempo** —como el desplazamiento $...",
+      "word_count": 1436,
+      "evaluated_in": [
+        {
+          "id": "final-2024-12-ej5",
+          "title": "Final Dic 2024 — Ej. 5"
+        },
+        {
+          "id": "final-anexo-b-ej5",
+          "title": "Anexo B — Ej. 5"
+        }
+      ]
+    },
+    {
+      "id": "tema-u5-ecuacion-onda",
+      "title": "5.2 Ecuación de onda unidimensional y soluciones producto ($-\\lambda^2 < 0$ y $\\lambda^2 > 0$)",
+      "unit": "Unidad 5 — Ecuaciones en Derivadas Parciales (EDP)",
+      "file": "02_fases/05_unidad5_edp.md",
+      "line": 115,
+      "keywords": [
+        "ecuación de onda unidimensional",
+        "cuerda vibrante",
+        "constante de separación",
+        "solución producto",
+        "modos normales"
+      ],
+      "prerequisites": [
+        "tema-u5-clasificacion-separacion-variables",
+        "tema-u2-homogeneas-coef-constantes",
+        "tema-u4-simetrias-medio-intervalo"
+      ],
+      "formulas": [
+        "form-u5-ecuacion-onda"
+      ],
+      "figures": [
+        "fig-u5-02"
+      ],
+      "exercises": [
+        "ej-u5-02"
+      ],
+      "source": "`Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen.pdf` Sec. 11.2 y 11.4 (PDF pp. 566–570, 574–578 / libro pp. 532–536, 540–544); `TP5 AM IV 2022.pdf` (p. 2); Banco de finales (29/06/2021, 22/02/2022, 13/12/2022, 01/07/2023).",
+      "outgoing_links": [
+        "ej-u5-02",
+        "fig-u5-02",
+        "form-u4-simetrias-medio-intervalo",
+        "tema-u2-homogeneas-coef-constantes",
+        "tema-u4-simetrias-medio-intervalo",
+        "tema-u5-clasificacion-separacion-variables"
+      ],
+      "summary": "Consideremos una cuerda flexible de longitud $L$ tensada entre $x = 0$ y $x = L$ que vibra transversalmente en el plano vertical, con desplazamiento $u(x, t)$ medido desde el eje $x$ para $t > 0$. Bajo las **7 hipótes...",
+      "word_count": 2528,
+      "evaluated_in": [
+        {
+          "id": "final-2023-07a-ej6",
+          "title": "Final 01/07/2023 — Ej. 6"
+        },
+        {
+          "id": "final-2022-12-ej5",
+          "title": "Final 13/12/2022 — Ej. 5"
+        },
+        {
+          "id": "final-2022-02-ej5",
+          "title": "Final 22/02/2022 — Ej. 5"
+        },
+        {
+          "id": "final-2021-06-ej5",
+          "title": "Final 29/06/2021 — Ej. 5"
+        }
+      ]
+    }
+  ],
+  "finals": [
+    {
+      "id": "final-2026-12-ej1",
+      "title": "Final 01/12/2026 — Ej. 1",
+      "file": "03_examenes_resueltos/90_finales_resueltos.md",
+      "line": 19,
+      "source": "`banco_de_ex_menes_finales_an_lisis_matem_tico_iv.md` (Final 01/12/2026, Ej. 1)",
+      "cited_anchors": [
+        "ej-u1-02",
+        "ej-u1-04",
+        "fig-u1-02",
+        "fig-u1-04",
+        "form-u1-enfriamiento-newton",
+        "form-u1-existencia-unicidad",
+        "tema-u1-definiciones-y-primitiva",
+        "tema-u1-modelos-informatica",
+        "tema-u1-pvi-existencia-unicidad"
+      ],
+      "cited_topics": [
+        "tema-u1-definiciones-y-primitiva",
+        "tema-u1-modelos-informatica",
+        "tema-u1-pvi-existencia-unicidad"
+      ]
+    },
+    {
+      "id": "final-2026-12-ej2",
+      "title": "Final 01/12/2026 — Ej. 2",
+      "file": "03_examenes_resueltos/90_finales_resueltos.md",
+      "line": 37,
+      "source": "`banco_de_ex_menes_finales_an_lisis_matem_tico_iv.md` (Final 01/12/2026, Ej. 2)",
+      "cited_anchors": [
+        "ej-u2-03",
+        "fig-u2-02",
+        "fig-u2-03",
+        "form-u2-homogenea-constantes",
+        "form-u2-wronskiano",
+        "tema-u2-homogeneas-coef-constantes",
+        "tema-u2-no-homogeneas-coef-indeterminados",
+        "tema-u2-teoria-preliminar-wronskiano"
+      ],
+      "cited_topics": [
+        "tema-u2-homogeneas-coef-constantes",
+        "tema-u2-no-homogeneas-coef-indeterminados",
+        "tema-u2-teoria-preliminar-wronskiano"
+      ]
+    },
+    {
+      "id": "final-2026-12-ej3",
+      "title": "Final 01/12/2026 — Ej. 3",
+      "file": "03_examenes_resueltos/90_finales_resueltos.md",
+      "line": 55,
+      "source": "`banco_de_ex_menes_finales_an_lisis_matem_tico_iv.md` (Final 01/12/2026, Ej. 3)",
+      "cited_anchors": [
+        "ej-u3-02",
+        "form-u3-definicion-laplace",
+        "form-u3-derivadas",
+        "form-u3-existencia",
+        "form-u3-primer-traslacion",
+        "tema-u3-definicion-existencia-basicas",
+        "tema-u3-inversa-derivadas-edo"
+      ],
+      "cited_topics": [
+        "tema-u3-definicion-existencia-basicas",
+        "tema-u3-inversa-derivadas-edo",
+        "tema-u3-traslacion-escalon-escala"
+      ]
+    },
+    {
+      "id": "final-2026-12-ej4",
+      "title": "Final 01/12/2026 — Ej. 4",
+      "file": "03_examenes_resueltos/90_finales_resueltos.md",
+      "line": 72,
+      "source": "`banco_de_ex_menes_finales_an_lisis_matem_tico_iv.md` (Final 01/12/2026, Ej. 4)",
+      "cited_anchors": [
+        "ej-u4-04",
+        "fig-u4-05",
+        "form-u4-fuerza-impulsora",
+        "form-u4-simetrias-medio-intervalo",
+        "tema-u4-fuerza-impulsora-periodica",
+        "tema-u4-simetrias-medio-intervalo"
+      ],
+      "cited_topics": [
+        "tema-u4-fuerza-impulsora-periodica",
+        "tema-u4-simetrias-medio-intervalo"
+      ]
+    },
+    {
+      "id": "final-2026-12-ej5",
+      "title": "Final 01/12/2026 — Ej. 5",
+      "file": "03_examenes_resueltos/90_finales_resueltos.md",
+      "line": 90,
+      "source": "`banco_de_ex_menes_finales_an_lisis_matem_tico_iv.md` (Final 01/12/2026, Ej. 5)",
+      "cited_anchors": [
+        "ej-u4-02",
+        "form-u4-dirichlet",
+        "form-u4-simetrias-medio-intervalo",
+        "tema-u4-convergencia-gibbs-sumas",
+        "tema-u4-ortogonalidad-coeficientes",
+        "tema-u4-simetrias-medio-intervalo"
+      ],
+      "cited_topics": [
+        "tema-u4-convergencia-gibbs-sumas",
+        "tema-u4-ortogonalidad-coeficientes",
+        "tema-u4-simetrias-medio-intervalo"
+      ]
+    },
+    {
+      "id": "final-2026-02-ej1",
+      "title": "Final Feb 2026 — Ej. 1",
+      "file": "03_examenes_resueltos/90_finales_resueltos.md",
+      "line": 119,
+      "source": "`banco_de_ex_menes_finales_an_lisis_matem_tico_iv.md` (Final Febrero 2026, Ej. 1)",
+      "cited_anchors": [
+        "form-u1-bernoulli",
+        "form-u1-factor-integrante",
+        "tema-u1-metodos-resolucion"
+      ],
+      "cited_topics": [
+        "tema-u1-metodos-resolucion"
+      ]
+    },
+    {
+      "id": "final-2026-02-ej2",
+      "title": "Final Feb 2026 — Ej. 2",
+      "file": "03_examenes_resueltos/90_finales_resueltos.md",
+      "line": 135,
+      "source": "`banco_de_ex_menes_finales_an_lisis_matem_tico_iv.md` (Final Febrero 2026, Ej. 2)",
+      "cited_anchors": [
+        "ej-u1-06",
+        "fig-u1-06",
+        "form-u1-circuito-rc",
+        "tema-u2-homogeneas-coef-constantes"
+      ],
+      "cited_topics": [
+        "tema-u1-modelos-informatica",
+        "tema-u2-homogeneas-coef-constantes"
+      ]
+    },
+    {
+      "id": "final-2026-02-ej3",
+      "title": "Final Feb 2026 — Ej. 3",
+      "file": "03_examenes_resueltos/90_finales_resueltos.md",
+      "line": 150,
+      "source": "`banco_de_ex_menes_finales_an_lisis_matem_tico_iv.md` (Final Febrero 2026, Ej. 3)",
+      "cited_anchors": [
+        "form-u3-definicion-laplace",
+        "form-u3-escalon",
+        "form-u3-existencia",
+        "tema-u3-definicion-existencia-basicas"
+      ],
+      "cited_topics": [
+        "tema-u3-definicion-existencia-basicas",
+        "tema-u3-traslacion-escalon-escala"
+      ]
+    },
+    {
+      "id": "final-2026-02-ej4",
+      "title": "Final Feb 2026 — Ej. 4",
+      "file": "03_examenes_resueltos/90_finales_resueltos.md",
+      "line": 165,
+      "source": "`banco_de_ex_menes_finales_an_lisis_matem_tico_iv.md` (Final Febrero 2026, Ej. 4)",
+      "cited_anchors": [
+        "form-u3-derivadas",
+        "form-u3-integral",
+        "form-u3-primer-traslacion"
+      ],
+      "cited_topics": [
+        "tema-u3-derivadas-convolucion-integral",
+        "tema-u3-inversa-derivadas-edo",
+        "tema-u3-traslacion-escalon-escala"
+      ]
+    },
+    {
+      "id": "final-2026-02-ej5",
+      "title": "Final Feb 2026 — Ej. 5",
+      "file": "03_examenes_resueltos/90_finales_resueltos.md",
+      "line": 180,
+      "source": "`banco_de_ex_menes_finales_an_lisis_matem_tico_iv.md` (Final Febrero 2026, Ej. 5)",
+      "cited_anchors": [
+        "fig-u4-01",
+        "fig-u4-04",
+        "form-u4-simetrias-medio-intervalo",
+        "tema-u4-ortogonalidad-coeficientes",
+        "tema-u4-simetrias-medio-intervalo"
+      ],
+      "cited_topics": [
+        "tema-u4-ortogonalidad-coeficientes",
+        "tema-u4-simetrias-medio-intervalo"
+      ]
+    },
+    {
+      "id": "final-2025-12-ej1",
+      "title": "Final Dic 2025 — Ej. 1",
+      "file": "03_examenes_resueltos/90_finales_resueltos.md",
+      "line": 199,
+      "source": "`banco_de_ex_menes_finales_an_lisis_matem_tico_iv.md` (Final Diciembre 2025, Ej. 1)",
+      "cited_anchors": [
+        "fig-u1-02",
+        "form-u1-existencia-unicidad",
+        "tema-u1-definiciones-y-primitiva",
+        "tema-u1-pvi-existencia-unicidad"
+      ],
+      "cited_topics": [
+        "tema-u1-definiciones-y-primitiva",
+        "tema-u1-pvi-existencia-unicidad"
+      ]
+    },
+    {
+      "id": "final-2025-12-ej2",
+      "title": "Final Dic 2025 — Ej. 2",
+      "file": "03_examenes_resueltos/90_finales_resueltos.md",
+      "line": 214,
+      "source": "`banco_de_ex_menes_finales_an_lisis_matem_tico_iv.md` (Final Diciembre 2025, Ej. 2)",
+      "cited_anchors": [
+        "form-u2-wronskiano",
+        "tema-u2-homogeneas-coef-constantes"
+      ],
+      "cited_topics": [
+        "tema-u2-homogeneas-coef-constantes",
+        "tema-u2-teoria-preliminar-wronskiano"
+      ]
+    },
+    {
+      "id": "final-2025-12-ej3",
+      "title": "Final Dic 2025 — Ej. 3",
+      "file": "03_examenes_resueltos/90_finales_resueltos.md",
+      "line": 229,
+      "source": "`banco_de_ex_menes_finales_an_lisis_matem_tico_iv.md` (Final Diciembre 2025, Ej. 3)",
+      "cited_anchors": [
+        "fig-u2-06",
+        "form-u2-no-homogenea-estructura",
+        "tema-u2-masa-resorte-forzado-lrc",
+        "tema-u2-no-homogeneas-coef-indeterminados"
+      ],
+      "cited_topics": [
+        "tema-u2-masa-resorte-forzado-lrc",
+        "tema-u2-no-homogeneas-coef-indeterminados"
+      ]
+    },
+    {
+      "id": "final-2025-12-ej4",
+      "title": "Final Dic 2025 — Ej. 4",
+      "file": "03_examenes_resueltos/90_finales_resueltos.md",
+      "line": 244,
+      "source": "`banco_de_ex_menes_finales_an_lisis_matem_tico_iv.md` (Final Diciembre 2025, Ej. 4)",
+      "cited_anchors": [
+        "ej-u3-01",
+        "form-u3-derivada-s",
+        "form-u3-dirac",
+        "form-u3-periodica",
+        "form-u3-primer-traslacion",
+        "form-u3-segundo-traslacion",
+        "form-u3-tabla-memoria",
+        "tema-u3-definicion-existencia-basicas",
+        "tema-u3-inversa-derivadas-edo"
+      ],
+      "cited_topics": [
+        "tema-u3-definicion-existencia-basicas",
+        "tema-u3-derivadas-convolucion-integral",
+        "tema-u3-inversa-derivadas-edo",
+        "tema-u3-periodicas-dirac",
+        "tema-u3-traslacion-escalon-escala"
+      ]
+    },
+    {
+      "id": "final-2025-12-ej5",
+      "title": "Final Dic 2025 — Ej. 5",
+      "file": "03_examenes_resueltos/90_finales_resueltos.md",
+      "line": 270,
+      "source": "`banco_de_ex_menes_finales_an_lisis_matem_tico_iv.md` (Final Diciembre 2025, Ej. 5)",
+      "cited_anchors": [
+        "ej-u4-01",
+        "ej-u4-02",
+        "fig-u4-02",
+        "tema-u4-convergencia-gibbs-sumas",
+        "tema-u4-ortogonalidad-coeficientes"
+      ],
+      "cited_topics": [
+        "tema-u4-convergencia-gibbs-sumas",
+        "tema-u4-ortogonalidad-coeficientes"
+      ]
+    },
+    {
+      "id": "final-2025-02b-ej1",
+      "title": "Final Feb 2025 (2.°) — Ej. 1",
+      "file": "03_examenes_resueltos/90_finales_resueltos.md",
+      "line": 289,
+      "source": "`banco_de_ex_menes_finales_an_lisis_matem_tico_iv.md` (Final Febrero 2025 — 2.° llam., Ej. 1)",
+      "cited_anchors": [
+        "ej-u1-01",
+        "form-u1-existencia-unicidad",
+        "tema-u1-definiciones-y-primitiva"
+      ],
+      "cited_topics": [
+        "tema-u1-definiciones-y-primitiva",
+        "tema-u1-pvi-existencia-unicidad"
+      ]
+    },
+    {
+      "id": "final-2025-02b-ej2",
+      "title": "Final Feb 2025 (2.°) — Ej. 2",
+      "file": "03_examenes_resueltos/90_finales_resueltos.md",
+      "line": 308,
+      "source": "`banco_de_ex_menes_finales_an_lisis_matem_tico_iv.md` (Final Febrero 2025 — 2.° llam., Ej. 2)",
+      "cited_anchors": [
+        "ej-u2-02",
+        "form-u1-edo-lineal-n",
+        "form-u2-homogenea-constantes",
+        "tema-u2-homogeneas-coef-constantes"
+      ],
+      "cited_topics": [
+        "tema-u1-definiciones-y-primitiva",
+        "tema-u2-homogeneas-coef-constantes"
+      ]
+    },
+    {
+      "id": "final-2025-02b-ej3",
+      "title": "Final Feb 2025 (2.°) — Ej. 3",
+      "file": "03_examenes_resueltos/90_finales_resueltos.md",
+      "line": 323,
+      "source": "`banco_de_ex_menes_finales_an_lisis_matem_tico_iv.md` (Final Febrero 2025 — 2.° llam., Ej. 3)",
+      "cited_anchors": [
+        "fig-u3-02",
+        "final-2023-07b-ej3",
+        "form-u3-definicion-laplace",
+        "form-u3-derivadas",
+        "tema-u2-masa-resorte-libre",
+        "tema-u3-inversa-derivadas-edo"
+      ],
+      "cited_topics": [
+        "tema-u2-masa-resorte-libre",
+        "tema-u3-definicion-existencia-basicas",
+        "tema-u3-inversa-derivadas-edo"
+      ]
+    },
+    {
+      "id": "final-2025-02b-ej4",
+      "title": "Final Feb 2025 (2.°) — Ej. 4",
+      "file": "03_examenes_resueltos/90_finales_resueltos.md",
+      "line": 338,
+      "source": "`banco_de_ex_menes_finales_an_lisis_matem_tico_iv.md` (Final Febrero 2025 — 2.° llam., Ej. 4)",
+      "cited_anchors": [
+        "ej-u3-04",
+        "fig-u3-04",
+        "form-u3-convolucion",
+        "tema-u3-derivadas-convolucion-integral"
+      ],
+      "cited_topics": [
+        "tema-u3-derivadas-convolucion-integral"
+      ]
+    },
+    {
+      "id": "final-2025-02a-ej1",
+      "title": "Final Feb 2025 (1.°) — Ej. 1",
+      "file": "03_examenes_resueltos/90_finales_resueltos.md",
+      "line": 359,
+      "source": "`banco_de_ex_menes_finales_an_lisis_matem_tico_iv.md` (Final Febrero 2025 — 1.° llam., Ej. 1)",
+      "cited_anchors": [
+        "form-u2-superposicion",
+        "tema-u2-teoria-preliminar-wronskiano"
+      ],
+      "cited_topics": [
+        "tema-u2-teoria-preliminar-wronskiano"
+      ]
+    },
+    {
+      "id": "final-2025-02a-ej2",
+      "title": "Final Feb 2025 (1.°) — Ej. 2",
+      "file": "03_examenes_resueltos/90_finales_resueltos.md",
+      "line": 373,
+      "source": "`banco_de_ex_menes_finales_an_lisis_matem_tico_iv.md` (Final Febrero 2025 — 1.° llam., Ej. 2)",
+      "cited_anchors": [
+        "ej-u2-05",
+        "fig-u2-07",
+        "form-u2-circuito-lrc",
+        "tema-u2-masa-resorte-forzado-lrc"
+      ],
+      "cited_topics": [
+        "tema-u2-masa-resorte-forzado-lrc"
+      ]
+    },
+    {
+      "id": "final-2025-02a-ej3",
+      "title": "Final Feb 2025 (1.°) — Ej. 3",
+      "file": "03_examenes_resueltos/90_finales_resueltos.md",
+      "line": 387,
+      "source": "`banco_de_ex_menes_finales_an_lisis_matem_tico_iv.md` (Final Febrero 2025 — 1.° llam., Ej. 3)",
+      "cited_anchors": [
+        "fig-u3-03",
+        "form-u3-segundo-traslacion",
+        "tema-u3-traslacion-escalon-escala"
+      ],
+      "cited_topics": [
+        "tema-u3-traslacion-escalon-escala"
+      ]
+    },
+    {
+      "id": "final-2025-02a-ej4",
+      "title": "Final Feb 2025 (1.°) — Ej. 4",
+      "file": "03_examenes_resueltos/90_finales_resueltos.md",
+      "line": 405,
+      "source": "`banco_de_ex_menes_finales_an_lisis_matem_tico_iv.md` (Final Febrero 2025 — 1.° llam., Ej. 4)",
+      "cited_anchors": [
+        "fig-u3-05",
+        "form-u3-dirac",
+        "form-u3-integral"
+      ],
+      "cited_topics": [
+        "tema-u3-derivadas-convolucion-integral",
+        "tema-u3-periodicas-dirac"
+      ]
+    },
+    {
+      "id": "final-2025-02a-ej5",
+      "title": "Final Feb 2025 (1.°) — Ej. 5",
+      "file": "03_examenes_resueltos/90_finales_resueltos.md",
+      "line": 420,
+      "source": "`banco_de_ex_menes_finales_an_lisis_matem_tico_iv.md` (Final Febrero 2025 — 1.° llam., Ej. 5)",
+      "cited_anchors": [
+        "form-u4-dirichlet",
+        "form-u4-fuerza-impulsora",
+        "form-u4-serie-fourier",
+        "tema-u4-fuerza-impulsora-periodica"
+      ],
+      "cited_topics": [
+        "tema-u4-convergencia-gibbs-sumas",
+        "tema-u4-fuerza-impulsora-periodica",
+        "tema-u4-ortogonalidad-coeficientes"
+      ]
+    },
+    {
+      "id": "final-2024-12-ej1",
+      "title": "Final Dic 2024 — Ej. 1",
+      "file": "03_examenes_resueltos/90_finales_resueltos.md",
+      "line": 439,
+      "source": "`banco_de_ex_menes_finales_an_lisis_matem_tico_iv.md` (Final Diciembre 2024, Ej. 1)",
+      "cited_anchors": [
+        "ej-u1-02",
+        "fig-u1-02",
+        "form-u1-existencia-unicidad",
+        "tema-u1-pvi-existencia-unicidad"
+      ],
+      "cited_topics": [
+        "tema-u1-pvi-existencia-unicidad"
+      ]
+    },
+    {
+      "id": "final-2024-12-ej2",
+      "title": "Final Dic 2024 — Ej. 2",
+      "file": "03_examenes_resueltos/90_finales_resueltos.md",
+      "line": 453,
+      "source": "`banco_de_ex_menes_finales_an_lisis_matem_tico_iv.md` (Final Diciembre 2024, Ej. 2)",
+      "cited_anchors": [
+        "fig-u1-04",
+        "form-u1-enfriamiento-newton",
+        "tema-u1-modelos-informatica"
+      ],
+      "cited_topics": [
+        "tema-u1-modelos-informatica"
+      ]
+    },
+    {
+      "id": "final-2024-12-ej3",
+      "title": "Final Dic 2024 — Ej. 3",
+      "file": "03_examenes_resueltos/90_finales_resueltos.md",
+      "line": 477,
+      "source": "`banco_de_ex_menes_finales_an_lisis_matem_tico_iv.md` (Final Diciembre 2024, Ej. 3)",
+      "cited_anchors": [
+        "fig-u2-06",
+        "form-u2-forzado-resonancia",
+        "tema-u2-masa-resorte-forzado-lrc"
+      ],
+      "cited_topics": [
+        "tema-u2-masa-resorte-forzado-lrc"
+      ]
+    },
+    {
+      "id": "final-2024-12-ej4",
+      "title": "Final Dic 2024 — Ej. 4",
+      "file": "03_examenes_resueltos/90_finales_resueltos.md",
+      "line": 491,
+      "source": "`banco_de_ex_menes_finales_an_lisis_matem_tico_iv.md` (Final Diciembre 2024, Ej. 4)",
+      "cited_anchors": [
+        "ej-u3-01",
+        "form-u3-integral",
+        "form-u3-segundo-traslacion",
+        "form-u3-tabla-memoria"
+      ],
+      "cited_topics": [
+        "tema-u3-definicion-existencia-basicas",
+        "tema-u3-derivadas-convolucion-integral",
+        "tema-u3-traslacion-escalon-escala"
+      ]
+    },
+    {
+      "id": "final-2024-12-ej5",
+      "title": "Final Dic 2024 — Ej. 5",
+      "file": "03_examenes_resueltos/90_finales_resueltos.md",
+      "line": 515,
+      "source": "`banco_de_ex_menes_finales_an_lisis_matem_tico_iv.md` (Final Diciembre 2024, Ej. 5)",
+      "cited_anchors": [
+        "fig-u5-01",
+        "form-u5-clasificacion-edp",
+        "tema-u4-ortogonalidad-coeficientes",
+        "tema-u5-clasificacion-separacion-variables"
+      ],
+      "cited_topics": [
+        "tema-u4-ortogonalidad-coeficientes",
+        "tema-u5-clasificacion-separacion-variables"
+      ]
+    },
+    {
+      "id": "final-2024-11-ej1",
+      "title": "Final Nov 2024 — Ej. 1",
+      "file": "03_examenes_resueltos/90_finales_resueltos.md",
+      "line": 534,
+      "source": "`banco_de_ex_menes_finales_an_lisis_matem_tico_iv.md` (Final Noviembre 2024, Ej. 1)",
+      "cited_anchors": [
+        "final-2025-12-ej1",
+        "form-u1-existencia-unicidad",
+        "tema-u1-definiciones-y-primitiva",
+        "tema-u1-pvi-existencia-unicidad"
+      ],
+      "cited_topics": [
+        "tema-u1-definiciones-y-primitiva",
+        "tema-u1-pvi-existencia-unicidad"
+      ]
+    },
+    {
+      "id": "final-2024-11-ej2",
+      "title": "Final Nov 2024 — Ej. 2",
+      "file": "03_examenes_resueltos/90_finales_resueltos.md",
+      "line": 548,
+      "source": "`banco_de_ex_menes_finales_an_lisis_matem_tico_iv.md` (Final Noviembre 2024, Ej. 2 — inciso Informática)",
+      "cited_anchors": [
+        "fig-u2-04",
+        "form-u2-masa-resorte-libre",
+        "tema-u2-masa-resorte-libre"
+      ],
+      "cited_topics": [
+        "tema-u2-masa-resorte-libre"
+      ]
+    },
+    {
+      "id": "final-2024-11-ej3",
+      "title": "Final Nov 2024 — Ej. 3",
+      "file": "03_examenes_resueltos/90_finales_resueltos.md",
+      "line": 562,
+      "source": "`banco_de_ex_menes_finales_an_lisis_matem_tico_iv.md` (Final Noviembre 2024, Ej. 3)",
+      "cited_anchors": [
+        "ej-u3-03",
+        "ej-u3-04",
+        "form-u3-derivada-s",
+        "form-u3-primer-traslacion",
+        "form-u3-segundo-traslacion",
+        "tema-u3-traslacion-escalon-escala"
+      ],
+      "cited_topics": [
+        "tema-u3-derivadas-convolucion-integral",
+        "tema-u3-traslacion-escalon-escala"
+      ]
+    },
+    {
+      "id": "final-2024-11-ej4",
+      "title": "Final Nov 2024 — Ej. 4",
+      "file": "03_examenes_resueltos/90_finales_resueltos.md",
+      "line": 580,
+      "source": "`banco_de_ex_menes_finales_an_lisis_matem_tico_iv.md` (Final Noviembre 2024, Ej. 4)",
+      "cited_anchors": [
+        "form-u3-periodica",
+        "form-u3-segundo-traslacion"
+      ],
+      "cited_topics": [
+        "tema-u3-periodicas-dirac",
+        "tema-u3-traslacion-escalon-escala"
+      ]
+    },
+    {
+      "id": "final-2024-11-ej5",
+      "title": "Final Nov 2024 — Ej. 5",
+      "file": "03_examenes_resueltos/90_finales_resueltos.md",
+      "line": 595,
+      "source": "`banco_de_ex_menes_finales_an_lisis_matem_tico_iv.md` (Final Noviembre 2024, Ej. 5)",
+      "cited_anchors": [
+        "ej-u4-03",
+        "fig-u4-04",
+        "form-u4-dirichlet",
+        "form-u4-serie-fourier",
+        "form-u4-simetrias-medio-intervalo"
+      ],
+      "cited_topics": [
+        "tema-u4-convergencia-gibbs-sumas",
+        "tema-u4-ortogonalidad-coeficientes",
+        "tema-u4-simetrias-medio-intervalo"
+      ]
+    },
+    {
+      "id": "final-2024-02b-ej1",
+      "title": "Final 27/02/2024 — Ej. 1",
+      "file": "03_examenes_resueltos/90_finales_resueltos.md",
+      "line": 627,
+      "source": "`banco_de_ex_menes_finales_an_lisis_matem_tico_iv.md` (Final 27/02/2024, Ej. 1)",
+      "cited_anchors": [
+        "ej-u1-01",
+        "form-u1-separables",
+        "tema-u1-definiciones-y-primitiva"
+      ],
+      "cited_topics": [
+        "tema-u1-definiciones-y-primitiva",
+        "tema-u1-metodos-resolucion"
+      ]
+    },
+    {
+      "id": "final-2024-02b-ej2",
+      "title": "Final 27/02/2024 — Ej. 2",
+      "file": "03_examenes_resueltos/90_finales_resueltos.md",
+      "line": 648,
+      "source": "`banco_de_ex_menes_finales_an_lisis_matem_tico_iv.md` (Final 27/02/2024, Ej. 2)",
+      "cited_anchors": [
+        "fig-u2-04",
+        "tema-u2-homogeneas-coef-constantes",
+        "tema-u2-masa-resorte-forzado-lrc"
+      ],
+      "cited_topics": [
+        "tema-u2-homogeneas-coef-constantes",
+        "tema-u2-masa-resorte-forzado-lrc",
+        "tema-u2-masa-resorte-libre"
+      ]
+    },
+    {
+      "id": "final-2024-02b-ej3",
+      "title": "Final 27/02/2024 — Ej. 3",
+      "file": "03_examenes_resueltos/90_finales_resueltos.md",
+      "line": 663,
+      "source": "`banco_de_ex_menes_finales_an_lisis_matem_tico_iv.md` (Final 27/02/2024, Ej. 3)",
+      "cited_anchors": [
+        "ej-u3-04",
+        "form-u3-definicion-laplace",
+        "form-u3-integral",
+        "tema-u3-derivadas-convolucion-integral"
+      ],
+      "cited_topics": [
+        "tema-u3-definicion-existencia-basicas",
+        "tema-u3-derivadas-convolucion-integral"
+      ]
+    },
+    {
+      "id": "final-2024-02b-ej4",
+      "title": "Final 27/02/2024 — Ej. 4",
+      "file": "03_examenes_resueltos/90_finales_resueltos.md",
+      "line": 678,
+      "source": "`banco_de_ex_menes_finales_an_lisis_matem_tico_iv.md` (Final 27/02/2024, Ej. 4)",
+      "cited_anchors": [
+        "fig-u3-02",
+        "form-u3-derivadas",
+        "form-u3-periodica",
+        "tema-u3-inversa-derivadas-edo"
+      ],
+      "cited_topics": [
+        "tema-u3-inversa-derivadas-edo",
+        "tema-u3-periodicas-dirac"
+      ]
+    },
+    {
+      "id": "final-2024-02b-ej5",
+      "title": "Final 27/02/2024 — Ej. 5",
+      "file": "03_examenes_resueltos/90_finales_resueltos.md",
+      "line": 693,
+      "source": "`banco_de_ex_menes_finales_an_lisis_matem_tico_iv.md` (Final 27/02/2024, Ej. 5)",
+      "cited_anchors": [
+        "form-u4-dirichlet",
+        "form-u4-serie-fourier"
+      ],
+      "cited_topics": [
+        "tema-u4-convergencia-gibbs-sumas",
+        "tema-u4-ortogonalidad-coeficientes"
+      ]
+    },
+    {
+      "id": "final-2024-02a-ej1",
+      "title": "Final 06/02/2024 — Ej. 1",
+      "file": "03_examenes_resueltos/90_finales_resueltos.md",
+      "line": 737,
+      "source": "`banco_de_ex_menes_finales_an_lisis_matem_tico_iv.md` (Final 06/02/2024, Ej. 1)",
+      "cited_anchors": [
+        "ej-u1-05",
+        "fig-u1-05",
+        "form-u1-bernoulli",
+        "form-u1-mezclas"
+      ],
+      "cited_topics": [
+        "tema-u1-metodos-resolucion",
+        "tema-u1-modelos-informatica"
+      ]
+    },
+    {
+      "id": "final-2024-02a-ej2",
+      "title": "Final 06/02/2024 — Ej. 2",
+      "file": "03_examenes_resueltos/90_finales_resueltos.md",
+      "line": 752,
+      "source": "`banco_de_ex_menes_finales_an_lisis_matem_tico_iv.md` (Final 06/02/2024, Ej. 2)",
+      "cited_anchors": [
+        "fig-u3-03",
+        "form-u3-integral",
+        "tema-u3-traslacion-escalon-escala"
+      ],
+      "cited_topics": [
+        "tema-u3-derivadas-convolucion-integral",
+        "tema-u3-traslacion-escalon-escala"
+      ]
+    },
+    {
+      "id": "final-2024-02a-ej3",
+      "title": "Final 06/02/2024 — Ej. 3",
+      "file": "03_examenes_resueltos/90_finales_resueltos.md",
+      "line": 767,
+      "source": "`banco_de_ex_menes_finales_an_lisis_matem_tico_iv.md` (Final 06/02/2024, Ej. 3)",
+      "cited_anchors": [
+        "ej-u3-06",
+        "form-u3-derivadas",
+        "form-u3-redes-dos-mallas",
+        "tema-u3-sistemas-edo-redes"
+      ],
+      "cited_topics": [
+        "tema-u3-inversa-derivadas-edo",
+        "tema-u3-sistemas-edo-redes"
+      ]
+    },
+    {
+      "id": "final-2024-02a-ej4",
+      "title": "Final 06/02/2024 — Ej. 4",
+      "file": "03_examenes_resueltos/90_finales_resueltos.md",
+      "line": 791,
+      "source": "`banco_de_ex_menes_finales_an_lisis_matem_tico_iv.md` (Final 06/02/2024, Ej. 4)",
+      "cited_anchors": [
+        "ej-u3-04",
+        "ej-u3-07",
+        "fig-u3-07",
+        "form-u3-convolucion",
+        "form-u3-derivadas",
+        "form-u3-integral",
+        "form-u3-transformada-z",
+        "tema-u3-derivadas-convolucion-integral",
+        "tema-u3-transformada-z"
+      ],
+      "cited_topics": [
+        "tema-u3-derivadas-convolucion-integral",
+        "tema-u3-inversa-derivadas-edo",
+        "tema-u3-transformada-z"
+      ]
+    },
+    {
+      "id": "final-2024-02a-ej5",
+      "title": "Final 06/02/2024 — Ej. 5",
+      "file": "03_examenes_resueltos/90_finales_resueltos.md",
+      "line": 806,
+      "source": "`banco_de_ex_menes_finales_an_lisis_matem_tico_iv.md` (Final 06/02/2024, Ej. 5)",
+      "cited_anchors": [
+        "form-u4-fuerza-impulsora",
+        "form-u4-simetrias-medio-intervalo"
+      ],
+      "cited_topics": [
+        "tema-u4-fuerza-impulsora-periodica",
+        "tema-u4-simetrias-medio-intervalo"
+      ]
+    },
+    {
+      "id": "final-2023-11-ej1",
+      "title": "Final Nov 2023 — Ej. 1",
+      "file": "03_examenes_resueltos/90_finales_resueltos.md",
+      "line": 831,
+      "source": "`banco_de_ex_menes_finales_an_lisis_matem_tico_iv.md` (Final Noviembre 2023, Ej. 1)",
+      "cited_anchors": [
+        "final-2024-02a-ej1",
+        "form-u1-factor-integrante",
+        "form-u1-mezclas"
+      ],
+      "cited_topics": [
+        "tema-u1-metodos-resolucion",
+        "tema-u1-modelos-informatica"
+      ]
+    },
+    {
+      "id": "final-2023-11-ej2",
+      "title": "Final Nov 2023 — Ej. 2",
+      "file": "03_examenes_resueltos/90_finales_resueltos.md",
+      "line": 846,
+      "source": "`banco_de_ex_menes_finales_an_lisis_matem_tico_iv.md` (Final Noviembre 2023, Ej. 2)",
+      "cited_anchors": [
+        "fig-u3-03",
+        "fig-u3-05",
+        "form-u3-dirac",
+        "tema-u3-traslacion-escalon-escala"
+      ],
+      "cited_topics": [
+        "tema-u3-periodicas-dirac",
+        "tema-u3-traslacion-escalon-escala"
+      ]
+    },
+    {
+      "id": "final-2023-11-ej3",
+      "title": "Final Nov 2023 — Ej. 3",
+      "file": "03_examenes_resueltos/90_finales_resueltos.md",
+      "line": 861,
+      "source": "`banco_de_ex_menes_finales_an_lisis_matem_tico_iv.md` (Final Noviembre 2023, Ej. 3)",
+      "cited_anchors": [
+        "final-2024-02a-ej3",
+        "tema-u3-sistemas-edo-redes"
+      ],
+      "cited_topics": [
+        "tema-u3-sistemas-edo-redes"
+      ]
+    },
+    {
+      "id": "final-2023-11-ej4",
+      "title": "Final Nov 2023 — Ej. 4",
+      "file": "03_examenes_resueltos/90_finales_resueltos.md",
+      "line": 879,
+      "source": "`banco_de_ex_menes_finales_an_lisis_matem_tico_iv.md` (Final Noviembre 2023, Ej. 4)",
+      "cited_anchors": [
+        "fig-u3-02",
+        "form-u3-derivadas",
+        "tema-u3-inversa-derivadas-edo"
+      ],
+      "cited_topics": [
+        "tema-u3-inversa-derivadas-edo"
+      ]
+    },
+    {
+      "id": "final-2023-11-ej5",
+      "title": "Final Nov 2023 — Ej. 5",
+      "file": "03_examenes_resueltos/90_finales_resueltos.md",
+      "line": 893,
+      "source": "`banco_de_ex_menes_finales_an_lisis_matem_tico_iv.md` (Final Noviembre 2023, Ej. 5)",
+      "cited_anchors": [
+        "final-2024-02a-ej5",
+        "form-u4-fuerza-impulsora",
+        "form-u4-simetrias-medio-intervalo"
+      ],
+      "cited_topics": [
+        "tema-u4-fuerza-impulsora-periodica",
+        "tema-u4-simetrias-medio-intervalo"
+      ]
+    },
+    {
+      "id": "final-2023-07b-ej1",
+      "title": "Final 25/07/2023 — Ej. 1",
+      "file": "03_examenes_resueltos/90_finales_resueltos.md",
+      "line": 911,
+      "source": "`banco_de_ex_menes_finales_an_lisis_matem_tico_iv.md` (Final 25/07/2023, Ej. 1)",
+      "cited_anchors": [
+        "ej-u1-01",
+        "tema-u1-definiciones-y-primitiva"
+      ],
+      "cited_topics": [
+        "tema-u1-definiciones-y-primitiva"
+      ]
+    },
+    {
+      "id": "final-2023-07b-ej2",
+      "title": "Final 25/07/2023 — Ej. 2",
+      "file": "03_examenes_resueltos/90_finales_resueltos.md",
+      "line": 925,
+      "source": "`banco_de_ex_menes_finales_an_lisis_matem_tico_iv.md` (Final 25/07/2023, Ej. 2)",
+      "cited_anchors": [
+        "ej-u2-02",
+        "form-u2-superposicion",
+        "tema-u2-homogeneas-coef-constantes",
+        "tema-u2-teoria-preliminar-wronskiano"
+      ],
+      "cited_topics": [
+        "tema-u2-homogeneas-coef-constantes",
+        "tema-u2-teoria-preliminar-wronskiano"
+      ]
+    },
+    {
+      "id": "final-2023-07b-ej3",
+      "title": "Final 25/07/2023 — Ej. 3",
+      "file": "03_examenes_resueltos/90_finales_resueltos.md",
+      "line": 939,
+      "source": "`banco_de_ex_menes_finales_an_lisis_matem_tico_iv.md` (Final 25/07/2023, Ej. 3)",
+      "cited_anchors": [
+        "ej-u2-04",
+        "form-u3-definicion-laplace",
+        "form-u3-derivadas",
+        "form-u3-primer-traslacion",
+        "form-u3-tabla-memoria",
+        "tema-u2-masa-resorte-libre",
+        "tema-u3-inversa-derivadas-edo"
+      ],
+      "cited_topics": [
+        "tema-u2-masa-resorte-libre",
+        "tema-u3-definicion-existencia-basicas",
+        "tema-u3-inversa-derivadas-edo",
+        "tema-u3-traslacion-escalon-escala"
+      ]
+    },
+    {
+      "id": "final-2023-07b-ej4",
+      "title": "Final 25/07/2023 — Ej. 4",
+      "file": "03_examenes_resueltos/90_finales_resueltos.md",
+      "line": 973,
+      "source": "`banco_de_ex_menes_finales_an_lisis_matem_tico_iv.md` (Final 25/07/2023, Ej. 4)",
+      "cited_anchors": [
+        "ej-u3-03",
+        "fig-u3-01",
+        "form-u3-convolucion",
+        "form-u3-existencia",
+        "form-u3-segundo-traslacion"
+      ],
+      "cited_topics": [
+        "tema-u3-definicion-existencia-basicas",
+        "tema-u3-derivadas-convolucion-integral",
+        "tema-u3-traslacion-escalon-escala"
+      ]
+    },
+    {
+      "id": "final-2023-07b-ej5",
+      "title": "Final 25/07/2023 — Ej. 5",
+      "file": "03_examenes_resueltos/90_finales_resueltos.md",
+      "line": 991,
+      "source": "`banco_de_ex_menes_finales_an_lisis_matem_tico_iv.md` (Final 25/07/2023, Ej. 5)",
+      "cited_anchors": [
+        "form-u4-dirichlet",
+        "form-u4-serie-fourier",
+        "tema-u4-fuerza-impulsora-periodica"
+      ],
+      "cited_topics": [
+        "tema-u4-convergencia-gibbs-sumas",
+        "tema-u4-fuerza-impulsora-periodica",
+        "tema-u4-ortogonalidad-coeficientes"
+      ]
+    },
+    {
+      "id": "final-2023-07a-ej1",
+      "title": "Final 01/07/2023 — Ej. 1",
+      "file": "03_examenes_resueltos/90_finales_resueltos.md",
+      "line": 1009,
+      "source": "`banco_de_ex_menes_finales_an_lisis_matem_tico_iv.md` (Final 01/07/2023, Ej. 1)",
+      "cited_anchors": [
+        "form-u1-existencia-unicidad"
+      ],
+      "cited_topics": [
+        "tema-u1-pvi-existencia-unicidad"
+      ]
+    },
+    {
+      "id": "final-2023-07a-ej2",
+      "title": "Final 01/07/2023 — Ej. 2",
+      "file": "03_examenes_resueltos/90_finales_resueltos.md",
+      "line": 1027,
+      "source": "`banco_de_ex_menes_finales_an_lisis_matem_tico_iv.md` (Final 01/07/2023, Ej. 2)",
+      "cited_anchors": [
+        "form-u2-duplicidad-exp",
+        "tema-u2-no-homogeneas-coef-indeterminados"
+      ],
+      "cited_topics": [
+        "tema-u2-no-homogeneas-coef-indeterminados"
+      ]
+    },
+    {
+      "id": "final-2023-07a-ej3",
+      "title": "Final 01/07/2023 — Ej. 3",
+      "file": "03_examenes_resueltos/90_finales_resueltos.md",
+      "line": 1041,
+      "source": "`banco_de_ex_menes_finales_an_lisis_matem_tico_iv.md` (Final 01/07/2023, Ej. 3)",
+      "cited_anchors": [
+        "fig-u2-06",
+        "form-u2-forzado-resonancia",
+        "tema-u2-masa-resorte-forzado-lrc"
+      ],
+      "cited_topics": [
+        "tema-u2-masa-resorte-forzado-lrc"
+      ]
+    },
+    {
+      "id": "final-2023-07a-ej4",
+      "title": "Final 01/07/2023 — Ej. 4",
+      "file": "03_examenes_resueltos/90_finales_resueltos.md",
+      "line": 1055,
+      "source": "`banco_de_ex_menes_finales_an_lisis_matem_tico_iv.md` (Final 01/07/2023, Ej. 4)",
+      "cited_anchors": [
+        "ej-u3-06",
+        "fig-u3-05",
+        "fig-u3-06",
+        "form-u3-dirac",
+        "form-u3-redes-dos-mallas"
+      ],
+      "cited_topics": [
+        "tema-u3-periodicas-dirac",
+        "tema-u3-sistemas-edo-redes"
+      ]
+    },
+    {
+      "id": "final-2023-07a-ej5",
+      "title": "Final 01/07/2023 — Ej. 5",
+      "file": "03_examenes_resueltos/90_finales_resueltos.md",
+      "line": 1070,
+      "source": "`banco_de_ex_menes_finales_an_lisis_matem_tico_iv.md` (Final 01/07/2023, Ej. 5)",
+      "cited_anchors": [
+        "form-u4-dirichlet",
+        "form-u4-serie-fourier"
+      ],
+      "cited_topics": [
+        "tema-u4-convergencia-gibbs-sumas",
+        "tema-u4-ortogonalidad-coeficientes"
+      ]
+    },
+    {
+      "id": "final-2023-07a-ej6",
+      "title": "Final 01/07/2023 — Ej. 6",
+      "file": "03_examenes_resueltos/90_finales_resueltos.md",
+      "line": 1095,
+      "source": "`banco_de_ex_menes_finales_an_lisis_matem_tico_iv.md` (Final 01/07/2023, Ej. 6 — inciso Informática)",
+      "cited_anchors": [
+        "ej-u5-02",
+        "fig-u5-02",
+        "form-u5-ecuacion-onda",
+        "tema-u5-ecuacion-onda"
+      ],
+      "cited_topics": [
+        "tema-u5-ecuacion-onda"
+      ]
+    },
+    {
+      "id": "final-2022-12-ej1",
+      "title": "Final 13/12/2022 — Ej. 1",
+      "file": "03_examenes_resueltos/90_finales_resueltos.md",
+      "line": 1115,
+      "source": "`banco_de_ex_menes_finales_an_lisis_matem_tico_iv.md` (Final 13/12/2022, Ej. 1)",
+      "cited_anchors": [
+        "ej-u2-05",
+        "fig-u2-06",
+        "form-u2-forzado-resonancia",
+        "tema-u2-masa-resorte-forzado-lrc"
+      ],
+      "cited_topics": [
+        "tema-u2-masa-resorte-forzado-lrc"
+      ]
+    },
+    {
+      "id": "final-2022-12-ej2",
+      "title": "Final 13/12/2022 — Ej. 2",
+      "file": "03_examenes_resueltos/90_finales_resueltos.md",
+      "line": 1132,
+      "source": "`banco_de_ex_menes_finales_an_lisis_matem_tico_iv.md` (Final 13/12/2022, Ej. 2)",
+      "cited_anchors": [
+        "form-u3-cambio-escala",
+        "form-u3-periodica"
+      ],
+      "cited_topics": [
+        "tema-u3-periodicas-dirac",
+        "tema-u3-traslacion-escalon-escala"
+      ]
+    },
+    {
+      "id": "final-2022-12-ej3",
+      "title": "Final 13/12/2022 — Ej. 3",
+      "file": "03_examenes_resueltos/90_finales_resueltos.md",
+      "line": 1147,
+      "source": "`banco_de_ex_menes_finales_an_lisis_matem_tico_iv.md` (Final 13/12/2022, Ej. 3)",
+      "cited_anchors": [
+        "ej-u3-04",
+        "ej-u3-05",
+        "form-u3-dirac",
+        "form-u3-tabla-memoria",
+        "tema-u3-derivadas-convolucion-integral"
+      ],
+      "cited_topics": [
+        "tema-u3-definicion-existencia-basicas",
+        "tema-u3-derivadas-convolucion-integral",
+        "tema-u3-periodicas-dirac"
+      ]
+    },
+    {
+      "id": "final-2022-12-ej4",
+      "title": "Final 13/12/2022 — Ej. 4",
+      "file": "03_examenes_resueltos/90_finales_resueltos.md",
+      "line": 1164,
+      "source": "`banco_de_ex_menes_finales_an_lisis_matem_tico_iv.md` (Final 13/12/2022, Ej. 4)",
+      "cited_anchors": [
+        "ej-u4-03",
+        "fig-u4-03",
+        "fig-u4-04",
+        "tema-u4-convergencia-gibbs-sumas",
+        "tema-u4-simetrias-medio-intervalo"
+      ],
+      "cited_topics": [
+        "tema-u4-convergencia-gibbs-sumas",
+        "tema-u4-simetrias-medio-intervalo"
+      ]
+    },
+    {
+      "id": "final-2022-12-ej5",
+      "title": "Final 13/12/2022 — Ej. 5",
+      "file": "03_examenes_resueltos/90_finales_resueltos.md",
+      "line": 1180,
+      "source": "`banco_de_ex_menes_finales_an_lisis_matem_tico_iv.md` (Final 13/12/2022, Ej. 5 — inciso Informática)",
+      "cited_anchors": [
+        "ej-u5-02",
+        "form-u5-ecuacion-onda",
+        "tema-u5-ecuacion-onda"
+      ],
+      "cited_topics": [
+        "tema-u5-ecuacion-onda"
+      ]
+    },
+    {
+      "id": "final-2022-02-ej1",
+      "title": "Final 22/02/2022 — Ej. 1",
+      "file": "03_examenes_resueltos/90_finales_resueltos.md",
+      "line": 1200,
+      "source": "`banco_de_ex_menes_finales_an_lisis_matem_tico_iv.md` (Final 22/02/2022, Ej. 1)",
+      "cited_anchors": [
+        "ej-u2-02",
+        "tema-u1-definiciones-y-primitiva",
+        "tema-u2-homogeneas-coef-constantes",
+        "tema-u3-sistemas-edo-redes"
+      ],
+      "cited_topics": [
+        "tema-u1-definiciones-y-primitiva",
+        "tema-u2-homogeneas-coef-constantes",
+        "tema-u3-sistemas-edo-redes"
+      ]
+    },
+    {
+      "id": "final-2022-02-ej2",
+      "title": "Final 22/02/2022 — Ej. 2",
+      "file": "03_examenes_resueltos/90_finales_resueltos.md",
+      "line": 1224,
+      "source": "`banco_de_ex_menes_finales_an_lisis_matem_tico_iv.md` (Final 22/02/2022, Ej. 2)",
+      "cited_anchors": [
+        "form-u3-cambio-escala",
+        "form-u3-definicion-laplace",
+        "form-u3-existencia"
+      ],
+      "cited_topics": [
+        "tema-u3-definicion-existencia-basicas",
+        "tema-u3-traslacion-escalon-escala"
+      ]
+    },
+    {
+      "id": "final-2022-02-ej3",
+      "title": "Final 22/02/2022 — Ej. 3",
+      "file": "03_examenes_resueltos/90_finales_resueltos.md",
+      "line": 1239,
+      "source": "`banco_de_ex_menes_finales_an_lisis_matem_tico_iv.md` (Final 22/02/2022, Ej. 3)",
+      "cited_anchors": [
+        "ej-u3-02",
+        "ej-u3-03",
+        "tema-u3-inversa-derivadas-edo",
+        "tema-u3-traslacion-escalon-escala"
+      ],
+      "cited_topics": [
+        "tema-u3-inversa-derivadas-edo",
+        "tema-u3-traslacion-escalon-escala"
+      ]
+    },
+    {
+      "id": "final-2022-02-ej4",
+      "title": "Final 22/02/2022 — Ej. 4",
+      "file": "03_examenes_resueltos/90_finales_resueltos.md",
+      "line": 1254,
+      "source": "`banco_de_ex_menes_finales_an_lisis_matem_tico_iv.md` (Final 22/02/2022, Ej. 4)",
+      "cited_anchors": [
+        "fig-u4-03",
+        "fig-u4-04",
+        "form-u4-dirichlet",
+        "form-u4-simetrias-medio-intervalo",
+        "tema-u4-convergencia-gibbs-sumas"
+      ],
+      "cited_topics": [
+        "tema-u4-convergencia-gibbs-sumas",
+        "tema-u4-simetrias-medio-intervalo"
+      ]
+    },
+    {
+      "id": "final-2022-02-ej5",
+      "title": "Final 22/02/2022 — Ej. 5",
+      "file": "03_examenes_resueltos/90_finales_resueltos.md",
+      "line": 1280,
+      "source": "`banco_de_ex_menes_finales_an_lisis_matem_tico_iv.md` (Final 22/02/2022, Ej. 5 — inciso Informática)",
+      "cited_anchors": [
+        "ej-u5-02",
+        "final-2023-07a-ej6",
+        "form-u5-ecuacion-onda"
+      ],
+      "cited_topics": [
+        "tema-u5-ecuacion-onda"
+      ]
+    },
+    {
+      "id": "final-2021-06-ej1",
+      "title": "Final 29/06/2021 — Ej. 1",
+      "file": "03_examenes_resueltos/90_finales_resueltos.md",
+      "line": 1298,
+      "source": "`banco_de_ex_menes_finales_an_lisis_matem_tico_iv.md` (Final 29/06/2021, Ej. 1)",
+      "cited_anchors": [
+        "tema-u1-pvi-existencia-unicidad",
+        "tema-u2-teoria-preliminar-wronskiano"
+      ],
+      "cited_topics": [
+        "tema-u1-pvi-existencia-unicidad",
+        "tema-u2-teoria-preliminar-wronskiano"
+      ]
+    },
+    {
+      "id": "final-2021-06-ej2",
+      "title": "Final 29/06/2021 — Ej. 2",
+      "file": "03_examenes_resueltos/90_finales_resueltos.md",
+      "line": 1321,
+      "source": "`banco_de_ex_menes_finales_an_lisis_matem_tico_iv.md` (Final 29/06/2021, Ej. 2)",
+      "cited_anchors": [
+        "ej-u1-05",
+        "ej-u1-06",
+        "fig-u1-05",
+        "fig-u1-06",
+        "form-u1-circuito-rc",
+        "form-u1-mezclas"
+      ],
+      "cited_topics": [
+        "tema-u1-modelos-informatica"
+      ]
+    },
+    {
+      "id": "final-2021-06-ej3",
+      "title": "Final 29/06/2021 — Ej. 3",
+      "file": "03_examenes_resueltos/90_finales_resueltos.md",
+      "line": 1336,
+      "source": "`banco_de_ex_menes_finales_an_lisis_matem_tico_iv.md` (Final 29/06/2021, Ej. 3)",
+      "cited_anchors": [
+        "form-u3-definicion-laplace",
+        "form-u3-escalon",
+        "form-u3-existencia",
+        "tema-u3-definicion-existencia-basicas"
+      ],
+      "cited_topics": [
+        "tema-u3-definicion-existencia-basicas",
+        "tema-u3-traslacion-escalon-escala"
+      ]
+    },
+    {
+      "id": "final-2021-06-ej4",
+      "title": "Final 29/06/2021 — Ej. 4",
+      "file": "03_examenes_resueltos/90_finales_resueltos.md",
+      "line": 1352,
+      "source": "`banco_de_ex_menes_finales_an_lisis_matem_tico_iv.md` (Final 29/06/2021, Ej. 4)",
+      "cited_anchors": [
+        "fig-u4-04",
+        "form-u4-simetrias-medio-intervalo",
+        "tema-u4-ortogonalidad-coeficientes",
+        "tema-u4-simetrias-medio-intervalo"
+      ],
+      "cited_topics": [
+        "tema-u4-ortogonalidad-coeficientes",
+        "tema-u4-simetrias-medio-intervalo"
+      ]
+    },
+    {
+      "id": "final-2021-06-ej5",
+      "title": "Final 29/06/2021 — Ej. 5",
+      "file": "03_examenes_resueltos/90_finales_resueltos.md",
+      "line": 1366,
+      "source": "`banco_de_ex_menes_finales_an_lisis_matem_tico_iv.md` (Final 29/06/2021, Ej. 5 — inciso Informática)",
+      "cited_anchors": [
+        "ej-u5-02",
+        "final-2023-07a-ej6",
+        "form-u5-ecuacion-onda",
+        "tema-u5-ecuacion-onda"
+      ],
+      "cited_topics": [
+        "tema-u5-ecuacion-onda"
+      ]
+    },
+    {
+      "id": "final-anexo-a-ej1",
+      "title": "Anexo A — Ej. 1",
+      "file": "03_examenes_resueltos/90_finales_resueltos.md",
+      "line": 1384,
+      "source": "`banco_de_ex_menes_finales_an_lisis_matem_tico_iv.md` (Fragmento A, Eje 1)",
+      "cited_anchors": [
+        "fig-u2-06",
+        "tema-u2-masa-resorte-forzado-lrc",
+        "tema-u2-no-homogeneas-coef-indeterminados"
+      ],
+      "cited_topics": [
+        "tema-u2-masa-resorte-forzado-lrc",
+        "tema-u2-no-homogeneas-coef-indeterminados"
+      ]
+    },
+    {
+      "id": "final-anexo-a-ej2",
+      "title": "Anexo A — Ej. 2",
+      "file": "03_examenes_resueltos/90_finales_resueltos.md",
+      "line": 1398,
+      "source": "`banco_de_ex_menes_finales_an_lisis_matem_tico_iv.md` (Fragmento A, Eje 2)",
+      "cited_anchors": [
+        "fig-u2-02",
+        "form-u2-homogenea-constantes",
+        "tema-u2-homogeneas-coef-constantes"
+      ],
+      "cited_topics": [
+        "tema-u2-homogeneas-coef-constantes"
+      ]
+    },
+    {
+      "id": "final-anexo-a-ej3",
+      "title": "Anexo A — Ej. 3",
+      "file": "03_examenes_resueltos/90_finales_resueltos.md",
+      "line": 1412,
+      "source": "`banco_de_ex_menes_finales_an_lisis_matem_tico_iv.md` (Fragmento A, Eje 3)",
+      "cited_anchors": [
+        "fig-u3-02",
+        "final-2023-11-ej4",
+        "form-u3-derivadas",
+        "tema-u3-inversa-derivadas-edo"
+      ],
+      "cited_topics": [
+        "tema-u3-inversa-derivadas-edo"
+      ]
+    },
+    {
+      "id": "final-anexo-a-ej4",
+      "title": "Anexo A — Ej. 4",
+      "file": "03_examenes_resueltos/90_finales_resueltos.md",
+      "line": 1426,
+      "source": "`banco_de_ex_menes_finales_an_lisis_matem_tico_iv.md` (Fragmento A, Eje 4)",
+      "cited_anchors": [
+        "form-u3-segundo-traslacion"
+      ],
+      "cited_topics": [
+        "tema-u3-traslacion-escalon-escala"
+      ]
+    },
+    {
+      "id": "final-anexo-b-ej1",
+      "title": "Anexo B — Ej. 1",
+      "file": "03_examenes_resueltos/90_finales_resueltos.md",
+      "line": 1440,
+      "source": "`banco_de_ex_menes_finales_an_lisis_matem_tico_iv.md` (Fragmento B, Mezclas)",
+      "cited_anchors": [
+        "ej-u1-05",
+        "form-u1-mezclas"
+      ],
+      "cited_topics": [
+        "tema-u1-modelos-informatica"
+      ]
+    },
+    {
+      "id": "final-anexo-b-ej2",
+      "title": "Anexo B — Ej. 2",
+      "file": "03_examenes_resueltos/90_finales_resueltos.md",
+      "line": 1454,
+      "source": "`banco_de_ex_menes_finales_an_lisis_matem_tico_iv.md` (Fragmento B, Ej. 3)",
+      "cited_anchors": [
+        "fig-u2-06",
+        "final-2024-12-ej3",
+        "form-u2-forzado-resonancia",
+        "tema-u2-masa-resorte-forzado-lrc"
+      ],
+      "cited_topics": [
+        "tema-u2-masa-resorte-forzado-lrc"
+      ]
+    },
+    {
+      "id": "final-anexo-b-ej3",
+      "title": "Anexo B — Ej. 3",
+      "file": "03_examenes_resueltos/90_finales_resueltos.md",
+      "line": 1468,
+      "source": "`banco_de_ex_menes_finales_an_lisis_matem_tico_iv.md` (Fragmento B, Ej. 4.a)",
+      "cited_anchors": [
+        "fig-u3-03",
+        "form-u3-segundo-traslacion",
+        "tema-u3-traslacion-escalon-escala"
+      ],
+      "cited_topics": [
+        "tema-u3-traslacion-escalon-escala"
+      ]
+    },
+    {
+      "id": "final-anexo-b-ej4",
+      "title": "Anexo B — Ej. 4",
+      "file": "03_examenes_resueltos/90_finales_resueltos.md",
+      "line": 1482,
+      "source": "`banco_de_ex_menes_finales_an_lisis_matem_tico_iv.md` (Fragmento B, Ej. 4.b)",
+      "cited_anchors": [
+        "form-u3-convolucion",
+        "form-u3-derivada-s"
+      ],
+      "cited_topics": [
+        "tema-u3-derivadas-convolucion-integral"
+      ]
+    },
+    {
+      "id": "final-anexo-b-ej5",
+      "title": "Anexo B — Ej. 5",
+      "file": "03_examenes_resueltos/90_finales_resueltos.md",
+      "line": 1506,
+      "source": "`banco_de_ex_menes_finales_an_lisis_matem_tico_iv.md` (Fragmento B, Ej. 5)",
+      "cited_anchors": [
+        "form-u5-clasificacion-edp",
+        "tema-u4-ortogonalidad-coeficientes",
+        "tema-u5-clasificacion-separacion-variables"
+      ],
+      "cited_topics": [
+        "tema-u4-ortogonalidad-coeficientes",
+        "tema-u5-clasificacion-separacion-variables"
+      ]
+    }
+  ]
+}

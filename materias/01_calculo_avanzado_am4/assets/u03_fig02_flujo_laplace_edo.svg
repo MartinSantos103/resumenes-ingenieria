@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 350" font-family="Segoe UI, Arial, sans-serif">
+  <defs>
+    <marker id="arrBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1d4ed8"/>
+    </marker>
+    <marker id="arrAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#d97706"/>
+    </marker>
+    <marker id="arrGreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#059669"/>
+    </marker>
+    <marker id="arrSlate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#64748b"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="780" height="350" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+
+  <text x="390" y="29" text-anchor="middle" font-size="16" font-weight="bold" fill="#0f172a">
+    Método de la Transformada de Laplace para resolver un PVI lineal
+  </text>
+
+  <!-- Bloque 1: Superior izquierdo (Dominio t) -->
+  <rect x="28" y="54" width="286" height="96" rx="10" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.8"/>
+  <text x="171" y="79" text-anchor="middle" font-size="13.8" font-weight="bold" fill="#1d4ed8">1. Dominio del tiempo (t)</text>
+  <text x="171" y="102" text-anchor="middle" font-size="12.5" fill="#1e293b">PVI lineal con coeficientes constantes</text>
+  <text x="171" y="121" text-anchor="middle" font-size="12.2" fill="#334155">aₙ y⁽ⁿ⁾ + … + a₁ y' + a₀ y = g(t)</text>
+  <text x="171" y="139" text-anchor="middle" font-size="11.8" fill="#475569">con CI en t = 0: y(0), y'(0), …, y⁽ⁿ⁻¹⁾(0)</text>
+
+  <!-- Flecha 1 -> 2 (L{}) -->
+  <line x1="316" y1="102" x2="462" y2="102" stroke="#1d4ed8" stroke-width="2.6" marker-end="url(#arrBlue)"/>
+  <rect x="334" y="64" width="112" height="32" rx="6" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1"/>
+  <text x="390" y="79" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#1e40af">ℒ{ · } Derivadas</text>
+  <text x="390" y="92" text-anchor="middle" font-size="10.5" fill="#1e3a8a">absorbe CI auto.</text>
+
+  <!-- Bloque 2: Superior derecho (Dominio s) -->
+  <rect x="466" y="54" width="286" height="96" rx="10" fill="#fffbeb" stroke="#d97706" stroke-width="1.8"/>
+  <text x="609" y="79" text-anchor="middle" font-size="13.8" font-weight="bold" fill="#b45309">2. Dominio de Laplace (s)</text>
+  <text x="609" y="102" text-anchor="middle" font-size="12.5" fill="#1e293b">Ecuación algebraica en Y(s)</text>
+  <text x="609" y="121" text-anchor="middle" font-size="12.4" fill="#334155">P(s)·Y(s) = Q(s) + G(s)</text>
+  <text x="609" y="139" text-anchor="middle" font-size="11.8" fill="#475569">P(s): polinomio característico; Q(s): aporte CI</text>
+
+  <!-- Flecha 2 -> 3 (Álgebra en s) -->
+  <line x1="609" y1="152" x2="609" y2="210" stroke="#d97706" stroke-width="2.6" marker-end="url(#arrAmber)"/>
+  <text x="622" y="177" text-anchor="start" font-size="12.0" font-weight="bold" fill="#b45309">Álgebra en s</text>
+  <text x="622" y="193" text-anchor="start" font-size="10.9" fill="#475569">despejar, div. polinómica,</text>
+  <text x="622" y="206" text-anchor="start" font-size="10.9" fill="#475569">fracc. parciales / convolución</text>
+
+  <!-- Bloque 3: Inferior derecho (Y(s) descompuesta) -->
+  <rect x="466" y="214" width="286" height="92" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.8"/>
+  <text x="609" y="239" text-anchor="middle" font-size="13.5" font-weight="bold" fill="#92400e">3. Y(s) descompuesta</text>
+  <text x="609" y="261" text-anchor="middle" font-size="12.2" fill="#1e293b">Suma de términos reconocibles en</text>
+  <text x="609" y="279" text-anchor="middle" font-size="12.2" font-weight="bold" fill="#92400e">Tabla Mínima de Memoria</text>
+  <text x="609" y="296" text-anchor="middle" font-size="11.3" fill="#475569">(si es impropia: separar cociente → +δ(t))</text>
+
+  <!-- Flecha 3 -> 4 (L^-1{}) -->
+  <line x1="464" y1="260" x2="318" y2="260" stroke="#059669" stroke-width="2.6" marker-end="url(#arrGreen)"/>
+  <rect x="330" y="222" width="120" height="32" rx="6" fill="#d1fae5" stroke="#059669" stroke-width="1"/>
+  <text x="390" y="237" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#065f46">ℒ⁻¹{ · } Inversa</text>
+  <text x="390" y="250" text-anchor="middle" font-size="10.5" fill="#047857">linealidad + teoremas</text>
+
+  <!-- Bloque 4: Inferior izquierdo (Solución y(t)) -->
+  <rect x="28" y="214" width="286" height="92" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.8"/>
+  <text x="171" y="239" text-anchor="middle" font-size="13.8" font-weight="bold" fill="#065f46">4. Solución particular y(t)</text>
+  <text x="171" y="262" text-anchor="middle" font-size="12.3" fill="#1e293b">Directamente sin constantes arbitrarias</text>
+  <text x="171" y="281" text-anchor="middle" font-size="11.9" fill="#047857">Verificación: y(0), y'(0) y EDO original</text>
+  <text x="171" y="297" text-anchor="middle" font-size="11.2" fill="#475569">Admite entradas discontinuas e impulsos</text>
+
+  <!-- Flecha vertical punteada alternativa directa (cálculo clásico) -->
+  <line x1="171" y1="152" x2="171" y2="210" stroke="#64748b" stroke-width="1.6" stroke-dasharray="5,4" marker-end="url(#arrSlate)"/>
+  <text x="180" y="185" text-anchor="start" font-size="11.0" fill="#475569">Cálculo clásico (U2):</text>
+  <text x="180" y="199" text-anchor="start" font-size="10.6" fill="#64748b">y = y_c + y_p y luego CI</text>
+
+  <!-- Pie -->
+  <text x="390" y="333" text-anchor="middle" font-size="11.6" fill="#475569">
+    Ventaja clave de Laplace en UCASAL: transforma un problema diferencial con CI en álgebra pura sobre la variable s.
+  </text>
+</svg>

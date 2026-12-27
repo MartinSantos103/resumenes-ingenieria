@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{ title }} — Resumen de Ingeniería</title>
+  <style>
+{{ styles_css }}
+{{ pygments_css }}
+{{ katex_css }}
+  </style>
+</head>
+<body>
+  <!-- Control CSS puro para drawer móvil (funciona incluso sin JavaScript) -->
+  <input type="checkbox" id="nav-toggle" class="nav-toggle-input" aria-hidden="true">
+
+  <header class="mobile-header no-print">
+    <label for="nav-toggle" class="mobile-menu-btn" aria-label="Abrir índice">☰ Índice</label>
+    <span class="mobile-title">{{ title }}</span>
+    <div class="mobile-quick-links">
+      {% if has_finals %}
+      <a href="#{{ finals_anchor }}" class="icon-btn" title="Ir a exámenes finales" aria-label="Exámenes finales">📝</a>
+      {% endif %}
+      {% if glossary_anchor %}
+      <a href="#{{ glossary_anchor }}" class="icon-btn" title="Ir al glosario" aria-label="Glosario">🔎</a>
+      {% endif %}
+      <button type="button" class="icon-btn" data-theme-toggle data-compact="true" aria-label="Cambiar tema">🌙</button>
+    </div>
+  </header>
+
+  <label for="nav-toggle" class="nav-backdrop no-print" aria-label="Cerrar índice"></label>
+
+  <aside class="sidebar no-print" aria-label="Índice del resumen">
+    <div class="sidebar-header">
+      <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:8px;">
+        <p class="sidebar-brand">{{ title }}</p>
+        <label for="nav-toggle" class="icon-btn toc-close-mobile" aria-label="Cerrar índice">✕</label>
+      </div>
+      <p class="sidebar-meta">Compilado: {{ built_at }} · 100% offline</p>
+      <div class="sidebar-toolbar">
+        <button type="button" class="icon-btn" data-theme-toggle>🌙 Oscuro</button>
+        <button type="button" class="icon-btn" id="toggle-solutions-btn">👁️ Abrir resoluciones</button>
+        {% if has_finals %}
+        <a href="#{{ finals_anchor }}" class="icon-btn">📝 Finales</a>
+        {% endif %}
+        {% if glossary_anchor %}
+        <a href="#{{ glossary_anchor }}" class="icon-btn">🔎 Glosario</a>
+        {% endif %}
+      </div>
+    </div>
+
+    <div class="search-box">
+      <input type="search" id="toc-search" class="search-input" placeholder="Buscar tema, fórmula o término..." autocomplete="off">
+      <div id="search-results" class="search-results" hidden></div>
+    </div>
+
+    <nav id="toc-nav" class="toc-scroll">
+      {% for unit in toc %}
+      <details class="toc-unit" open>
+        <summary><a href="#{{ unit.id }}">{{ unit.title }}</a></summary>
+        {% if unit.children %}
+        <ul class="toc-list">
+          {% for item in unit.children %}
+          <li class="toc-lvl-{{ item.level }}"><a href="#{{ item.id }}">{{ item.title }}</a></li>
+          {% endfor %}
+        </ul>
+        {% endif %}
+      </details>
+      {% endfor %}
+    </nav>
+  </aside>
+
+  <main class="main-shell">
+    <article class="content">
+      <div class="doc-hero">
+        <h1>{{ title }}</h1>
+        <p class="doc-hero-sub">
+          Compendio técnico autocontenido · {{ stats.units }} sección(es) · {{ stats.formulas }} fórmula(s) · {{ stats.figures }} figura(s) SVG · Generado {{ built_at }}
+        </p>
+        <p class="verified-stamp" title="Todos los resultados numéricos y simbólicos se validan en Python (SymPy/NumPy/SciPy) antes de su inclusión.">
+          ✓ Cálculos verificados computacionalmente (SymPy / NumPy)
+        </p>
+      </div>
+
+{{ body_html }}
+    </article>
+  </main>
+
+  <button type="button" id="jump-back-btn" class="no-print" hidden title="Volver al punto anterior">↩ Volver</button>
+
+  <script>
+{{ app_js }}
+  </script>
+</body>
+</html>

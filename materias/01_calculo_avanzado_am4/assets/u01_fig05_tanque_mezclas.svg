@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 390" font-family="Segoe UI, Arial, sans-serif">
+  <defs>
+    <linearGradient id="liqGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#bae6fd" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#7dd3fc" stop-opacity="0.92"/>
+    </linearGradient>
+    <marker id="arrBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1d4ed8"/>
+    </marker>
+    <marker id="arrRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+  </defs>
+
+  <!-- Fondo blanco suave -->
+  <rect x="0" y="0" width="760" height="390" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+
+  <!-- Título -->
+  <text x="380" y="29" text-anchor="middle" font-size="16" font-weight="bold" fill="#0f172a">
+    Balance de masa en un tanque de mezclas (volumen constante o variable)
+  </text>
+
+  <!-- Recuadro ENTRADA -->
+  <rect x="20" y="54" width="210" height="62" rx="8" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.4"/>
+  <text x="125" y="75" text-anchor="middle" font-size="13" font-weight="bold" fill="#1d4ed8">Entrada: caudal rₑ, conc. cₑ</text>
+  <text x="125" y="96" text-anchor="middle" font-size="13" fill="#1e293b">R_entrada = rₑ · cₑ</text>
+  <text x="125" y="111" text-anchor="middle" font-size="11.5" fill="#475569">[masa de sal / tiempo]</text>
+
+  <!-- Tubería de entrada -->
+  <path d="M 230 85 L 285 85 L 285 112" fill="none" stroke="#1d4ed8" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 230 85 L 285 85 L 285 112" fill="none" stroke="#bfdbfe" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Flecha chorro de entrada -->
+  <line x1="285" y1="114" x2="285" y2="152" stroke="#1d4ed8" stroke-width="2.6" stroke-dasharray="6,4" marker-end="url(#arrBlue)"/>
+
+  <!-- Tanque abierto (cuerpo) -->
+  <!-- Líquido -->
+  <rect x="242" y="156" width="276" height="148" rx="4" fill="url(#liqGrad)"/>
+  <!-- Superficie del líquido (ondulación suave) -->
+  <path d="M 242 156 Q 288 151 334 156 T 426 156 T 518 156" fill="none" stroke="#0284c7" stroke-width="2.2"/>
+
+  <!-- Línea de capacidad máxima V_máx -->
+  <line x1="234" y1="118" x2="526" y2="118" stroke="#d97706" stroke-width="2" stroke-dasharray="7,5"/>
+  <text x="380" y="108" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#b45309">
+    Capacidad máxima V_máx (desborde si rₑ &gt; rₛ)
+  </text>
+
+  <!-- Paredes del tanque -->
+  <path d="M 240 110 L 240 304 L 520 304 L 520 110" fill="none" stroke="#334155" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+
+  <!-- Agitador central -->
+  <line x1="380" y1="126" x2="380" y2="205" stroke="#334155" stroke-width="3.2"/>
+  <rect x="366" y="122" width="28" height="10" rx="3" fill="#475569"/>
+  <!-- Hélice -->
+  <ellipse cx="362" cy="205" rx="18" ry="5.5" fill="#475569"/>
+  <ellipse cx="398" cy="205" rx="18" ry="5.5" fill="#475569"/>
+  <circle cx="380" cy="205" r="4.5" fill="#0f172a"/>
+  <text x="380" y="146" text-anchor="middle" font-size="12.2" font-weight="bold" fill="#334155">
+    Mezcla homogénea instantánea
+  </text>
+
+  <!-- Recuadro de estado dentro del líquido -->
+  <rect x="262" y="220" width="236" height="72" rx="7" fill="#ffffff" fill-opacity="0.93" stroke="#0284c7" stroke-width="1.4"/>
+  <text x="380" y="242" text-anchor="middle" font-size="13.5" font-weight="bold" fill="#0f172a">V(t) = V₀ + (rₑ − rₛ) t</text>
+  <text x="380" y="262" text-anchor="middle" font-size="13" fill="#1e293b">A(t): masa de sal en el tanque</text>
+  <text x="380" y="281" text-anchor="middle" font-size="13" fill="#0369a1" font-weight="bold">cₛ(t) = A(t) / V(t)</text>
+
+  <!-- Tubería de salida inferior derecha -->
+  <line x1="520" y1="274" x2="554" y2="274" stroke="#dc2626" stroke-width="8" stroke-linecap="round"/>
+  <line x1="520" y1="274" x2="554" y2="274" stroke="#fecaca" stroke-width="4" stroke-linecap="round"/>
+  <line x1="556" y1="274" x2="594" y2="274" stroke="#dc2626" stroke-width="2.6" marker-end="url(#arrRed)"/>
+
+  <!-- Recuadro SALIDA -->
+  <rect x="598" y="236" width="144" height="74" rx="8" fill="#fef2f2" stroke="#dc2626" stroke-width="1.4"/>
+  <text x="670" y="256" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#dc2626">Salida: rₛ, cₛ(t)</text>
+  <text x="670" y="276" text-anchor="middle" font-size="12.5" fill="#1e293b">R_salida = rₛ · A(t)/V(t)</text>
+  <text x="670" y="294" text-anchor="middle" font-size="11.5" fill="#475569">[masa de sal / tiempo]</text>
+
+  <!-- Etiqueta de altura de líquido V(t) -->
+  <text x="230" y="230" text-anchor="end" font-size="12.5" font-weight="bold" fill="#0284c7">Nivel</text>
+  <text x="230" y="246" text-anchor="end" font-size="12.5" fill="#0284c7">V(t)</text>
+
+  <!-- Pie con ecuación de balance -->
+  <rect x="60" y="328" width="640" height="44" rx="8" fill="#f8fafc" stroke="#334155" stroke-width="1.4"/>
+  <text x="380" y="355" text-anchor="middle" font-size="14.5" font-weight="bold" fill="#0f172a">
+    dA/dt = R_entrada − R_salida = rₑ · cₑ − (rₛ / V(t)) · A(t)    ⇒    A'(t) + [rₛ / V(t)] A(t) = rₑ cₑ
+  </text>
+</svg>

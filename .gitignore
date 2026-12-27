@@ -1,0 +1,42 @@
+# =============================================================================
+# Monorepo de Resúmenes de Ingeniería — .gitignore
+# =============================================================================
+
+# Entornos y dependencias locales del motor (_core)
+_core/.venv/
+_core/node/node_modules/
+_core/node/package-lock.json
+**/__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.ruff_cache/
+
+# Fuentes crudas por materia (libros pesados, PDFs/slides con copyright)
+# Se preserva la estructura de carpetas y los archivos .gitkeep
+materias/*/00_fuentes/**
+!materias/*/00_fuentes/**/
+!materias/*/00_fuentes/**/.gitkeep
+
+# Artefactos intermedios regenerables localmente desde 00_fuentes/
+materias/*/00_fuentes_txt/**
+!materias/*/00_fuentes_txt/**/
+!materias/*/00_fuentes_txt/**/.gitkeep
+
+materias/*/00_fuentes_img/**
+!materias/*/00_fuentes_img/**/
+!materias/*/00_fuentes_img/**/.gitkeep
+
+# Entregables finales compilados: SIEMPRE versionables para descarga directa en GitHub
+!materias/*/dist/
+!materias/*/dist/*.pdf
+!materias/*/dist/*.html
+
+# Temporales, capturas de auditoría local y basura del SO
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini
+materias/*/dist/_audit_screenshots/
+materias/*/dist/_tmp_*/

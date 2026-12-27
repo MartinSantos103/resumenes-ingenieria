@@ -1,0 +1,3333 @@
+{
+  "updated_at": "2026-12-26T13:37:54",
+  "subject_dir": "01_calculo_avanzado_am4",
+  "has_exams": true,
+  "delta": {
+    "added": [
+      "bibliografia/1 Ec.difsuperior (2).pdf",
+      "bibliografia/2 Ecuacdifsup1 (1).pdf",
+      "bibliografia/3 Ecuacdifsup2 (3).pdf",
+      "bibliografia/A Transformada de Laplace-1.pdf",
+      "bibliografia/Aplicaciones 1 (3).pdf",
+      "bibliografia/Aplicaciones 2.pdf",
+      "bibliografia/B Transformada de Laplace-2 (2) (1).pdf",
+      "bibliografia/Cronograma Calculo.pdf",
+      "bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen.pdf",
+      "bibliografia/Ecuaciones diferenciales1 .pdf",
+      "bibliografia/Ecuaciones diferenciales2 .pdf",
+      "bibliografia/Ecuaciones diferenciales3 .pdf",
+      "bibliografia/FourierSeries - 1.pdf",
+      "bibliografia/FourierSeries-2.pdf",
+      "bibliografia/TP1-CA.pdf",
+      "bibliografia/TP2-CA-22.pdf",
+      "bibliografia/TP3-CA-22.pdf",
+      "bibliografia/TP4-AM4-22.pdf",
+      "bibliografia/TP4-CA-22.pdf",
+      "bibliografia/TP5 AM IV 2022.pdf",
+      "bibliografia/Transformada Z-1.pdf",
+      "bibliografia/cap05.pdf",
+      "examenes/banco_de_ex_menes_finales_an_lisis_matem_tico_iv.md"
+    ],
+    "modified": [],
+    "removed": [],
+    "unchanged": []
+  },
+  "bibliografia": [
+    {
+      "source": "bibliografia/1 Ec.difsuperior (2).pdf",
+      "txt": "00_fuentes_txt/bibliografia/1 Ec.difsuperior (2).txt",
+      "pages": 21,
+      "visual_pages_count": 3,
+      "notes": []
+    },
+    {
+      "source": "bibliografia/2 Ecuacdifsup1 (1).pdf",
+      "txt": "00_fuentes_txt/bibliografia/2 Ecuacdifsup1 (1).txt",
+      "pages": 23,
+      "visual_pages_count": 15,
+      "notes": []
+    },
+    {
+      "source": "bibliografia/3 Ecuacdifsup2 (3).pdf",
+      "txt": "00_fuentes_txt/bibliografia/3 Ecuacdifsup2 (3).txt",
+      "pages": 30,
+      "visual_pages_count": 25,
+      "notes": []
+    },
+    {
+      "source": "bibliografia/A Transformada de Laplace-1.pdf",
+      "txt": "00_fuentes_txt/bibliografia/A Transformada de Laplace-1.txt",
+      "pages": 36,
+      "visual_pages_count": 32,
+      "notes": []
+    },
+    {
+      "source": "bibliografia/Aplicaciones 1 (3).pdf",
+      "txt": "00_fuentes_txt/bibliografia/Aplicaciones 1 (3).txt",
+      "pages": 9,
+      "visual_pages_count": 1,
+      "notes": []
+    },
+    {
+      "source": "bibliografia/Aplicaciones 2.pdf",
+      "txt": "00_fuentes_txt/bibliografia/Aplicaciones 2.txt",
+      "pages": 12,
+      "visual_pages_count": 6,
+      "notes": []
+    },
+    {
+      "source": "bibliografia/B Transformada de Laplace-2 (2) (1).pdf",
+      "txt": "00_fuentes_txt/bibliografia/B Transformada de Laplace-2 (2) (1).txt",
+      "pages": 80,
+      "visual_pages_count": 28,
+      "notes": []
+    },
+    {
+      "source": "bibliografia/Cronograma Calculo.pdf",
+      "txt": "00_fuentes_txt/bibliografia/Cronograma Calculo.txt",
+      "pages": 2,
+      "visual_pages_count": 0,
+      "notes": []
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen.pdf",
+      "txt": "00_fuentes_txt/bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen.txt",
+      "pages": 724,
+      "visual_pages_count": 104,
+      "notes": []
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales1 .pdf",
+      "txt": "00_fuentes_txt/bibliografia/Ecuaciones diferenciales1 .txt",
+      "pages": 20,
+      "visual_pages_count": 9,
+      "notes": []
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales2 .pdf",
+      "txt": "00_fuentes_txt/bibliografia/Ecuaciones diferenciales2 .txt",
+      "pages": 17,
+      "visual_pages_count": 13,
+      "notes": []
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales3 .pdf",
+      "txt": "00_fuentes_txt/bibliografia/Ecuaciones diferenciales3 .txt",
+      "pages": 17,
+      "visual_pages_count": 5,
+      "notes": []
+    },
+    {
+      "source": "bibliografia/FourierSeries - 1.pdf",
+      "txt": "00_fuentes_txt/bibliografia/FourierSeries - 1.txt",
+      "pages": 39,
+      "visual_pages_count": 33,
+      "notes": []
+    },
+    {
+      "source": "bibliografia/FourierSeries-2.pdf",
+      "txt": "00_fuentes_txt/bibliografia/FourierSeries-2.txt",
+      "pages": 43,
+      "visual_pages_count": 36,
+      "notes": []
+    },
+    {
+      "source": "bibliografia/TP1-CA.pdf",
+      "txt": "00_fuentes_txt/bibliografia/TP1-CA.txt",
+      "pages": 5,
+      "visual_pages_count": 3,
+      "notes": []
+    },
+    {
+      "source": "bibliografia/TP2-CA-22.pdf",
+      "txt": "00_fuentes_txt/bibliografia/TP2-CA-22.txt",
+      "pages": 4,
+      "visual_pages_count": 0,
+      "notes": []
+    },
+    {
+      "source": "bibliografia/TP3-CA-22.pdf",
+      "txt": "00_fuentes_txt/bibliografia/TP3-CA-22.txt",
+      "pages": 6,
+      "visual_pages_count": 4,
+      "notes": []
+    },
+    {
+      "source": "bibliografia/TP4-AM4-22.pdf",
+      "txt": "00_fuentes_txt/bibliografia/TP4-AM4-22.txt",
+      "pages": 4,
+      "visual_pages_count": 1,
+      "notes": []
+    },
+    {
+      "source": "bibliografia/TP4-CA-22.pdf",
+      "txt": "00_fuentes_txt/bibliografia/TP4-CA-22.txt",
+      "pages": 4,
+      "visual_pages_count": 1,
+      "notes": []
+    },
+    {
+      "source": "bibliografia/TP5 AM IV 2022.pdf",
+      "txt": "00_fuentes_txt/bibliografia/TP5 AM IV 2022.txt",
+      "pages": 2,
+      "visual_pages_count": 2,
+      "notes": []
+    },
+    {
+      "source": "bibliografia/Transformada Z-1.pdf",
+      "txt": "00_fuentes_txt/bibliografia/Transformada Z-1.txt",
+      "pages": 6,
+      "visual_pages_count": 4,
+      "notes": []
+    },
+    {
+      "source": "bibliografia/cap05.pdf",
+      "txt": "00_fuentes_txt/bibliografia/cap05.txt",
+      "pages": 58,
+      "visual_pages_count": 6,
+      "notes": []
+    }
+  ],
+  "examenes": [
+    {
+      "source": "examenes/banco_de_ex_menes_finales_an_lisis_matem_tico_iv.md",
+      "txt": "00_fuentes_txt/examenes/banco_de_ex_menes_finales_an_lisis_matem_tico_iv.txt",
+      "pages": null,
+      "visual_pages_count": 0,
+      "notes": []
+    }
+  ],
+  "visual_inspection_queue": [
+    {
+      "source": "bibliografia/1 Ec.difsuperior (2).pdf",
+      "branch": "bibliografia",
+      "page": 13,
+      "image": "00_fuentes_img/bibliografia/1 Ec.difsuperior (2)_p013.png",
+      "reasons": [
+        "texto escaso (37 chars)"
+      ]
+    },
+    {
+      "source": "bibliografia/1 Ec.difsuperior (2).pdf",
+      "branch": "bibliografia",
+      "page": 15,
+      "image": "00_fuentes_img/bibliografia/1 Ec.difsuperior (2)_p015.png",
+      "reasons": [
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/1 Ec.difsuperior (2).pdf",
+      "branch": "bibliografia",
+      "page": 21,
+      "image": "00_fuentes_img/bibliografia/1 Ec.difsuperior (2)_p021.png",
+      "reasons": [
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/2 Ecuacdifsup1 (1).pdf",
+      "branch": "bibliografia",
+      "page": 1,
+      "image": "00_fuentes_img/bibliografia/2 Ecuacdifsup1 (1)_p001.png",
+      "reasons": [
+        "texto escaso (68 chars)"
+      ]
+    },
+    {
+      "source": "bibliografia/2 Ecuacdifsup1 (1).pdf",
+      "branch": "bibliografia",
+      "page": 2,
+      "image": "00_fuentes_img/bibliografia/2 Ecuacdifsup1 (1)_p002.png",
+      "reasons": [
+        "caracteres corruptos/PUA (23)",
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/2 Ecuacdifsup1 (1).pdf",
+      "branch": "bibliografia",
+      "page": 3,
+      "image": "00_fuentes_img/bibliografia/2 Ecuacdifsup1 (1)_p003.png",
+      "reasons": [
+        "caracteres corruptos/PUA (17)",
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/2 Ecuacdifsup1 (1).pdf",
+      "branch": "bibliografia",
+      "page": 4,
+      "image": "00_fuentes_img/bibliografia/2 Ecuacdifsup1 (1)_p004.png",
+      "reasons": [
+        "caracteres corruptos/PUA (14)",
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/2 Ecuacdifsup1 (1).pdf",
+      "branch": "bibliografia",
+      "page": 5,
+      "image": "00_fuentes_img/bibliografia/2 Ecuacdifsup1 (1)_p005.png",
+      "reasons": [
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/2 Ecuacdifsup1 (1).pdf",
+      "branch": "bibliografia",
+      "page": 6,
+      "image": "00_fuentes_img/bibliografia/2 Ecuacdifsup1 (1)_p006.png",
+      "reasons": [
+        "caracteres corruptos/PUA (2)",
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/2 Ecuacdifsup1 (1).pdf",
+      "branch": "bibliografia",
+      "page": 8,
+      "image": "00_fuentes_img/bibliografia/2 Ecuacdifsup1 (1)_p008.png",
+      "reasons": [
+        "caracteres corruptos/PUA (4)",
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/2 Ecuacdifsup1 (1).pdf",
+      "branch": "bibliografia",
+      "page": 12,
+      "image": "00_fuentes_img/bibliografia/2 Ecuacdifsup1 (1)_p012.png",
+      "reasons": [
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/2 Ecuacdifsup1 (1).pdf",
+      "branch": "bibliografia",
+      "page": 14,
+      "image": "00_fuentes_img/bibliografia/2 Ecuacdifsup1 (1)_p014.png",
+      "reasons": [
+        "caracteres corruptos/PUA (35)",
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/2 Ecuacdifsup1 (1).pdf",
+      "branch": "bibliografia",
+      "page": 15,
+      "image": "00_fuentes_img/bibliografia/2 Ecuacdifsup1 (1)_p015.png",
+      "reasons": [
+        "caracteres corruptos/PUA (51)",
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/2 Ecuacdifsup1 (1).pdf",
+      "branch": "bibliografia",
+      "page": 16,
+      "image": "00_fuentes_img/bibliografia/2 Ecuacdifsup1 (1)_p016.png",
+      "reasons": [
+        "caracteres corruptos/PUA (48)",
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/2 Ecuacdifsup1 (1).pdf",
+      "branch": "bibliografia",
+      "page": 18,
+      "image": "00_fuentes_img/bibliografia/2 Ecuacdifsup1 (1)_p018.png",
+      "reasons": [
+        "caracteres corruptos/PUA (22)",
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/2 Ecuacdifsup1 (1).pdf",
+      "branch": "bibliografia",
+      "page": 19,
+      "image": "00_fuentes_img/bibliografia/2 Ecuacdifsup1 (1)_p019.png",
+      "reasons": [
+        "caracteres corruptos/PUA (14)",
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/2 Ecuacdifsup1 (1).pdf",
+      "branch": "bibliografia",
+      "page": 20,
+      "image": "00_fuentes_img/bibliografia/2 Ecuacdifsup1 (1)_p020.png",
+      "reasons": [
+        "caracteres corruptos/PUA (8)",
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/2 Ecuacdifsup1 (1).pdf",
+      "branch": "bibliografia",
+      "page": 21,
+      "image": "00_fuentes_img/bibliografia/2 Ecuacdifsup1 (1)_p021.png",
+      "reasons": [
+        "caracteres corruptos/PUA (72)",
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/3 Ecuacdifsup2 (3).pdf",
+      "branch": "bibliografia",
+      "page": 2,
+      "image": "00_fuentes_img/bibliografia/3 Ecuacdifsup2 (3)_p002.png",
+      "reasons": [
+        "texto escaso (39 chars)",
+        "caracteres corruptos/PUA (12)",
+        "imagen dominante (46%)",
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/3 Ecuacdifsup2 (3).pdf",
+      "branch": "bibliografia",
+      "page": 3,
+      "image": "00_fuentes_img/bibliografia/3 Ecuacdifsup2 (3)_p003.png",
+      "reasons": [
+        "texto escaso (0 chars)"
+      ]
+    },
+    {
+      "source": "bibliografia/3 Ecuacdifsup2 (3).pdf",
+      "branch": "bibliografia",
+      "page": 4,
+      "image": "00_fuentes_img/bibliografia/3 Ecuacdifsup2 (3)_p004.png",
+      "reasons": [
+        "caracteres corruptos/PUA (14)",
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/3 Ecuacdifsup2 (3).pdf",
+      "branch": "bibliografia",
+      "page": 7,
+      "image": "00_fuentes_img/bibliografia/3 Ecuacdifsup2 (3)_p007.png",
+      "reasons": [
+        "texto escaso (32 chars)",
+        "imagen dominante (45%)"
+      ]
+    },
+    {
+      "source": "bibliografia/3 Ecuacdifsup2 (3).pdf",
+      "branch": "bibliografia",
+      "page": 8,
+      "image": "00_fuentes_img/bibliografia/3 Ecuacdifsup2 (3)_p008.png",
+      "reasons": [
+        "texto escaso (28 chars)",
+        "imagen dominante (68%)"
+      ]
+    },
+    {
+      "source": "bibliografia/3 Ecuacdifsup2 (3).pdf",
+      "branch": "bibliografia",
+      "page": 11,
+      "image": "00_fuentes_img/bibliografia/3 Ecuacdifsup2 (3)_p011.png",
+      "reasons": [
+        "caracteres corruptos/PUA (18)",
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/3 Ecuacdifsup2 (3).pdf",
+      "branch": "bibliografia",
+      "page": 12,
+      "image": "00_fuentes_img/bibliografia/3 Ecuacdifsup2 (3)_p012.png",
+      "reasons": [
+        "caracteres corruptos/PUA (37)",
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/3 Ecuacdifsup2 (3).pdf",
+      "branch": "bibliografia",
+      "page": 13,
+      "image": "00_fuentes_img/bibliografia/3 Ecuacdifsup2 (3)_p013.png",
+      "reasons": [
+        "caracteres corruptos/PUA (72)",
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/3 Ecuacdifsup2 (3).pdf",
+      "branch": "bibliografia",
+      "page": 14,
+      "image": "00_fuentes_img/bibliografia/3 Ecuacdifsup2 (3)_p014.png",
+      "reasons": [
+        "caracteres corruptos/PUA (36)",
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/3 Ecuacdifsup2 (3).pdf",
+      "branch": "bibliografia",
+      "page": 15,
+      "image": "00_fuentes_img/bibliografia/3 Ecuacdifsup2 (3)_p015.png",
+      "reasons": [
+        "caracteres corruptos/PUA (14)",
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/3 Ecuacdifsup2 (3).pdf",
+      "branch": "bibliografia",
+      "page": 16,
+      "image": "00_fuentes_img/bibliografia/3 Ecuacdifsup2 (3)_p016.png",
+      "reasons": [
+        "caracteres corruptos/PUA (24)",
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/3 Ecuacdifsup2 (3).pdf",
+      "branch": "bibliografia",
+      "page": 17,
+      "image": "00_fuentes_img/bibliografia/3 Ecuacdifsup2 (3)_p017.png",
+      "reasons": [
+        "caracteres corruptos/PUA (38)",
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/3 Ecuacdifsup2 (3).pdf",
+      "branch": "bibliografia",
+      "page": 18,
+      "image": "00_fuentes_img/bibliografia/3 Ecuacdifsup2 (3)_p018.png",
+      "reasons": [
+        "texto escaso (49 chars)"
+      ]
+    },
+    {
+      "source": "bibliografia/3 Ecuacdifsup2 (3).pdf",
+      "branch": "bibliografia",
+      "page": 19,
+      "image": "00_fuentes_img/bibliografia/3 Ecuacdifsup2 (3)_p019.png",
+      "reasons": [
+        "caracteres corruptos/PUA (17)",
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/3 Ecuacdifsup2 (3).pdf",
+      "branch": "bibliografia",
+      "page": 20,
+      "image": "00_fuentes_img/bibliografia/3 Ecuacdifsup2 (3)_p020.png",
+      "reasons": [
+        "caracteres corruptos/PUA (23)",
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/3 Ecuacdifsup2 (3).pdf",
+      "branch": "bibliografia",
+      "page": 21,
+      "image": "00_fuentes_img/bibliografia/3 Ecuacdifsup2 (3)_p021.png",
+      "reasons": [
+        "caracteres corruptos/PUA (26)",
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/3 Ecuacdifsup2 (3).pdf",
+      "branch": "bibliografia",
+      "page": 22,
+      "image": "00_fuentes_img/bibliografia/3 Ecuacdifsup2 (3)_p022.png",
+      "reasons": [
+        "caracteres corruptos/PUA (57)",
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/3 Ecuacdifsup2 (3).pdf",
+      "branch": "bibliografia",
+      "page": 23,
+      "image": "00_fuentes_img/bibliografia/3 Ecuacdifsup2 (3)_p023.png",
+      "reasons": [
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/3 Ecuacdifsup2 (3).pdf",
+      "branch": "bibliografia",
+      "page": 24,
+      "image": "00_fuentes_img/bibliografia/3 Ecuacdifsup2 (3)_p024.png",
+      "reasons": [
+        "caracteres corruptos/PUA (37)",
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/3 Ecuacdifsup2 (3).pdf",
+      "branch": "bibliografia",
+      "page": 25,
+      "image": "00_fuentes_img/bibliografia/3 Ecuacdifsup2 (3)_p025.png",
+      "reasons": [
+        "caracteres corruptos/PUA (23)",
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/3 Ecuacdifsup2 (3).pdf",
+      "branch": "bibliografia",
+      "page": 26,
+      "image": "00_fuentes_img/bibliografia/3 Ecuacdifsup2 (3)_p026.png",
+      "reasons": [
+        "caracteres corruptos/PUA (12)",
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/3 Ecuacdifsup2 (3).pdf",
+      "branch": "bibliografia",
+      "page": 27,
+      "image": "00_fuentes_img/bibliografia/3 Ecuacdifsup2 (3)_p027.png",
+      "reasons": [
+        "caracteres corruptos/PUA (32)",
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/3 Ecuacdifsup2 (3).pdf",
+      "branch": "bibliografia",
+      "page": 28,
+      "image": "00_fuentes_img/bibliografia/3 Ecuacdifsup2 (3)_p028.png",
+      "reasons": [
+        "caracteres corruptos/PUA (15)",
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/3 Ecuacdifsup2 (3).pdf",
+      "branch": "bibliografia",
+      "page": 29,
+      "image": "00_fuentes_img/bibliografia/3 Ecuacdifsup2 (3)_p029.png",
+      "reasons": [
+        "texto escaso (16 chars)"
+      ]
+    },
+    {
+      "source": "bibliografia/3 Ecuacdifsup2 (3).pdf",
+      "branch": "bibliografia",
+      "page": 30,
+      "image": "00_fuentes_img/bibliografia/3 Ecuacdifsup2 (3)_p030.png",
+      "reasons": [
+        "texto escaso (32 chars)"
+      ]
+    },
+    {
+      "source": "bibliografia/A Transformada de Laplace-1.pdf",
+      "branch": "bibliografia",
+      "page": 1,
+      "image": "00_fuentes_img/bibliografia/A Transformada de Laplace-1_p001.png",
+      "reasons": [
+        "texto escaso (21 chars)"
+      ]
+    },
+    {
+      "source": "bibliografia/A Transformada de Laplace-1.pdf",
+      "branch": "bibliografia",
+      "page": 2,
+      "image": "00_fuentes_img/bibliografia/A Transformada de Laplace-1_p002.png",
+      "reasons": [
+        "caracteres corruptos/PUA (12)",
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/A Transformada de Laplace-1.pdf",
+      "branch": "bibliografia",
+      "page": 3,
+      "image": "00_fuentes_img/bibliografia/A Transformada de Laplace-1_p003.png",
+      "reasons": [
+        "caracteres corruptos/PUA (19)",
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/A Transformada de Laplace-1.pdf",
+      "branch": "bibliografia",
+      "page": 4,
+      "image": "00_fuentes_img/bibliografia/A Transformada de Laplace-1_p004.png",
+      "reasons": [
+        "caracteres corruptos/PUA (28)",
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/A Transformada de Laplace-1.pdf",
+      "branch": "bibliografia",
+      "page": 5,
+      "image": "00_fuentes_img/bibliografia/A Transformada de Laplace-1_p005.png",
+      "reasons": [
+        "texto escaso (75 chars)",
+        "caracteres corruptos/PUA (17)",
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/A Transformada de Laplace-1.pdf",
+      "branch": "bibliografia",
+      "page": 6,
+      "image": "00_fuentes_img/bibliografia/A Transformada de Laplace-1_p006.png",
+      "reasons": [
+        "caracteres corruptos/PUA (20)",
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/A Transformada de Laplace-1.pdf",
+      "branch": "bibliografia",
+      "page": 7,
+      "image": "00_fuentes_img/bibliografia/A Transformada de Laplace-1_p007.png",
+      "reasons": [
+        "caracteres corruptos/PUA (17)",
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/A Transformada de Laplace-1.pdf",
+      "branch": "bibliografia",
+      "page": 8,
+      "image": "00_fuentes_img/bibliografia/A Transformada de Laplace-1_p008.png",
+      "reasons": [
+        "caracteres corruptos/PUA (27)",
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/A Transformada de Laplace-1.pdf",
+      "branch": "bibliografia",
+      "page": 9,
+      "image": "00_fuentes_img/bibliografia/A Transformada de Laplace-1_p009.png",
+      "reasons": [
+        "caracteres corruptos/PUA (11)",
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/A Transformada de Laplace-1.pdf",
+      "branch": "bibliografia",
+      "page": 10,
+      "image": "00_fuentes_img/bibliografia/A Transformada de Laplace-1_p010.png",
+      "reasons": [
+        "caracteres corruptos/PUA (15)",
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/A Transformada de Laplace-1.pdf",
+      "branch": "bibliografia",
+      "page": 11,
+      "image": "00_fuentes_img/bibliografia/A Transformada de Laplace-1_p011.png",
+      "reasons": [
+        "caracteres corruptos/PUA (54)",
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/A Transformada de Laplace-1.pdf",
+      "branch": "bibliografia",
+      "page": 12,
+      "image": "00_fuentes_img/bibliografia/A Transformada de Laplace-1_p012.png",
+      "reasons": [
+        "caracteres corruptos/PUA (35)",
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/A Transformada de Laplace-1.pdf",
+      "branch": "bibliografia",
+      "page": 13,
+      "image": "00_fuentes_img/bibliografia/A Transformada de Laplace-1_p013.png",
+      "reasons": [
+        "caracteres corruptos/PUA (30)",
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/A Transformada de Laplace-1.pdf",
+      "branch": "bibliografia",
+      "page": 15,
+      "image": "00_fuentes_img/bibliografia/A Transformada de Laplace-1_p015.png",
+      "reasons": [
+        "texto escaso (4 chars)"
+      ]
+    },
+    {
+      "source": "bibliografia/A Transformada de Laplace-1.pdf",
+      "branch": "bibliografia",
+      "page": 16,
+      "image": "00_fuentes_img/bibliografia/A Transformada de Laplace-1_p016.png",
+      "reasons": [
+        "texto escaso (48 chars)",
+        "caracteres corruptos/PUA (6)",
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/A Transformada de Laplace-1.pdf",
+      "branch": "bibliografia",
+      "page": 17,
+      "image": "00_fuentes_img/bibliografia/A Transformada de Laplace-1_p017.png",
+      "reasons": [
+        "texto escaso (44 chars)"
+      ]
+    },
+    {
+      "source": "bibliografia/A Transformada de Laplace-1.pdf",
+      "branch": "bibliografia",
+      "page": 19,
+      "image": "00_fuentes_img/bibliografia/A Transformada de Laplace-1_p019.png",
+      "reasons": [
+        "texto escaso (4 chars)"
+      ]
+    },
+    {
+      "source": "bibliografia/A Transformada de Laplace-1.pdf",
+      "branch": "bibliografia",
+      "page": 21,
+      "image": "00_fuentes_img/bibliografia/A Transformada de Laplace-1_p021.png",
+      "reasons": [
+        "caracteres corruptos/PUA (20)",
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/A Transformada de Laplace-1.pdf",
+      "branch": "bibliografia",
+      "page": 22,
+      "image": "00_fuentes_img/bibliografia/A Transformada de Laplace-1_p022.png",
+      "reasons": [
+        "caracteres corruptos/PUA (64)",
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/A Transformada de Laplace-1.pdf",
+      "branch": "bibliografia",
+      "page": 23,
+      "image": "00_fuentes_img/bibliografia/A Transformada de Laplace-1_p023.png",
+      "reasons": [
+        "caracteres corruptos/PUA (49)",
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/A Transformada de Laplace-1.pdf",
+      "branch": "bibliografia",
+      "page": 24,
+      "image": "00_fuentes_img/bibliografia/A Transformada de Laplace-1_p024.png",
+      "reasons": [
+        "caracteres corruptos/PUA (10)",
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/A Transformada de Laplace-1.pdf",
+      "branch": "bibliografia",
+      "page": 25,
+      "image": "00_fuentes_img/bibliografia/A Transformada de Laplace-1_p025.png",
+      "reasons": [
+        "caracteres corruptos/PUA (54)",
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/A Transformada de Laplace-1.pdf",
+      "branch": "bibliografia",
+      "page": 26,
+      "image": "00_fuentes_img/bibliografia/A Transformada de Laplace-1_p026.png",
+      "reasons": [
+        "caracteres corruptos/PUA (34)",
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/A Transformada de Laplace-1.pdf",
+      "branch": "bibliografia",
+      "page": 27,
+      "image": "00_fuentes_img/bibliografia/A Transformada de Laplace-1_p027.png",
+      "reasons": [
+        "caracteres corruptos/PUA (49)",
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/A Transformada de Laplace-1.pdf",
+      "branch": "bibliografia",
+      "page": 28,
+      "image": "00_fuentes_img/bibliografia/A Transformada de Laplace-1_p028.png",
+      "reasons": [
+        "caracteres corruptos/PUA (59)",
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/A Transformada de Laplace-1.pdf",
+      "branch": "bibliografia",
+      "page": 29,
+      "image": "00_fuentes_img/bibliografia/A Transformada de Laplace-1_p029.png",
+      "reasons": [
+        "caracteres corruptos/PUA (15)",
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/A Transformada de Laplace-1.pdf",
+      "branch": "bibliografia",
+      "page": 30,
+      "image": "00_fuentes_img/bibliografia/A Transformada de Laplace-1_p030.png",
+      "reasons": [
+        "caracteres corruptos/PUA (53)",
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/A Transformada de Laplace-1.pdf",
+      "branch": "bibliografia",
+      "page": 31,
+      "image": "00_fuentes_img/bibliografia/A Transformada de Laplace-1_p031.png",
+      "reasons": [
+        "texto escaso (79 chars)",
+        "caracteres corruptos/PUA (11)",
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/A Transformada de Laplace-1.pdf",
+      "branch": "bibliografia",
+      "page": 32,
+      "image": "00_fuentes_img/bibliografia/A Transformada de Laplace-1_p032.png",
+      "reasons": [
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/A Transformada de Laplace-1.pdf",
+      "branch": "bibliografia",
+      "page": 34,
+      "image": "00_fuentes_img/bibliografia/A Transformada de Laplace-1_p034.png",
+      "reasons": [
+        "caracteres corruptos/PUA (28)",
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/A Transformada de Laplace-1.pdf",
+      "branch": "bibliografia",
+      "page": 35,
+      "image": "00_fuentes_img/bibliografia/A Transformada de Laplace-1_p035.png",
+      "reasons": [
+        "caracteres corruptos/PUA (55)",
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/A Transformada de Laplace-1.pdf",
+      "branch": "bibliografia",
+      "page": 36,
+      "image": "00_fuentes_img/bibliografia/A Transformada de Laplace-1_p036.png",
+      "reasons": [
+        "caracteres corruptos/PUA (57)",
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/Aplicaciones 1 (3).pdf",
+      "branch": "bibliografia",
+      "page": 9,
+      "image": "00_fuentes_img/bibliografia/Aplicaciones 1 (3)_p009.png",
+      "reasons": [
+        "texto escaso (44 chars)"
+      ]
+    },
+    {
+      "source": "bibliografia/Aplicaciones 2.pdf",
+      "branch": "bibliografia",
+      "page": 5,
+      "image": "00_fuentes_img/bibliografia/Aplicaciones 2_p005.png",
+      "reasons": [
+        "caracteres corruptos/PUA (6)"
+      ]
+    },
+    {
+      "source": "bibliografia/Aplicaciones 2.pdf",
+      "branch": "bibliografia",
+      "page": 7,
+      "image": "00_fuentes_img/bibliografia/Aplicaciones 2_p007.png",
+      "reasons": [
+        "caracteres corruptos/PUA (2)"
+      ]
+    },
+    {
+      "source": "bibliografia/Aplicaciones 2.pdf",
+      "branch": "bibliografia",
+      "page": 8,
+      "image": "00_fuentes_img/bibliografia/Aplicaciones 2_p008.png",
+      "reasons": [
+        "texto escaso (61 chars)",
+        "caracteres corruptos/PUA (6)",
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/Aplicaciones 2.pdf",
+      "branch": "bibliografia",
+      "page": 9,
+      "image": "00_fuentes_img/bibliografia/Aplicaciones 2_p009.png",
+      "reasons": [
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/Aplicaciones 2.pdf",
+      "branch": "bibliografia",
+      "page": 10,
+      "image": "00_fuentes_img/bibliografia/Aplicaciones 2_p010.png",
+      "reasons": [
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/Aplicaciones 2.pdf",
+      "branch": "bibliografia",
+      "page": 11,
+      "image": "00_fuentes_img/bibliografia/Aplicaciones 2_p011.png",
+      "reasons": [
+        "texto escaso (56 chars)"
+      ]
+    },
+    {
+      "source": "bibliografia/B Transformada de Laplace-2 (2) (1).pdf",
+      "branch": "bibliografia",
+      "page": 3,
+      "image": "00_fuentes_img/bibliografia/B Transformada de Laplace-2 (2) (1)_p003.png",
+      "reasons": [
+        "texto escaso (5 chars)"
+      ]
+    },
+    {
+      "source": "bibliografia/B Transformada de Laplace-2 (2) (1).pdf",
+      "branch": "bibliografia",
+      "page": 14,
+      "image": "00_fuentes_img/bibliografia/B Transformada de Laplace-2 (2) (1)_p014.png",
+      "reasons": [
+        "texto escaso (5 chars)"
+      ]
+    },
+    {
+      "source": "bibliografia/B Transformada de Laplace-2 (2) (1).pdf",
+      "branch": "bibliografia",
+      "page": 15,
+      "image": "00_fuentes_img/bibliografia/B Transformada de Laplace-2 (2) (1)_p015.png",
+      "reasons": [
+        "texto escaso (46 chars)"
+      ]
+    },
+    {
+      "source": "bibliografia/B Transformada de Laplace-2 (2) (1).pdf",
+      "branch": "bibliografia",
+      "page": 20,
+      "image": "00_fuentes_img/bibliografia/B Transformada de Laplace-2 (2) (1)_p020.png",
+      "reasons": [
+        "texto escaso (5 chars)"
+      ]
+    },
+    {
+      "source": "bibliografia/B Transformada de Laplace-2 (2) (1).pdf",
+      "branch": "bibliografia",
+      "page": 21,
+      "image": "00_fuentes_img/bibliografia/B Transformada de Laplace-2 (2) (1)_p021.png",
+      "reasons": [
+        "texto escaso (60 chars)"
+      ]
+    },
+    {
+      "source": "bibliografia/B Transformada de Laplace-2 (2) (1).pdf",
+      "branch": "bibliografia",
+      "page": 22,
+      "image": "00_fuentes_img/bibliografia/B Transformada de Laplace-2 (2) (1)_p022.png",
+      "reasons": [
+        "texto escaso (11 chars)"
+      ]
+    },
+    {
+      "source": "bibliografia/B Transformada de Laplace-2 (2) (1).pdf",
+      "branch": "bibliografia",
+      "page": 26,
+      "image": "00_fuentes_img/bibliografia/B Transformada de Laplace-2 (2) (1)_p026.png",
+      "reasons": [
+        "texto escaso (53 chars)"
+      ]
+    },
+    {
+      "source": "bibliografia/B Transformada de Laplace-2 (2) (1).pdf",
+      "branch": "bibliografia",
+      "page": 28,
+      "image": "00_fuentes_img/bibliografia/B Transformada de Laplace-2 (2) (1)_p028.png",
+      "reasons": [
+        "caracteres corruptos/PUA (6)",
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/B Transformada de Laplace-2 (2) (1).pdf",
+      "branch": "bibliografia",
+      "page": 32,
+      "image": "00_fuentes_img/bibliografia/B Transformada de Laplace-2 (2) (1)_p032.png",
+      "reasons": [
+        "caracteres corruptos/PUA (3)"
+      ]
+    },
+    {
+      "source": "bibliografia/B Transformada de Laplace-2 (2) (1).pdf",
+      "branch": "bibliografia",
+      "page": 35,
+      "image": "00_fuentes_img/bibliografia/B Transformada de Laplace-2 (2) (1)_p035.png",
+      "reasons": [
+        "texto escaso (58 chars)"
+      ]
+    },
+    {
+      "source": "bibliografia/B Transformada de Laplace-2 (2) (1).pdf",
+      "branch": "bibliografia",
+      "page": 36,
+      "image": "00_fuentes_img/bibliografia/B Transformada de Laplace-2 (2) (1)_p036.png",
+      "reasons": [
+        "texto escaso (55 chars)"
+      ]
+    },
+    {
+      "source": "bibliografia/B Transformada de Laplace-2 (2) (1).pdf",
+      "branch": "bibliografia",
+      "page": 37,
+      "image": "00_fuentes_img/bibliografia/B Transformada de Laplace-2 (2) (1)_p037.png",
+      "reasons": [
+        "texto escaso (5 chars)"
+      ]
+    },
+    {
+      "source": "bibliografia/B Transformada de Laplace-2 (2) (1).pdf",
+      "branch": "bibliografia",
+      "page": 44,
+      "image": "00_fuentes_img/bibliografia/B Transformada de Laplace-2 (2) (1)_p044.png",
+      "reasons": [
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/B Transformada de Laplace-2 (2) (1).pdf",
+      "branch": "bibliografia",
+      "page": 45,
+      "image": "00_fuentes_img/bibliografia/B Transformada de Laplace-2 (2) (1)_p045.png",
+      "reasons": [
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/B Transformada de Laplace-2 (2) (1).pdf",
+      "branch": "bibliografia",
+      "page": 46,
+      "image": "00_fuentes_img/bibliografia/B Transformada de Laplace-2 (2) (1)_p046.png",
+      "reasons": [
+        "texto escaso (5 chars)"
+      ]
+    },
+    {
+      "source": "bibliografia/B Transformada de Laplace-2 (2) (1).pdf",
+      "branch": "bibliografia",
+      "page": 50,
+      "image": "00_fuentes_img/bibliografia/B Transformada de Laplace-2 (2) (1)_p050.png",
+      "reasons": [
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/B Transformada de Laplace-2 (2) (1).pdf",
+      "branch": "bibliografia",
+      "page": 53,
+      "image": "00_fuentes_img/bibliografia/B Transformada de Laplace-2 (2) (1)_p053.png",
+      "reasons": [
+        "texto escaso (54 chars)"
+      ]
+    },
+    {
+      "source": "bibliografia/B Transformada de Laplace-2 (2) (1).pdf",
+      "branch": "bibliografia",
+      "page": 59,
+      "image": "00_fuentes_img/bibliografia/B Transformada de Laplace-2 (2) (1)_p059.png",
+      "reasons": [
+        "texto escaso (8 chars)"
+      ]
+    },
+    {
+      "source": "bibliografia/B Transformada de Laplace-2 (2) (1).pdf",
+      "branch": "bibliografia",
+      "page": 61,
+      "image": "00_fuentes_img/bibliografia/B Transformada de Laplace-2 (2) (1)_p061.png",
+      "reasons": [
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/B Transformada de Laplace-2 (2) (1).pdf",
+      "branch": "bibliografia",
+      "page": 63,
+      "image": "00_fuentes_img/bibliografia/B Transformada de Laplace-2 (2) (1)_p063.png",
+      "reasons": [
+        "texto escaso (7 chars)"
+      ]
+    },
+    {
+      "source": "bibliografia/B Transformada de Laplace-2 (2) (1).pdf",
+      "branch": "bibliografia",
+      "page": 64,
+      "image": "00_fuentes_img/bibliografia/B Transformada de Laplace-2 (2) (1)_p064.png",
+      "reasons": [
+        "texto escaso (49 chars)"
+      ]
+    },
+    {
+      "source": "bibliografia/B Transformada de Laplace-2 (2) (1).pdf",
+      "branch": "bibliografia",
+      "page": 66,
+      "image": "00_fuentes_img/bibliografia/B Transformada de Laplace-2 (2) (1)_p066.png",
+      "reasons": [
+        "texto escaso (13 chars)"
+      ]
+    },
+    {
+      "source": "bibliografia/B Transformada de Laplace-2 (2) (1).pdf",
+      "branch": "bibliografia",
+      "page": 68,
+      "image": "00_fuentes_img/bibliografia/B Transformada de Laplace-2 (2) (1)_p068.png",
+      "reasons": [
+        "caracteres corruptos/PUA (3)"
+      ]
+    },
+    {
+      "source": "bibliografia/B Transformada de Laplace-2 (2) (1).pdf",
+      "branch": "bibliografia",
+      "page": 71,
+      "image": "00_fuentes_img/bibliografia/B Transformada de Laplace-2 (2) (1)_p071.png",
+      "reasons": [
+        "caracteres corruptos/PUA (4)"
+      ]
+    },
+    {
+      "source": "bibliografia/B Transformada de Laplace-2 (2) (1).pdf",
+      "branch": "bibliografia",
+      "page": 72,
+      "image": "00_fuentes_img/bibliografia/B Transformada de Laplace-2 (2) (1)_p072.png",
+      "reasons": [
+        "texto escaso (7 chars)"
+      ]
+    },
+    {
+      "source": "bibliografia/B Transformada de Laplace-2 (2) (1).pdf",
+      "branch": "bibliografia",
+      "page": 74,
+      "image": "00_fuentes_img/bibliografia/B Transformada de Laplace-2 (2) (1)_p074.png",
+      "reasons": [
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/B Transformada de Laplace-2 (2) (1).pdf",
+      "branch": "bibliografia",
+      "page": 76,
+      "image": "00_fuentes_img/bibliografia/B Transformada de Laplace-2 (2) (1)_p076.png",
+      "reasons": [
+        "texto escaso (67 chars)"
+      ]
+    },
+    {
+      "source": "bibliografia/B Transformada de Laplace-2 (2) (1).pdf",
+      "branch": "bibliografia",
+      "page": 78,
+      "image": "00_fuentes_img/bibliografia/B Transformada de Laplace-2 (2) (1)_p078.png",
+      "reasons": [
+        "texto escaso (58 chars)"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen.pdf",
+      "branch": "bibliografia",
+      "page": 1,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen_p001.png",
+      "reasons": [
+        "texto escaso (0 chars)",
+        "imagen dominante (100%)"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen.pdf",
+      "branch": "bibliografia",
+      "page": 2,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen_p002.png",
+      "reasons": [
+        "texto escaso (0 chars)"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen.pdf",
+      "branch": "bibliografia",
+      "page": 3,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen_p003.png",
+      "reasons": [
+        "texto escaso (64 chars)",
+        "imagen dominante (49%)"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen.pdf",
+      "branch": "bibliografia",
+      "page": 4,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen_p004.png",
+      "reasons": [
+        "texto escaso (0 chars)"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen.pdf",
+      "branch": "bibliografia",
+      "page": 5,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen_p005.png",
+      "reasons": [
+        "imagen dominante (49%)"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen.pdf",
+      "branch": "bibliografia",
+      "page": 10,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen_p010.png",
+      "reasons": [
+        "texto escaso (0 chars)"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen.pdf",
+      "branch": "bibliografia",
+      "page": 12,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen_p012.png",
+      "reasons": [
+        "texto escaso (0 chars)"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen.pdf",
+      "branch": "bibliografia",
+      "page": 22,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen_p022.png",
+      "reasons": [
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen.pdf",
+      "branch": "bibliografia",
+      "page": 35,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen_p035.png",
+      "reasons": [
+        "texto escaso (64 chars)",
+        "imagen dominante (51%)"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen.pdf",
+      "branch": "bibliografia",
+      "page": 36,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen_p036.png",
+      "reasons": [
+        "texto escaso (58 chars)",
+        "imagen dominante (100%)"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen.pdf",
+      "branch": "bibliografia",
+      "page": 332,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen_p332.png",
+      "reasons": [
+        "texto escaso (3 chars)",
+        "imagen dominante (100%)"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen.pdf",
+      "branch": "bibliografia",
+      "page": 333,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen_p333.png",
+      "reasons": [
+        "texto escaso (20 chars)"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen.pdf",
+      "branch": "bibliografia",
+      "page": 340,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen_p340.png",
+      "reasons": [
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen.pdf",
+      "branch": "bibliografia",
+      "page": 341,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen_p341.png",
+      "reasons": [
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen.pdf",
+      "branch": "bibliografia",
+      "page": 342,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen_p342.png",
+      "reasons": [
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen.pdf",
+      "branch": "bibliografia",
+      "page": 343,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen_p343.png",
+      "reasons": [
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen.pdf",
+      "branch": "bibliografia",
+      "page": 348,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen_p348.png",
+      "reasons": [
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen.pdf",
+      "branch": "bibliografia",
+      "page": 349,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen_p349.png",
+      "reasons": [
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen.pdf",
+      "branch": "bibliografia",
+      "page": 351,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen_p351.png",
+      "reasons": [
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen.pdf",
+      "branch": "bibliografia",
+      "page": 352,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen_p352.png",
+      "reasons": [
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen.pdf",
+      "branch": "bibliografia",
+      "page": 354,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen_p354.png",
+      "reasons": [
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen.pdf",
+      "branch": "bibliografia",
+      "page": 356,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen_p356.png",
+      "reasons": [
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen.pdf",
+      "branch": "bibliografia",
+      "page": 357,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen_p357.png",
+      "reasons": [
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen.pdf",
+      "branch": "bibliografia",
+      "page": 358,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen_p358.png",
+      "reasons": [
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen.pdf",
+      "branch": "bibliografia",
+      "page": 359,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen_p359.png",
+      "reasons": [
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen.pdf",
+      "branch": "bibliografia",
+      "page": 362,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen_p362.png",
+      "reasons": [
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen.pdf",
+      "branch": "bibliografia",
+      "page": 363,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen_p363.png",
+      "reasons": [
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen.pdf",
+      "branch": "bibliografia",
+      "page": 364,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen_p364.png",
+      "reasons": [
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen.pdf",
+      "branch": "bibliografia",
+      "page": 365,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen_p365.png",
+      "reasons": [
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen.pdf",
+      "branch": "bibliografia",
+      "page": 366,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen_p366.png",
+      "reasons": [
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen.pdf",
+      "branch": "bibliografia",
+      "page": 367,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen_p367.png",
+      "reasons": [
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen.pdf",
+      "branch": "bibliografia",
+      "page": 368,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen_p368.png",
+      "reasons": [
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen.pdf",
+      "branch": "bibliografia",
+      "page": 369,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen_p369.png",
+      "reasons": [
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen.pdf",
+      "branch": "bibliografia",
+      "page": 371,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen_p371.png",
+      "reasons": [
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen.pdf",
+      "branch": "bibliografia",
+      "page": 375,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen_p375.png",
+      "reasons": [
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen.pdf",
+      "branch": "bibliografia",
+      "page": 376,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen_p376.png",
+      "reasons": [
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen.pdf",
+      "branch": "bibliografia",
+      "page": 377,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen_p377.png",
+      "reasons": [
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen.pdf",
+      "branch": "bibliografia",
+      "page": 379,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen_p379.png",
+      "reasons": [
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen.pdf",
+      "branch": "bibliografia",
+      "page": 380,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen_p380.png",
+      "reasons": [
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen.pdf",
+      "branch": "bibliografia",
+      "page": 387,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen_p387.png",
+      "reasons": [
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen.pdf",
+      "branch": "bibliografia",
+      "page": 388,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen_p388.png",
+      "reasons": [
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen.pdf",
+      "branch": "bibliografia",
+      "page": 389,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen_p389.png",
+      "reasons": [
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen.pdf",
+      "branch": "bibliografia",
+      "page": 390,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen_p390.png",
+      "reasons": [
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen.pdf",
+      "branch": "bibliografia",
+      "page": 391,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen_p391.png",
+      "reasons": [
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen.pdf",
+      "branch": "bibliografia",
+      "page": 395,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen_p395.png",
+      "reasons": [
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen.pdf",
+      "branch": "bibliografia",
+      "page": 398,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen_p398.png",
+      "reasons": [
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen.pdf",
+      "branch": "bibliografia",
+      "page": 399,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen_p399.png",
+      "reasons": [
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen.pdf",
+      "branch": "bibliografia",
+      "page": 400,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen_p400.png",
+      "reasons": [
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen.pdf",
+      "branch": "bibliografia",
+      "page": 401,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen_p401.png",
+      "reasons": [
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen.pdf",
+      "branch": "bibliografia",
+      "page": 402,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen_p402.png",
+      "reasons": [
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen.pdf",
+      "branch": "bibliografia",
+      "page": 407,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen_p407.png",
+      "reasons": [
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen.pdf",
+      "branch": "bibliografia",
+      "page": 412,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen_p412.png",
+      "reasons": [
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen.pdf",
+      "branch": "bibliografia",
+      "page": 413,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen_p413.png",
+      "reasons": [
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen.pdf",
+      "branch": "bibliografia",
+      "page": 414,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen_p414.png",
+      "reasons": [
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen.pdf",
+      "branch": "bibliografia",
+      "page": 415,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen_p415.png",
+      "reasons": [
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen.pdf",
+      "branch": "bibliografia",
+      "page": 417,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen_p417.png",
+      "reasons": [
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen.pdf",
+      "branch": "bibliografia",
+      "page": 418,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen_p418.png",
+      "reasons": [
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen.pdf",
+      "branch": "bibliografia",
+      "page": 419,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen_p419.png",
+      "reasons": [
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen.pdf",
+      "branch": "bibliografia",
+      "page": 420,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen_p420.png",
+      "reasons": [
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen.pdf",
+      "branch": "bibliografia",
+      "page": 423,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen_p423.png",
+      "reasons": [
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen.pdf",
+      "branch": "bibliografia",
+      "page": 424,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen_p424.png",
+      "reasons": [
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen.pdf",
+      "branch": "bibliografia",
+      "page": 425,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen_p425.png",
+      "reasons": [
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen.pdf",
+      "branch": "bibliografia",
+      "page": 429,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen_p429.png",
+      "reasons": [
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen.pdf",
+      "branch": "bibliografia",
+      "page": 435,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen_p435.png",
+      "reasons": [
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen.pdf",
+      "branch": "bibliografia",
+      "page": 436,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen_p436.png",
+      "reasons": [
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen.pdf",
+      "branch": "bibliografia",
+      "page": 437,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen_p437.png",
+      "reasons": [
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen.pdf",
+      "branch": "bibliografia",
+      "page": 438,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen_p438.png",
+      "reasons": [
+        "texto escaso (0 chars)",
+        "imagen dominante (100%)"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen.pdf",
+      "branch": "bibliografia",
+      "page": 447,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen_p447.png",
+      "reasons": [
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen.pdf",
+      "branch": "bibliografia",
+      "page": 448,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen_p448.png",
+      "reasons": [
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen.pdf",
+      "branch": "bibliografia",
+      "page": 451,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen_p451.png",
+      "reasons": [
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen.pdf",
+      "branch": "bibliografia",
+      "page": 452,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen_p452.png",
+      "reasons": [
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen.pdf",
+      "branch": "bibliografia",
+      "page": 453,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen_p453.png",
+      "reasons": [
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen.pdf",
+      "branch": "bibliografia",
+      "page": 456,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen_p456.png",
+      "reasons": [
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen.pdf",
+      "branch": "bibliografia",
+      "page": 460,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen_p460.png",
+      "reasons": [
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen.pdf",
+      "branch": "bibliografia",
+      "page": 462,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen_p462.png",
+      "reasons": [
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen.pdf",
+      "branch": "bibliografia",
+      "page": 463,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen_p463.png",
+      "reasons": [
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen.pdf",
+      "branch": "bibliografia",
+      "page": 470,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen_p470.png",
+      "reasons": [
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen.pdf",
+      "branch": "bibliografia",
+      "page": 471,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen_p471.png",
+      "reasons": [
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen.pdf",
+      "branch": "bibliografia",
+      "page": 475,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen_p475.png",
+      "reasons": [
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen.pdf",
+      "branch": "bibliografia",
+      "page": 476,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen_p476.png",
+      "reasons": [
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen.pdf",
+      "branch": "bibliografia",
+      "page": 477,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen_p477.png",
+      "reasons": [
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen.pdf",
+      "branch": "bibliografia",
+      "page": 522,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen_p522.png",
+      "reasons": [
+        "texto escaso (0 chars)",
+        "imagen dominante (100%)"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen.pdf",
+      "branch": "bibliografia",
+      "page": 534,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen_p534.png",
+      "reasons": [
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen.pdf",
+      "branch": "bibliografia",
+      "page": 537,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen_p537.png",
+      "reasons": [
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen.pdf",
+      "branch": "bibliografia",
+      "page": 540,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen_p540.png",
+      "reasons": [
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen.pdf",
+      "branch": "bibliografia",
+      "page": 545,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen_p545.png",
+      "reasons": [
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen.pdf",
+      "branch": "bibliografia",
+      "page": 576,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen_p576.png",
+      "reasons": [
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen.pdf",
+      "branch": "bibliografia",
+      "page": 631,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen_p631.png",
+      "reasons": [
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen.pdf",
+      "branch": "bibliografia",
+      "page": 640,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen_p640.png",
+      "reasons": [
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen.pdf",
+      "branch": "bibliografia",
+      "page": 644,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen_p644.png",
+      "reasons": [
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen.pdf",
+      "branch": "bibliografia",
+      "page": 646,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen_p646.png",
+      "reasons": [
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen.pdf",
+      "branch": "bibliografia",
+      "page": 648,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen_p648.png",
+      "reasons": [
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen.pdf",
+      "branch": "bibliografia",
+      "page": 652,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen_p652.png",
+      "reasons": [
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen.pdf",
+      "branch": "bibliografia",
+      "page": 658,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen_p658.png",
+      "reasons": [
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen.pdf",
+      "branch": "bibliografia",
+      "page": 666,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen_p666.png",
+      "reasons": [
+        "texto escaso (0 chars)"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen.pdf",
+      "branch": "bibliografia",
+      "page": 689,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen_p689.png",
+      "reasons": [
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen.pdf",
+      "branch": "bibliografia",
+      "page": 690,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen_p690.png",
+      "reasons": [
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen.pdf",
+      "branch": "bibliografia",
+      "page": 691,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen_p691.png",
+      "reasons": [
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen.pdf",
+      "branch": "bibliografia",
+      "page": 692,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen_p692.png",
+      "reasons": [
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen.pdf",
+      "branch": "bibliografia",
+      "page": 693,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen_p693.png",
+      "reasons": [
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen.pdf",
+      "branch": "bibliografia",
+      "page": 702,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen_p702.png",
+      "reasons": [
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen.pdf",
+      "branch": "bibliografia",
+      "page": 703,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen_p703.png",
+      "reasons": [
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen.pdf",
+      "branch": "bibliografia",
+      "page": 704,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen_p704.png",
+      "reasons": [
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen.pdf",
+      "branch": "bibliografia",
+      "page": 724,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales Vol. 1 Dennis G. Zill Michael R. Cullen_p724.png",
+      "reasons": [
+        "texto escaso (0 chars)"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales1 .pdf",
+      "branch": "bibliografia",
+      "page": 1,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales1 _p001.png",
+      "reasons": [
+        "texto escaso (23 chars)"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales1 .pdf",
+      "branch": "bibliografia",
+      "page": 3,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales1 _p003.png",
+      "reasons": [
+        "caracteres corruptos/PUA (11)"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales1 .pdf",
+      "branch": "bibliografia",
+      "page": 4,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales1 _p004.png",
+      "reasons": [
+        "caracteres corruptos/PUA (6)"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales1 .pdf",
+      "branch": "bibliografia",
+      "page": 5,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales1 _p005.png",
+      "reasons": [
+        "caracteres corruptos/PUA (12)"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales1 .pdf",
+      "branch": "bibliografia",
+      "page": 6,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales1 _p006.png",
+      "reasons": [
+        "caracteres corruptos/PUA (8)"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales1 .pdf",
+      "branch": "bibliografia",
+      "page": 7,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales1 _p007.png",
+      "reasons": [
+        "caracteres corruptos/PUA (9)"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales1 .pdf",
+      "branch": "bibliografia",
+      "page": 8,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales1 _p008.png",
+      "reasons": [
+        "caracteres corruptos/PUA (7)"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales1 .pdf",
+      "branch": "bibliografia",
+      "page": 18,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales1 _p018.png",
+      "reasons": [
+        "texto escaso (15 chars)",
+        "imagen dominante (46%)"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales1 .pdf",
+      "branch": "bibliografia",
+      "page": 19,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales1 _p019.png",
+      "reasons": [
+        "texto escaso (71 chars)"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales2 .pdf",
+      "branch": "bibliografia",
+      "page": 1,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales2 _p001.png",
+      "reasons": [
+        "texto escaso (24 chars)"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales2 .pdf",
+      "branch": "bibliografia",
+      "page": 2,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales2 _p002.png",
+      "reasons": [
+        "caracteres corruptos/PUA (6)"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales2 .pdf",
+      "branch": "bibliografia",
+      "page": 3,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales2 _p003.png",
+      "reasons": [
+        "caracteres corruptos/PUA (4)"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales2 .pdf",
+      "branch": "bibliografia",
+      "page": 5,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales2 _p005.png",
+      "reasons": [
+        "caracteres corruptos/PUA (21)"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales2 .pdf",
+      "branch": "bibliografia",
+      "page": 6,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales2 _p006.png",
+      "reasons": [
+        "caracteres corruptos/PUA (10)"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales2 .pdf",
+      "branch": "bibliografia",
+      "page": 8,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales2 _p008.png",
+      "reasons": [
+        "caracteres corruptos/PUA (18)"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales2 .pdf",
+      "branch": "bibliografia",
+      "page": 9,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales2 _p009.png",
+      "reasons": [
+        "caracteres corruptos/PUA (16)"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales2 .pdf",
+      "branch": "bibliografia",
+      "page": 10,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales2 _p010.png",
+      "reasons": [
+        "caracteres corruptos/PUA (11)"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales2 .pdf",
+      "branch": "bibliografia",
+      "page": 11,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales2 _p011.png",
+      "reasons": [
+        "caracteres corruptos/PUA (9)"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales2 .pdf",
+      "branch": "bibliografia",
+      "page": 12,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales2 _p012.png",
+      "reasons": [
+        "caracteres corruptos/PUA (39)"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales2 .pdf",
+      "branch": "bibliografia",
+      "page": 13,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales2 _p013.png",
+      "reasons": [
+        "texto escaso (23 chars)"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales2 .pdf",
+      "branch": "bibliografia",
+      "page": 14,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales2 _p014.png",
+      "reasons": [
+        "texto escaso (16 chars)"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales2 .pdf",
+      "branch": "bibliografia",
+      "page": 15,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales2 _p015.png",
+      "reasons": [
+        "texto escaso (17 chars)"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales3 .pdf",
+      "branch": "bibliografia",
+      "page": 1,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales3 _p001.png",
+      "reasons": [
+        "texto escaso (61 chars)"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales3 .pdf",
+      "branch": "bibliografia",
+      "page": 3,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales3 _p003.png",
+      "reasons": [
+        "texto escaso (28 chars)"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales3 .pdf",
+      "branch": "bibliografia",
+      "page": 10,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales3 _p010.png",
+      "reasons": [
+        "texto escaso (75 chars)"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales3 .pdf",
+      "branch": "bibliografia",
+      "page": 11,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales3 _p011.png",
+      "reasons": [
+        "texto escaso (79 chars)"
+      ]
+    },
+    {
+      "source": "bibliografia/Ecuaciones diferenciales3 .pdf",
+      "branch": "bibliografia",
+      "page": 17,
+      "image": "00_fuentes_img/bibliografia/Ecuaciones diferenciales3 _p017.png",
+      "reasons": [
+        "texto escaso (74 chars)"
+      ]
+    },
+    {
+      "source": "bibliografia/FourierSeries - 1.pdf",
+      "branch": "bibliografia",
+      "page": 1,
+      "image": "00_fuentes_img/bibliografia/FourierSeries - 1_p001.png",
+      "reasons": [
+        "texto escaso (15 chars)"
+      ]
+    },
+    {
+      "source": "bibliografia/FourierSeries - 1.pdf",
+      "branch": "bibliografia",
+      "page": 3,
+      "image": "00_fuentes_img/bibliografia/FourierSeries - 1_p003.png",
+      "reasons": [
+        "caracteres corruptos/PUA (24)",
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/FourierSeries - 1.pdf",
+      "branch": "bibliografia",
+      "page": 4,
+      "image": "00_fuentes_img/bibliografia/FourierSeries - 1_p004.png",
+      "reasons": [
+        "caracteres corruptos/PUA (2)",
+        "imagen dominante (74%)",
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/FourierSeries - 1.pdf",
+      "branch": "bibliografia",
+      "page": 5,
+      "image": "00_fuentes_img/bibliografia/FourierSeries - 1_p005.png",
+      "reasons": [
+        "caracteres corruptos/PUA (26)",
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/FourierSeries - 1.pdf",
+      "branch": "bibliografia",
+      "page": 6,
+      "image": "00_fuentes_img/bibliografia/FourierSeries - 1_p006.png",
+      "reasons": [
+        "texto escaso (13 chars)"
+      ]
+    },
+    {
+      "source": "bibliografia/FourierSeries - 1.pdf",
+      "branch": "bibliografia",
+      "page": 8,
+      "image": "00_fuentes_img/bibliografia/FourierSeries - 1_p008.png",
+      "reasons": [
+        "caracteres corruptos/PUA (24)",
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/FourierSeries - 1.pdf",
+      "branch": "bibliografia",
+      "page": 11,
+      "image": "00_fuentes_img/bibliografia/FourierSeries - 1_p011.png",
+      "reasons": [
+        "caracteres corruptos/PUA (13)",
+        "imagen dominante (72%)",
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/FourierSeries - 1.pdf",
+      "branch": "bibliografia",
+      "page": 12,
+      "image": "00_fuentes_img/bibliografia/FourierSeries - 1_p012.png",
+      "reasons": [
+        "caracteres corruptos/PUA (10)",
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/FourierSeries - 1.pdf",
+      "branch": "bibliografia",
+      "page": 14,
+      "image": "00_fuentes_img/bibliografia/FourierSeries - 1_p014.png",
+      "reasons": [
+        "caracteres corruptos/PUA (8)",
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/FourierSeries - 1.pdf",
+      "branch": "bibliografia",
+      "page": 15,
+      "image": "00_fuentes_img/bibliografia/FourierSeries - 1_p015.png",
+      "reasons": [
+        "caracteres corruptos/PUA (20)",
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/FourierSeries - 1.pdf",
+      "branch": "bibliografia",
+      "page": 16,
+      "image": "00_fuentes_img/bibliografia/FourierSeries - 1_p016.png",
+      "reasons": [
+        "caracteres corruptos/PUA (48)",
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/FourierSeries - 1.pdf",
+      "branch": "bibliografia",
+      "page": 17,
+      "image": "00_fuentes_img/bibliografia/FourierSeries - 1_p017.png",
+      "reasons": [
+        "caracteres corruptos/PUA (34)",
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/FourierSeries - 1.pdf",
+      "branch": "bibliografia",
+      "page": 18,
+      "image": "00_fuentes_img/bibliografia/FourierSeries - 1_p018.png",
+      "reasons": [
+        "caracteres corruptos/PUA (12)",
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/FourierSeries - 1.pdf",
+      "branch": "bibliografia",
+      "page": 19,
+      "image": "00_fuentes_img/bibliografia/FourierSeries - 1_p019.png",
+      "reasons": [
+        "caracteres corruptos/PUA (23)",
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/FourierSeries - 1.pdf",
+      "branch": "bibliografia",
+      "page": 20,
+      "image": "00_fuentes_img/bibliografia/FourierSeries - 1_p020.png",
+      "reasons": [
+        "caracteres corruptos/PUA (6)",
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/FourierSeries - 1.pdf",
+      "branch": "bibliografia",
+      "page": 21,
+      "image": "00_fuentes_img/bibliografia/FourierSeries - 1_p021.png",
+      "reasons": [
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/FourierSeries - 1.pdf",
+      "branch": "bibliografia",
+      "page": 22,
+      "image": "00_fuentes_img/bibliografia/FourierSeries - 1_p022.png",
+      "reasons": [
+        "caracteres corruptos/PUA (23)",
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/FourierSeries - 1.pdf",
+      "branch": "bibliografia",
+      "page": 23,
+      "image": "00_fuentes_img/bibliografia/FourierSeries - 1_p023.png",
+      "reasons": [
+        "caracteres corruptos/PUA (22)",
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/FourierSeries - 1.pdf",
+      "branch": "bibliografia",
+      "page": 24,
+      "image": "00_fuentes_img/bibliografia/FourierSeries - 1_p024.png",
+      "reasons": [
+        "caracteres corruptos/PUA (22)",
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/FourierSeries - 1.pdf",
+      "branch": "bibliografia",
+      "page": 25,
+      "image": "00_fuentes_img/bibliografia/FourierSeries - 1_p025.png",
+      "reasons": [
+        "caracteres corruptos/PUA (26)",
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/FourierSeries - 1.pdf",
+      "branch": "bibliografia",
+      "page": 26,
+      "image": "00_fuentes_img/bibliografia/FourierSeries - 1_p026.png",
+      "reasons": [
+        "caracteres corruptos/PUA (10)",
+        "imagen dominante (84%)",
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/FourierSeries - 1.pdf",
+      "branch": "bibliografia",
+      "page": 27,
+      "image": "00_fuentes_img/bibliografia/FourierSeries - 1_p027.png",
+      "reasons": [
+        "caracteres corruptos/PUA (40)",
+        "imagen dominante (80%)",
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/FourierSeries - 1.pdf",
+      "branch": "bibliografia",
+      "page": 28,
+      "image": "00_fuentes_img/bibliografia/FourierSeries - 1_p028.png",
+      "reasons": [
+        "caracteres corruptos/PUA (48)",
+        "imagen dominante (82%)",
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/FourierSeries - 1.pdf",
+      "branch": "bibliografia",
+      "page": 29,
+      "image": "00_fuentes_img/bibliografia/FourierSeries - 1_p029.png",
+      "reasons": [
+        "caracteres corruptos/PUA (60)",
+        "imagen dominante (80%)",
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/FourierSeries - 1.pdf",
+      "branch": "bibliografia",
+      "page": 30,
+      "image": "00_fuentes_img/bibliografia/FourierSeries - 1_p030.png",
+      "reasons": [
+        "caracteres corruptos/PUA (18)",
+        "imagen dominante (78%)",
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/FourierSeries - 1.pdf",
+      "branch": "bibliografia",
+      "page": 31,
+      "image": "00_fuentes_img/bibliografia/FourierSeries - 1_p031.png",
+      "reasons": [
+        "caracteres corruptos/PUA (10)",
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/FourierSeries - 1.pdf",
+      "branch": "bibliografia",
+      "page": 33,
+      "image": "00_fuentes_img/bibliografia/FourierSeries - 1_p033.png",
+      "reasons": [
+        "caracteres corruptos/PUA (19)",
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/FourierSeries - 1.pdf",
+      "branch": "bibliografia",
+      "page": 34,
+      "image": "00_fuentes_img/bibliografia/FourierSeries - 1_p034.png",
+      "reasons": [
+        "caracteres corruptos/PUA (26)",
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/FourierSeries - 1.pdf",
+      "branch": "bibliografia",
+      "page": 35,
+      "image": "00_fuentes_img/bibliografia/FourierSeries - 1_p035.png",
+      "reasons": [
+        "caracteres corruptos/PUA (26)",
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/FourierSeries - 1.pdf",
+      "branch": "bibliografia",
+      "page": 36,
+      "image": "00_fuentes_img/bibliografia/FourierSeries - 1_p036.png",
+      "reasons": [
+        "caracteres corruptos/PUA (50)",
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/FourierSeries - 1.pdf",
+      "branch": "bibliografia",
+      "page": 37,
+      "image": "00_fuentes_img/bibliografia/FourierSeries - 1_p037.png",
+      "reasons": [
+        "caracteres corruptos/PUA (48)",
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/FourierSeries - 1.pdf",
+      "branch": "bibliografia",
+      "page": 38,
+      "image": "00_fuentes_img/bibliografia/FourierSeries - 1_p038.png",
+      "reasons": [
+        "caracteres corruptos/PUA (61)",
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/FourierSeries - 1.pdf",
+      "branch": "bibliografia",
+      "page": 39,
+      "image": "00_fuentes_img/bibliografia/FourierSeries - 1_p039.png",
+      "reasons": [
+        "caracteres corruptos/PUA (61)",
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/FourierSeries-2.pdf",
+      "branch": "bibliografia",
+      "page": 1,
+      "image": "00_fuentes_img/bibliografia/FourierSeries-2_p001.png",
+      "reasons": [
+        "caracteres corruptos/PUA (22)",
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/FourierSeries-2.pdf",
+      "branch": "bibliografia",
+      "page": 2,
+      "image": "00_fuentes_img/bibliografia/FourierSeries-2_p002.png",
+      "reasons": [
+        "caracteres corruptos/PUA (30)",
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/FourierSeries-2.pdf",
+      "branch": "bibliografia",
+      "page": 3,
+      "image": "00_fuentes_img/bibliografia/FourierSeries-2_p003.png",
+      "reasons": [
+        "caracteres corruptos/PUA (59)",
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/FourierSeries-2.pdf",
+      "branch": "bibliografia",
+      "page": 4,
+      "image": "00_fuentes_img/bibliografia/FourierSeries-2_p004.png",
+      "reasons": [
+        "caracteres corruptos/PUA (24)",
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/FourierSeries-2.pdf",
+      "branch": "bibliografia",
+      "page": 5,
+      "image": "00_fuentes_img/bibliografia/FourierSeries-2_p005.png",
+      "reasons": [
+        "texto escaso (46 chars)"
+      ]
+    },
+    {
+      "source": "bibliografia/FourierSeries-2.pdf",
+      "branch": "bibliografia",
+      "page": 6,
+      "image": "00_fuentes_img/bibliografia/FourierSeries-2_p006.png",
+      "reasons": [
+        "texto escaso (68 chars)",
+        "caracteres corruptos/PUA (5)",
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/FourierSeries-2.pdf",
+      "branch": "bibliografia",
+      "page": 7,
+      "image": "00_fuentes_img/bibliografia/FourierSeries-2_p007.png",
+      "reasons": [
+        "caracteres corruptos/PUA (8)",
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/FourierSeries-2.pdf",
+      "branch": "bibliografia",
+      "page": 8,
+      "image": "00_fuentes_img/bibliografia/FourierSeries-2_p008.png",
+      "reasons": [
+        "caracteres corruptos/PUA (22)",
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/FourierSeries-2.pdf",
+      "branch": "bibliografia",
+      "page": 9,
+      "image": "00_fuentes_img/bibliografia/FourierSeries-2_p009.png",
+      "reasons": [
+        "caracteres corruptos/PUA (5)"
+      ]
+    },
+    {
+      "source": "bibliografia/FourierSeries-2.pdf",
+      "branch": "bibliografia",
+      "page": 11,
+      "image": "00_fuentes_img/bibliografia/FourierSeries-2_p011.png",
+      "reasons": [
+        "caracteres corruptos/PUA (11)",
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/FourierSeries-2.pdf",
+      "branch": "bibliografia",
+      "page": 12,
+      "image": "00_fuentes_img/bibliografia/FourierSeries-2_p012.png",
+      "reasons": [
+        "caracteres corruptos/PUA (11)",
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/FourierSeries-2.pdf",
+      "branch": "bibliografia",
+      "page": 13,
+      "image": "00_fuentes_img/bibliografia/FourierSeries-2_p013.png",
+      "reasons": [
+        "texto escaso (70 chars)",
+        "caracteres corruptos/PUA (11)",
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/FourierSeries-2.pdf",
+      "branch": "bibliografia",
+      "page": 14,
+      "image": "00_fuentes_img/bibliografia/FourierSeries-2_p014.png",
+      "reasons": [
+        "texto escaso (62 chars)",
+        "caracteres corruptos/PUA (12)",
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/FourierSeries-2.pdf",
+      "branch": "bibliografia",
+      "page": 15,
+      "image": "00_fuentes_img/bibliografia/FourierSeries-2_p015.png",
+      "reasons": [
+        "texto escaso (61 chars)",
+        "caracteres corruptos/PUA (26)",
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/FourierSeries-2.pdf",
+      "branch": "bibliografia",
+      "page": 16,
+      "image": "00_fuentes_img/bibliografia/FourierSeries-2_p016.png",
+      "reasons": [
+        "texto escaso (74 chars)",
+        "caracteres corruptos/PUA (33)",
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/FourierSeries-2.pdf",
+      "branch": "bibliografia",
+      "page": 17,
+      "image": "00_fuentes_img/bibliografia/FourierSeries-2_p017.png",
+      "reasons": [
+        "caracteres corruptos/PUA (32)",
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/FourierSeries-2.pdf",
+      "branch": "bibliografia",
+      "page": 18,
+      "image": "00_fuentes_img/bibliografia/FourierSeries-2_p018.png",
+      "reasons": [
+        "caracteres corruptos/PUA (10)",
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/FourierSeries-2.pdf",
+      "branch": "bibliografia",
+      "page": 19,
+      "image": "00_fuentes_img/bibliografia/FourierSeries-2_p019.png",
+      "reasons": [
+        "texto escaso (65 chars)",
+        "caracteres corruptos/PUA (5)",
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/FourierSeries-2.pdf",
+      "branch": "bibliografia",
+      "page": 20,
+      "image": "00_fuentes_img/bibliografia/FourierSeries-2_p020.png",
+      "reasons": [
+        "caracteres corruptos/PUA (9)",
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/FourierSeries-2.pdf",
+      "branch": "bibliografia",
+      "page": 21,
+      "image": "00_fuentes_img/bibliografia/FourierSeries-2_p021.png",
+      "reasons": [
+        "texto escaso (49 chars)"
+      ]
+    },
+    {
+      "source": "bibliografia/FourierSeries-2.pdf",
+      "branch": "bibliografia",
+      "page": 22,
+      "image": "00_fuentes_img/bibliografia/FourierSeries-2_p022.png",
+      "reasons": [
+        "texto escaso (49 chars)"
+      ]
+    },
+    {
+      "source": "bibliografia/FourierSeries-2.pdf",
+      "branch": "bibliografia",
+      "page": 23,
+      "image": "00_fuentes_img/bibliografia/FourierSeries-2_p023.png",
+      "reasons": [
+        "texto escaso (50 chars)"
+      ]
+    },
+    {
+      "source": "bibliografia/FourierSeries-2.pdf",
+      "branch": "bibliografia",
+      "page": 24,
+      "image": "00_fuentes_img/bibliografia/FourierSeries-2_p024.png",
+      "reasons": [
+        "texto escaso (65 chars)",
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/FourierSeries-2.pdf",
+      "branch": "bibliografia",
+      "page": 25,
+      "image": "00_fuentes_img/bibliografia/FourierSeries-2_p025.png",
+      "reasons": [
+        "texto escaso (66 chars)",
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/FourierSeries-2.pdf",
+      "branch": "bibliografia",
+      "page": 26,
+      "image": "00_fuentes_img/bibliografia/FourierSeries-2_p026.png",
+      "reasons": [
+        "texto escaso (2 chars)",
+        "imagen dominante (82%)"
+      ]
+    },
+    {
+      "source": "bibliografia/FourierSeries-2.pdf",
+      "branch": "bibliografia",
+      "page": 27,
+      "image": "00_fuentes_img/bibliografia/FourierSeries-2_p027.png",
+      "reasons": [
+        "texto escaso (31 chars)"
+      ]
+    },
+    {
+      "source": "bibliografia/FourierSeries-2.pdf",
+      "branch": "bibliografia",
+      "page": 30,
+      "image": "00_fuentes_img/bibliografia/FourierSeries-2_p030.png",
+      "reasons": [
+        "texto escaso (79 chars)"
+      ]
+    },
+    {
+      "source": "bibliografia/FourierSeries-2.pdf",
+      "branch": "bibliografia",
+      "page": 31,
+      "image": "00_fuentes_img/bibliografia/FourierSeries-2_p031.png",
+      "reasons": [
+        "texto escaso (42 chars)"
+      ]
+    },
+    {
+      "source": "bibliografia/FourierSeries-2.pdf",
+      "branch": "bibliografia",
+      "page": 32,
+      "image": "00_fuentes_img/bibliografia/FourierSeries-2_p032.png",
+      "reasons": [
+        "caracteres corruptos/PUA (3)"
+      ]
+    },
+    {
+      "source": "bibliografia/FourierSeries-2.pdf",
+      "branch": "bibliografia",
+      "page": 33,
+      "image": "00_fuentes_img/bibliografia/FourierSeries-2_p033.png",
+      "reasons": [
+        "caracteres corruptos/PUA (3)"
+      ]
+    },
+    {
+      "source": "bibliografia/FourierSeries-2.pdf",
+      "branch": "bibliografia",
+      "page": 34,
+      "image": "00_fuentes_img/bibliografia/FourierSeries-2_p034.png",
+      "reasons": [
+        "caracteres corruptos/PUA (4)"
+      ]
+    },
+    {
+      "source": "bibliografia/FourierSeries-2.pdf",
+      "branch": "bibliografia",
+      "page": 35,
+      "image": "00_fuentes_img/bibliografia/FourierSeries-2_p035.png",
+      "reasons": [
+        "caracteres corruptos/PUA (4)"
+      ]
+    },
+    {
+      "source": "bibliografia/FourierSeries-2.pdf",
+      "branch": "bibliografia",
+      "page": 36,
+      "image": "00_fuentes_img/bibliografia/FourierSeries-2_p036.png",
+      "reasons": [
+        "texto escaso (38 chars)",
+        "caracteres corruptos/PUA (2)"
+      ]
+    },
+    {
+      "source": "bibliografia/FourierSeries-2.pdf",
+      "branch": "bibliografia",
+      "page": 39,
+      "image": "00_fuentes_img/bibliografia/FourierSeries-2_p039.png",
+      "reasons": [
+        "texto escaso (26 chars)",
+        "caracteres corruptos/PUA (24)",
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/FourierSeries-2.pdf",
+      "branch": "bibliografia",
+      "page": 40,
+      "image": "00_fuentes_img/bibliografia/FourierSeries-2_p040.png",
+      "reasons": [
+        "texto escaso (26 chars)",
+        "caracteres corruptos/PUA (24)",
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/FourierSeries-2.pdf",
+      "branch": "bibliografia",
+      "page": 41,
+      "image": "00_fuentes_img/bibliografia/FourierSeries-2_p041.png",
+      "reasons": [
+        "texto escaso (26 chars)",
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/TP1-CA.pdf",
+      "branch": "bibliografia",
+      "page": 1,
+      "image": "00_fuentes_img/bibliografia/TP1-CA_p001.png",
+      "reasons": [
+        "caracteres corruptos/PUA (121)",
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/TP1-CA.pdf",
+      "branch": "bibliografia",
+      "page": 2,
+      "image": "00_fuentes_img/bibliografia/TP1-CA_p002.png",
+      "reasons": [
+        "caracteres corruptos/PUA (153)",
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/TP1-CA.pdf",
+      "branch": "bibliografia",
+      "page": 3,
+      "image": "00_fuentes_img/bibliografia/TP1-CA_p003.png",
+      "reasons": [
+        "caracteres corruptos/PUA (97)",
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/TP3-CA-22.pdf",
+      "branch": "bibliografia",
+      "page": 2,
+      "image": "00_fuentes_img/bibliografia/TP3-CA-22_p002.png",
+      "reasons": [
+        "caracteres corruptos/PUA (209)",
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/TP3-CA-22.pdf",
+      "branch": "bibliografia",
+      "page": 3,
+      "image": "00_fuentes_img/bibliografia/TP3-CA-22_p003.png",
+      "reasons": [
+        "caracteres corruptos/PUA (199)",
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/TP3-CA-22.pdf",
+      "branch": "bibliografia",
+      "page": 4,
+      "image": "00_fuentes_img/bibliografia/TP3-CA-22_p004.png",
+      "reasons": [
+        "caracteres corruptos/PUA (111)",
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/TP3-CA-22.pdf",
+      "branch": "bibliografia",
+      "page": 5,
+      "image": "00_fuentes_img/bibliografia/TP3-CA-22_p005.png",
+      "reasons": [
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/TP4-AM4-22.pdf",
+      "branch": "bibliografia",
+      "page": 3,
+      "image": "00_fuentes_img/bibliografia/TP4-AM4-22_p003.png",
+      "reasons": [
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/TP4-CA-22.pdf",
+      "branch": "bibliografia",
+      "page": 3,
+      "image": "00_fuentes_img/bibliografia/TP4-CA-22_p003.png",
+      "reasons": [
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/TP5 AM IV 2022.pdf",
+      "branch": "bibliografia",
+      "page": 1,
+      "image": "00_fuentes_img/bibliografia/TP5 AM IV 2022_p001.png",
+      "reasons": [
+        "caracteres corruptos/PUA (63)",
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/TP5 AM IV 2022.pdf",
+      "branch": "bibliografia",
+      "page": 2,
+      "image": "00_fuentes_img/bibliografia/TP5 AM IV 2022_p002.png",
+      "reasons": [
+        "caracteres corruptos/PUA (57)",
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/Transformada Z-1.pdf",
+      "branch": "bibliografia",
+      "page": 1,
+      "image": "00_fuentes_img/bibliografia/Transformada Z-1_p001.png",
+      "reasons": [
+        "texto escaso (13 chars)"
+      ]
+    },
+    {
+      "source": "bibliografia/Transformada Z-1.pdf",
+      "branch": "bibliografia",
+      "page": 4,
+      "image": "00_fuentes_img/bibliografia/Transformada Z-1_p004.png",
+      "reasons": [
+        "texto escaso (60 chars)"
+      ]
+    },
+    {
+      "source": "bibliografia/Transformada Z-1.pdf",
+      "branch": "bibliografia",
+      "page": 5,
+      "image": "00_fuentes_img/bibliografia/Transformada Z-1_p005.png",
+      "reasons": [
+        "texto escaso (32 chars)"
+      ]
+    },
+    {
+      "source": "bibliografia/Transformada Z-1.pdf",
+      "branch": "bibliografia",
+      "page": 6,
+      "image": "00_fuentes_img/bibliografia/Transformada Z-1_p006.png",
+      "reasons": [
+        "texto escaso (0 chars)"
+      ]
+    },
+    {
+      "source": "bibliografia/cap05.pdf",
+      "branch": "bibliografia",
+      "page": 4,
+      "image": "00_fuentes_img/bibliografia/cap05_p004.png",
+      "reasons": [
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/cap05.pdf",
+      "branch": "bibliografia",
+      "page": 6,
+      "image": "00_fuentes_img/bibliografia/cap05_p006.png",
+      "reasons": [
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/cap05.pdf",
+      "branch": "bibliografia",
+      "page": 7,
+      "image": "00_fuentes_img/bibliografia/cap05_p007.png",
+      "reasons": [
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/cap05.pdf",
+      "branch": "bibliografia",
+      "page": 25,
+      "image": "00_fuentes_img/bibliografia/cap05_p025.png",
+      "reasons": [
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/cap05.pdf",
+      "branch": "bibliografia",
+      "page": 36,
+      "image": "00_fuentes_img/bibliografia/cap05_p036.png",
+      "reasons": [
+        "fórmulas o columnas muy fragmentadas"
+      ]
+    },
+    {
+      "source": "bibliografia/cap05.pdf",
+      "branch": "bibliografia",
+      "page": 58,
+      "image": "00_fuentes_img/bibliografia/cap05_p058.png",
+      "reasons": [
+        "texto escaso (53 chars)"
+      ]
+    }
+  ]
+}

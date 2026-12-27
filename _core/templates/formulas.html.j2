@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hoja de Fórmulas — {{ title }}</title>
+  <style>
+{{ katex_css }}
+    @page {
+      size: A4 portrait;
+      margin: 11mm 11mm 12mm 11mm;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Arial, sans-serif;
+      font-size: 9pt;
+      line-height: 1.42;
+      color: #0f172a;
+      background: #ffffff;
+    }
+    .sheet-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      border-bottom: 2px solid #1d4ed8;
+      padding-bottom: 5px;
+      margin-bottom: 10px;
+    }
+    .sheet-header h1 {
+      margin: 0;
+      font-size: 14pt;
+      color: #0f172a;
+    }
+    .sheet-header span {
+      font-size: 8pt;
+      color: #475569;
+    }
+    .unit-section {
+      margin-bottom: 10px;
+    }
+    .unit-heading {
+      margin: 0 0 6px;
+      padding: 3px 8px;
+      background: #eff6ff;
+      border-left: 3.5px solid #1d4ed8;
+      font-size: 10pt;
+      font-weight: 800;
+      color: #1e3a8a;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+    .formula-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 9px;
+      align-items: start;
+    }
+    .formula-sheet-card {
+      margin: 0;
+      padding: 7px 9px;
+      border: 1px solid #cbd5e1;
+      border-left: 3px solid #2563eb;
+      border-radius: 6px;
+      background: #f8fafc;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .formula-sheet-meta {
+      font-size: 7.4pt;
+      color: #475569;
+      margin-bottom: 3px;
+      display: flex;
+      justify-content: space-between;
+      gap: 6px;
+    }
+    .formula-sheet-body p {
+      margin: 3px 0;
+    }
+    .formula-sheet-body ul {
+      margin: 3px 0;
+      padding-left: 14px;
+    }
+    .formula-sheet-body li {
+      margin: 1.5px 0;
+    }
+    .math-block {
+      margin: 4px 0;
+      text-align: center;
+      overflow-x: visible;
+    }
+    .katex-display {
+      margin: 0.25em 0 !important;
+    }
+    .katex {
+      font-size: 1.02em;
+    }
+  </style>
+</head>
+<body>
+  <header class="sheet-header">
+    <h1>Hoja de Fórmulas — {{ title }}</h1>
+    <span>{{ total_formulas }} fórmula(s) · ✓ Verificado (SymPy/NumPy) · {{ built_at }}</span>
+  </header>
+
+  {% for group in formula_groups %}
+  <section class="unit-section">
+    <h2 class="unit-heading">{{ group.unit }}</h2>
+    <div class="formula-grid">
+      {% for item in group.formulas %}
+      <div class="formula-sheet-card">
+        <div class="formula-sheet-meta">
+          <span><strong>{{ item.topic_title or '' }}</strong></span>
+          <span><code>#{{ item.id }}</code></span>
+        </div>
+        <div class="formula-sheet-body">
+          {{ item.body_html }}
+        </div>
+      </div>
+      {% endfor %}
+    </div>
+  </section>
+  {% endfor %}
+</body>
+</html>
