@@ -39,7 +39,7 @@ description: >-
    - Eliminá `<materia>\dist\_audit_screenshots\` al terminar la inspección (también está excluida en `.gitignore`).
 
 5. **Confirmar actualización de `README.md`:**
-   - Verificá que el `README.md` raíz incluya la fila actualizada con enlaces válidos a los entregables de la materia en `dist/`.
+   - Verificá que el `README.md` raíz incluya la fila actualizada con enlaces válidos a los entregables en `dist/` (`PDF`, `Fórmulas PDF`, `HTML offline`) y a la columna **Página Web** (GitHub Pages), sin fechas ni horas de compilación.
 
 ## Criterio de Cierre
-Informar las rutas exactas y tamaños de `Resumen_<Materia>.html`, `Resumen_<Materia>.pdf` y `Formulas_<Materia>.pdf`, confirmar la actualización del catálogo en `README.md` y recordar al usuario que conviene hacer commit de `dist/` al cerrar hitos estables.
+Informar las rutas exactas y tamaños de `Resumen_<Materia>.html`, `Resumen_<Materia>.pdf` y `Formulas_<Materia>.pdf`, confirmar la actualización del catálogo y la columna **Página Web** en `README.md`, y recordar al usuario que al hacer commit y `git push` de `dist/` y `README.md` a `main` se actualiza automáticamente GitHub Pages vía `.github/workflows/deploy-pages.yml` (conviene commitear `dist/` solo al cerrar hitos estables).

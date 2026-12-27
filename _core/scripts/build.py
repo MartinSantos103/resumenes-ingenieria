@@ -920,7 +920,7 @@ def build_subject(
 ) -> int:
     title = get_subject_title(subject_dir)
     slug = slugify_filename(title)
-    built_at = datetime.now().strftime("%Y-%m-%d %H:%M")
+    built_at = datetime.now().strftime("%Y-%m-%d")
 
     print(f"=== Compilando materia: {title} ({subject_dir.name}) ===")
     compiled = compile_subject_documents(subject_dir)

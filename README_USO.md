@@ -45,7 +45,15 @@ En `materias/<slug>/dist/` encontrás los 3 entregables listos:
 ## Buenas prácticas con Git y GitHub
 
 - **Versionado inteligente de `dist/`:** los archivos `.pdf` y `.html` en `materias/*/dist/` están habilitados en `.gitignore` para que puedas descargarlos o compartirlos directo desde GitHub. **Recomendación:** commiteá cambios en `dist/` únicamente al cerrar hitos estables (por ejemplo, al completar una unidad importante o en la compilación final de la materia) en lugar de hacerlo en cada borrador intermedio, para evitar inflar el historial binario de Git.
-- **Catálogo raíz automático:** cada ejecución de `build.py` (o `/05-compilar`) regenera la tabla de materias en el `README.md` raíz. Si eliminás o renombrás una materia manualmente, podés refrescar el catálogo con:
+- **Publicación automática en GitHub Pages:** el workflow [`.github/workflows/deploy-pages.yml`](./.github/workflows/deploy-pages.yml) actualiza el portal web y la columna **Página Web** de cada materia automáticamente al subir cambios de `dist/` o `README.md` a `main`.
+  - **Configuración única en GitHub:** ir a **Settings → Pages → Build and deployment → Source** y elegir **`GitHub Actions`** (no *Deploy from a branch*).
+  - **Blindaje contra errores de Liquid/Jekyll:** al desplegar mediante artifact estático de Actions (más `.nojekyll` en la raíz y dentro de `_site/`), GitHub **nunca ejecuta Jekyll ni Liquid**, por lo que fórmulas LaTeX (`{{ ... }}`), bloques de código o anclas `{#...}` jamás rompen el deploy.
+  - **Prueba local del bundle publicado:** podés inspeccionar localmente exactamente lo que subirá GitHub Pages ejecutando:
+    ```powershell
+    _core\.venv\Scripts\python.exe _core\scripts\update_catalog.py --build-pages-site _site
+    ```
+    *(La carpeta `_site/` está excluida en `.gitignore`.)*
+- **Catálogo raíz automático:** cada ejecución de `build.py` (o `/05-compilar`) regenera la tabla de materias y los enlaces de la sección **Página Web** en el `README.md` raíz. Si eliminás o renombrás una materia manualmente, podés refrescar el catálogo con:
   ```powershell
   _core\.venv\Scripts\python.exe _core\scripts\update_catalog.py
   ```

@@ -38,5 +38,6 @@ materias/*/00_fuentes_img/**
 .DS_Store
 Thumbs.db
 desktop.ini
+_site/
 materias/*/dist/_audit_screenshots/
 materias/*/dist/_tmp_*/

@@ -1,0 +1,57 @@
+name: Deploy GitHub Pages
+
+on:
+  push:
+    branches: ["main"]
+    paths:
+      - "materias/*/dist/*.html"
+      - "materias/*/dist/*.pdf"
+      - "README.md"
+      - "_core/scripts/update_catalog.py"
+      - ".github/workflows/deploy-pages.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Build static Pages bundle (sin Jekyll/Liquid)
+        run: python3 _core/scripts/update_catalog.py --build-pages-site _site
+
+      - name: Verify Pages bundle integrity
+        run: |
+          test -f _site/.nojekyll
+          test -f _site/index.html
+          echo "=== Archivos listos para GitHub Pages ==="
+          find _site -maxdepth 4 -type f | sort
+
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: "_site"
+
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    needs: build
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
